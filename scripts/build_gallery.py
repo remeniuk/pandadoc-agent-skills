@@ -19,8 +19,8 @@ BADGE = {"experimental": "🧪 experimental", "stable": "✅ stable", "upstreame
 def table(skills):
     if not skills:
         return "_First skills are on the way. Watch or star the repo to get them._"
-    # GitHub sizes columns by their text; a 1 px spacer in the header keeps the picture column wide.
-    rows = ['| Skill | Result<br><img src="gallery/media/spacer.png" width="440" height="1" alt=""> |', "| --- | --- |"]
+    # An HTML table: GitHub keeps td width, so the picture gets half the row instead of what the text leaves.
+    rows = ["<table>", '<tr><th width="50%">Skill</th><th width="50%">Result</th></tr>']
     for s in skills:
         name = s["name"]
         missing = [k for k in ("title", "summary", "prompt", "status") if k not in s]
@@ -28,10 +28,10 @@ def table(skills):
             sys.exit(f"gallery/skills.yaml: {name} is missing {missing}")
         if not (ROOT / "skills" / name / "SKILL.md").exists() and s["status"] != "upstreamed":
             sys.exit(f"gallery/skills.yaml: skills/{name}/SKILL.md not found")
-        text = (f"[**{s['title']}**](skills/{name}/)<br><br>{s['summary']}<br><br>"
-                f"**Try asking:** “{s['prompt']}”<br><br>{BADGE.get(s['status'], s['status'])}")
-        rows.append(f"| {text} | {shots(s)} |")
-    return "\n".join(rows)
+        text = (f'<a href="skills/{name}/"><b>{s["title"]}</b></a><br><br>{s["summary"]}<br><br>'
+                f"<b>Try asking:</b> “{s['prompt']}”<br><br>{BADGE.get(s['status'], s['status'])}")
+        rows.append(f'<tr><td width="50%" valign="top">{text}</td><td width="50%">{shots(s)}</td></tr>')
+    return "\n".join(rows + ["</table>"])
 
 
 def shots(s):
@@ -42,7 +42,7 @@ def shots(s):
     for key in ("before", "after"):
         if not (ROOT / m[key]).exists():
             sys.exit(f"gallery/skills.yaml: {s['name']}: {m[key]} not found")
-    img = lambda key: f'<a href="{m[key]}"><img src="{m[key]}" width="440" alt="{m["alt"]}"></a>'
+    img = lambda key: f'<a href="{m[key]}"><img src="{m[key]}" width="100%" alt="{m["alt"]}"></a>'
     return img("after")   # the result only; "before" stays in skills.yaml for the skill pages
 
 
