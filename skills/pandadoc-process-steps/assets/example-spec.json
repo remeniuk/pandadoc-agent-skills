@@ -1,0 +1,13 @@
+{
+  "layout": "auto",
+  "name": "Next steps",
+  "numbering": "01",
+  "steps": [
+    {"title": "Kickoff", "when": "Week 1", "points": ["Goals and success metrics", "Stakeholder map"]},
+    {"title": "Discovery", "when": "Weeks 2–3", "points": ["Process audit", "Data sources"]},
+    {"title": "Build", "when": "Weeks 4–7", "points": ["Configure workflows", "Integrations"]},
+    {"title": "Launch", "when": "Week 8", "points": ["Training", "Go-live support"]}
+  ],
+  "style": {"accent": "#2E5597", "text_color": "#1F2937", "muted_color": "#6B7280", "font_size": 14},
+  "insert": {"container": "<page column uuid from content_get(get_document): root_node.uuid>", "index": 3}
+}

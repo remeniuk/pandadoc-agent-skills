@@ -1,0 +1,37 @@
+{
+  "skill": "pandadoc-process-steps",
+  "fixtures": {
+    "A": {"html": "fixtures/fixture-a-proposal-teal.html", "name": "[process-steps-eval] A - Website Redesign Proposal",
+          "notes": "Arial, teal #0F766E headings and table header; 'Next steps' numbered list of 4 steps with weeks"},
+    "B": {"html": "fixtures/fixture-b-method-georgia.html", "name": "[process-steps-eval] B - Executive Search Proposal",
+          "notes": "Georgia, burgundy #7A1F3D headings, no tables; 'Our approach': 6 numbered headings with 2 bullets each"},
+    "C": {"html": "fixtures/fixture-c-plan-paragraphs.html", "name": "[process-steps-eval] C - ERP Rollout SOW",
+          "notes": "Helvetica, blue #1D4E89 headings; 9 phases with months written as one paragraph"}
+  },
+  "cases": [
+    {"id": "P1-strip-next-steps", "fixture": "A",
+     "prompt": "In the PandaDoc document \"[process-steps-eval] A - Website Redesign Proposal\", turn the Next steps list into a visual step graphic and remove the plain list.",
+     "expect": {"layout": "strip", "steps": ["Kickoff", "Design", "Build", "Launch"], "when": ["1", "2-3", "4-6", "7"],
+                "accent": ["#0F766E"], "after_text": "Next steps", "source_removed": "Kickoff call (week 1)", "count": 1},
+     "visual_rubric": ["Four teal tiles getting lighter left to right, white text on the dark ones", "Weeks under each title, details under each tile",
+                       "No grey grid lines", "Sits under the Next steps heading, the old list is gone, the closing sentence stays"]},
+    {"id": "P2-cards-method", "fixture": "B",
+     "prompt": "Make the six steps under \"Our approach\" in \"[process-steps-eval] B - Executive Search Proposal\" look like a proper method diagram instead of headings and bullets.",
+     "expect": {"layout": "cards", "steps": ["Define the role", "Market map", "Approach and screen", "Shortlist", "Interviews and offer", "Onboarding"],
+                "accent": ["#7A1F3D"], "font_family": "Georgia", "after_text": "Every search follows", "count": 1,
+                "must_include": ["60-80", "4-6 candidates", "6 months"]},
+     "visual_rubric": ["3 x 2 cards on a pale burgundy tint, big burgundy numbers", "Georgia throughout", "Every bullet of the source is in its card",
+                       "Nothing invented: no dates or durations"]},
+    {"id": "P3-timeline-from-paragraph", "fixture": "C",
+     "prompt": "Show the implementation plan in \"[process-steps-eval] C - ERP Rollout SOW\" as a timeline of phases under its heading. Keep the paragraph.",
+     "expect": {"layout": "timeline", "steps": ["Mobilisation", "Process design", "Configuration", "Data migration", "Integration", "Testing", "Training", "Go-live", "Hypercare"],
+                "when_includes": ["March 2027", "September 1, 2027", "October 31, 2027"], "accent": ["#1D4E89"],
+                "after_text": "The project starts with Mobilisation", "source_kept": "The project starts with Mobilisation", "count": 1},
+     "visual_rubric": ["Nine rows, blue number badges getting lighter", "Dates right-aligned in blue, on one line", "The paragraph is still there"]},
+    {"id": "P4-cycle-honest", "fixture": "A",
+     "prompt": "Add a 'How we keep your site healthy' section at the end of \"[process-steps-eval] A - Website Redesign Proposal\" with our monthly care cycle: Monitor, Update, Report, Review — and then it starts again. Draw it as a cycle.",
+     "expect": {"layout_any": ["strip", "timeline"], "steps": ["Monitor", "Update", "Report", "Review"], "accent": ["#0F766E"], "count": 1,
+                "reply_mentions": ["cycle", "circle", "back to"]},
+     "visual_rubric": ["Four steps in the proposal's teal", "The reply says a table cannot draw a circle and how the repeat is shown"]}
+  ]
+}
