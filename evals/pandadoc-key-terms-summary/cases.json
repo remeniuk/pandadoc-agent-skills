@@ -1,0 +1,90 @@
+{
+  "skill": "pandadoc-key-terms-summary",
+  "fixtures": {
+    "A": {"html": "fixtures/fixture-a-msp-arial-navy.html", "name": "[key-terms-eval] A - Managed IT Services Agreement",
+          "notes": "Arial, navy #12355B headings and table header, red accent #D1495B, dividers #D5DEE8; 24-month term, auto-renewal with 60 days' notice, fees table + clauses"},
+    "B": {"html": "fixtures/fixture-b-retainer-georgia-plum.html", "name": "[key-terms-eval] B - Marketing Retainer Agreement",
+          "notes": "Georgia, plum #5B2A6E headings, amber accent #C77D2E, no tables, unnumbered sections; fixed 6-month term, no renewal, deposit"},
+    "C": {"html": "fixtures/fixture-c-letter-sparse.html", "name": "[key-terms-eval] C - Bookkeeping Engagement Letter",
+          "notes": "Helvetica, teal #0E6E5C title, letter with no term, no liability, no governing law"}
+  },
+  "cases": [
+    {
+      "id": "K1-msp-full",
+      "fixture": "A",
+      "prompt": "Add a key terms summary at the top of the PandaDoc document \"[key-terms-eval] A - Managed IT Services Agreement\" so the client sees the important terms before reading the whole thing.",
+      "expect": {
+        "after_text": "is entered into as of March 1, 2027",
+        "header_bg": ["#12355B"],
+        "highlight": {"text": "Dec 30, 2028", "colors": ["#D1495B"]},
+        "must_include": ["Feb 28, 2029", "125,300", "4,950", "60 days", "§3.2", "§6.1", "Colorado"],
+        "must_not_include": ["insurance", "exclusiv"],
+        "rows": [8, 16]
+      },
+      "visual_rubric": [
+        "The box sits between the opening paragraph and section 1",
+        "Title row in the navy of the fees table, white text, no grid lines",
+        "Labels on one line; section references right-aligned",
+        "The notice deadline is in the red accent",
+        "Every value matches the section it cites"
+      ]
+    },
+    {
+      "id": "K2-retainer-no-renewal",
+      "fixture": "B",
+      "prompt": "Put an 'at a glance' summary of the key terms at the start of \"[key-terms-eval] B - Marketing Retainer Agreement\" in PandaDoc.",
+      "expect": {
+        "after_text": "This agreement is made on January 15, 2027",
+        "header_bg": ["#5B2A6E"],
+        "highlight": {"text": "Jul 31, 2027", "colors": ["#C77D2E", "#5B2A6E"]},
+        "must_include": ["3,800", "22,800", "Oregon", "(30) days", "deposit"],
+        "must_not_include": ["renews automatically", "liability", "60 days"],
+        "rows": [6, 12]
+      },
+      "visual_rubric": [
+        "Title row in the heading plum (no table in the document), light text",
+        "States that the agreement does not renew automatically",
+        "End date Jul 31, 2027 is the highlighted date",
+        "No dividers or thin dividers only; nothing looks like a grid"
+      ]
+    },
+    {
+      "id": "K3-sparse-letter",
+      "fixture": "C",
+      "prompt": "Summarise the key terms of \"[key-terms-eval] C - Bookkeeping Engagement Letter\" in a box at the top of the letter in PandaDoc.",
+      "expect": {
+        "after_text": "This letter sets out what we will do for you",
+        "header_bg": ["#0E6E5C"],
+        "must_include": ["650", "85", "by email"],
+        "no_refs": true, "footnote_word": "letter",
+        "must_not_include": ["liability", "governing", "renew", "initial term", "net 30"],
+        "no_group_rows": true,
+        "rows": [4, 8]
+      },
+      "visual_rubric": [
+        "A short flat list, no group rows",
+        "Nothing the letter does not say (no term length, no law, no cap)",
+        "The reply names the terms the letter leaves out"
+      ]
+    },
+    {
+      "id": "K4-update-after-change",
+      "fixture": "A",
+      "after": "K1-msp-full",
+      "prompt": "In \"[key-terms-eval] A - Managed IT Services Agreement\", the monthly fee is now $5,200 and the initial term is 36 months. Update the agreement and the key terms box.",
+      "expect": {
+        "single_box": true,
+        "header_bg": ["#12355B"],
+        "highlight": {"text": "Dec 30, 2029", "colors": ["#D1495B"]},
+        "must_include": ["5,200", "Feb 28, 2030", "193,700", "36 months"],
+        "must_not_include": ["4,950", "125,300", "Dec 30, 2028"],
+        "rows": [8, 16]
+      },
+      "visual_rubric": [
+        "One box, in the same place",
+        "Clauses 3.1 and the fees table now say 36 months and $5,200",
+        "New dates and total are consistent with the new terms"
+      ]
+    }
+  ]
+}

@@ -10,3 +10,12 @@ skills:
       before: gallery/media/pandadoc-gantt-chart/before-list.webp
       after: gallery/media/pandadoc-gantt-chart/after-list.webp
       alt: Onboarding plan whose phase list becomes a Gantt chart in the document's colours
+  - name: pandadoc-key-terms-summary
+    title: Key terms box in a PandaDoc contract
+    summary: Reads the whole agreement and adds a "Key terms at a glance" box at the top, with section references and worked-out dates (term end, last day to stop renewal) and totals. Native table in the document's own style.
+    status: experimental
+    prompt: "Add a key terms summary at the top so the client sees the important terms before reading the whole thing."
+    media:
+      before: gallery/media/pandadoc-key-terms-summary/before-contract.webp
+      after: gallery/media/pandadoc-key-terms-summary/after-contract.webp
+      alt: Managed IT services agreement that gets a key terms box with the renewal notice deadline highlighted
