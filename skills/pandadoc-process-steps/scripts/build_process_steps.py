@@ -159,8 +159,7 @@ class Builder:
             fg = on(f, self.text)
             paras = []
             if self.num(i):
-                last = i == len(steps) - 1
-                mark = ("  ↻" if self.cycle else "") if last else "  ›"   # no arrow after the last step
+                mark = "  ↻" if self.cycle and i == len(steps) - 1 else ""   # the number alone; ↻ ends a cycle
                 paras.append(self.para(self.seg(f"{self.num(i)}{mark}", self.fs - 2, bold=True, color=fg)))
             paras.append(self.para(self.seg(s["title"], self.fs + 4, bold=True, color=fg)))
             if s.get("when"):

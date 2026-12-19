@@ -18,11 +18,11 @@ Three layouts, all one table with white gaps between coloured cells:
 
 | Layout | Looks like | Best for |
 | --- | --- | --- |
-| `strip` | 2–5 coloured tiles side by side (number ›, title, when), details under each tile | "Next steps" and short plans in a proposal, 3–5 stages with a date or duration |
+| `strip` | 2–5 coloured tiles side by side (number, title, when), details under each tile | "Next steps" and short plans in a proposal, 3–5 stages with a date or duration |
 | `cards` | a grid of light tiles (2 or 3 per row) with a big number, a bold title and bullets | a method or approach with 4–9 steps that each have 2–4 points |
 | `timeline` | one row per step: coloured number badge, title and a line of detail, when on the right | many steps (6+), long step descriptions, or a plan where the dates matter most |
 
-What a table cannot draw: arrows between tiles (the strip uses "›" after the number), circles and
+What a table cannot draw: arrows between tiles (the fills going from dark to light show the order), circles and
 cycles, hub-and-spoke diagrams, connecting lines and icons. For a cycle, use a strip with
 `"cycle": true` (the last tile gets ↻) and say in the reply that a circle is not possible and how the
 repeat is shown. For a hub-and-spoke picture, use cards.
@@ -100,7 +100,7 @@ To add, remove or reorder a step, or switch layout, rebuild: `delete_content` th
 - **Every row has exactly one cell per column.**
 - Every cell sets all four borders: `solid`, width 6 (cards 8, timeline 4), colour `#FFFFFF`. The
   white borders are the gaps between tiles; without them PandaDoc draws a grey grid.
-- Strip: row 1 = tiles (`background_color` = step fill; paragraphs: "01  ›" bold at `font_size` − 2,
+- Strip: row 1 = tiles (`background_color` = step fill; paragraphs: "01" bold at `font_size` − 2,
   title bold at `font_size` + 4, when at `font_size` − 2); row 2 = details on a 94 % tint, as a
   `bulleted-list`. Equal widths.
 - Cards: rows of 2 or 3 tiles on the tint; paragraphs: plain number (1, 2, 3 — no leading zero) bold in the accent at 2 × `font_size` + 2,

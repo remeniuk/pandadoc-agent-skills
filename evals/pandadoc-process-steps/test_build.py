@@ -76,7 +76,7 @@ t("light accent tile gets dark text", tile["content"]["paragraphs"][1]["segments
 
 spec = copy.deepcopy(base); spec["layout"] = "strip"
 tiles = table(p.build(spec))["rows"][1]["cells"]
-t("no arrow after the last tile", texts(tiles[-1])[0] == "04" and texts(tiles[0])[0].endswith("›"))
+t("tiles show the number alone", [texts(c)[0] for c in tiles] == ["01", "02", "03", "04"])
 spec["cycle"] = True
 t("cycle marks the last tile", texts(table(p.build(spec))["rows"][1]["cells"][-1])[0].endswith("↻"))
 
