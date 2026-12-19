@@ -20,17 +20,37 @@ Ran all 10 updated `references/example-*.html` files (after `<th>` -> `<td class
 | `example-editorial.html` | 01 Cover Story | 0 | 1 | Flow page 6 natural height (794x631 vs A4) |
 | `example-boardroom-exhibit.html` | 02 Boardroom Exhibit | 0 | 1 | Flow page 6 natural height (794x709 vs A4) |
 | `example-swiss-timetable.html` | 03 Swiss Timetable | 0 | 1 | Flow page 6 natural height (794x676 vs A4) |
-| `example-blueprint-sheet.html` | 04 Blueprint Sheet | 0 | 3 | Flow pages 3–4 (650x1123) & page 6 (794x691) vs A4 |
+| `example-blueprint-sheet.html` | 04 Blueprint Sheet | 0 | 1 | Flow page 6 natural height (794x691 vs A4) |
 | `example-soft-bento.html` | 05 Soft Bento | 0 | 1 | Flow page 6 natural height (794x653 vs A4) |
 | `example-open-letter.html` | 06 Open Letter | 0 | 1 | Flow page 6 natural height (794x765 vs A4) |
 | `example-counsels-brief.html` | 07 Counsel's Brief | 0 | 1 | Flow page 6 natural height (794x751 vs A4) |
-| `example-studio-monograph.html` | 08 Studio Monograph | 0 | 3 | Flow pages 3–4 (650x1123) & page 6 (794x651) vs A4 |
-| `example-clinical-chart.html` | 09 Clinical Chart | 0 | 2 | Flow page 3 (650x1123) & page 6 (794x807) vs A4 |
+| `example-studio-monograph.html` | 08 Studio Monograph | 0 | 1 | Flow page 6 natural height (794x651 vs A4) |
+| `example-clinical-chart.html` | 09 Clinical Chart | 0 | 1 | Flow page 6 natural height (794x807 vs A4) |
 | `example-signal-console.html` | 10 Signal Console | 0 | 1 | Flow page 6 natural height (794x699 vs A4) |
 | `fixtures/valid-minimal.html` | Positive eval fixture | 0 | 0 | Clean (0 errors, 0 warnings after adding `.page.flow` wrapper) |
 
 All 11/11 files compiled with **0 errors** and **0 table, CSS, font, token, or field warnings**. The only warnings on the 10 examples are WeasyPrint's natural flow-page dimensions on non-facsimile pages.
 
-### Live MCP / staging note
+### Live staging check: `templates_design_check` on the stg08 MCP tool
 
-- After refreshing AWS SSO, `kubectl` connected to the staging namespace, where the NATS pod (`nats-0`) and 497/498 pods were `SchedulingGated` (hibernated during off-hours), so `kubectl port-forward svc/nats 14222:4222` could not attach to a running pod. Clean-session live runs for E1–E5 will be recorded here once run against an awake staging environment or live PandaDoc MCP connector.
+Ran the real `templates_design_check` handler (permission check, AI privacy gate, HTML conversion, error mapping) against the awake `stg08` staging environment, with real gwpy-core, content-service and privacy-settings clients over the staging NATS and the compile service on a local NATS. Nothing was created. All 11 files in one session:
+
+| File | `ok` | Problems | Warnings | Warning detail |
+| --- | --- | --- | --- | --- |
+| `example-editorial.html` | true | 0 | 1 | Flow page 6 natural height (794x631 vs A4) |
+| `example-boardroom-exhibit.html` | true | 0 | 1 | Flow page 6 natural height (794x709 vs A4) |
+| `example-swiss-timetable.html` | true | 0 | 1 | Flow page 6 natural height (794x676 vs A4) |
+| `example-blueprint-sheet.html` | true | 0 | 1 | Flow page 6 natural height (794x691 vs A4) |
+| `example-soft-bento.html` | true | 0 | 1 | Flow page 6 natural height (794x653 vs A4) |
+| `example-open-letter.html` | true | 0 | 1 | Flow page 6 natural height (794x765 vs A4) |
+| `example-counsels-brief.html` | true | 0 | 1 | Flow page 6 natural height (794x751 vs A4) |
+| `example-studio-monograph.html` | true | 0 | 1 | Flow page 6 natural height (794x651 vs A4) |
+| `example-clinical-chart.html` | true | 0 | 1 | Flow page 6 natural height (794x807 vs A4) |
+| `example-signal-console.html` | true | 0 | 1 | Flow page 6 natural height (794x699 vs A4) |
+| `fixtures/valid-minimal.html` | true | 0 | 0 | Clean |
+
+11/11 pass with `ok: true`, 0 problems, and no table, CSS, font, token, or field warnings. The only warning left on any file is the short last flow page, which the converter pads to A4.
+
+The first live run also flagged "page is 650 x 1123 px, not 794 x 1123" on flow pages 3 and 4 of Blueprint Sheet and Studio Monograph and flow page 3 of Clinical Chart. The cause was the 650 px inline `<svg>` rules and charts: an inline SVG sits on the text baseline, which shrinks the measured page width. Adding `display:block` to those SVGs removed the warnings, so the three examples now carry it. Re-checked live afterwards, as in the table above.
+
+Setup notes: the session ran with a Public API key (`API-Key` auth scheme); the Bearer scheme returns 401 for that key type.
