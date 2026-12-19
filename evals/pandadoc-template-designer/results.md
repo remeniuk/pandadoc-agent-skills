@@ -1,6 +1,8 @@
 # Results: pandadoc-template-designer
 
-## 2026-12-19, skill v0.1.0 (offline suite & public-release audit)
+## 2026-12-19, skill v0.1.0 (offline suite + local PandaDoc `mspy_smart_create` compiler validation)
+
+### Offline eval suite
 
 | Suite | Scope | Result | Notes |
 | --- | --- | --- | --- |
@@ -9,7 +11,25 @@
 | `check_template.py` (fixtures) | 1 positive + 5 negative + 4 dynamic leak tests | 10/10 pass | Confirmed detection of `<th>`, `<br>` in `<h2>`, <4.5:1 small-text contrast, missing roles / bare `Date`, clichés/emoji, and private ID/UUID/email/path leaks |
 | `scripts/check_public.py` | Full repository | Clean | 0 private IDs, UUIDs, app links, real emails, or home paths |
 
-### Live validation note
+### Local PandaDoc HTML-to-IR compiler check (`convert_html` + `parse_bundle` + `compile_parsed`, `host=False`)
 
-- Prior development reruns validated the direction recipes and examples against `html_design_validate` and caught the five cross-direction issues now fixed in v0.1.0 (removing `<th>`, dark-brand `AD` contrast fallback, excluding full-page covers from the empty-space check, defining `INK`, and removing internal test names).
-- Live `html_design_validate` / `templates_design_check` via the local `pandadoc-template-design` MCP server requires the staging NATS tunnel on port 14222 (not running during this offline packaging pass). Clean-session live runs for E1–E5 will be recorded here once run against a live PandaDoc MCP connector.
+Ran all 10 updated `references/example-*.html` files (after `<th>` -> `<td class="hd">` conversion) directly through PandaDoc's `mspy_smart_create` HTML compiler (WeasyPrint layout engine, `host=False`, no templates created):
+
+| Example | Direction | Errors | Warnings | Warning detail |
+| --- | --- | --- | --- | --- |
+| `example-editorial.html` | 01 Cover Story | 0 | 1 | Flow page 6 natural height (794x631 vs A4) |
+| `example-boardroom-exhibit.html` | 02 Boardroom Exhibit | 0 | 1 | Flow page 6 natural height (794x709 vs A4) |
+| `example-swiss-timetable.html` | 03 Swiss Timetable | 0 | 1 | Flow page 6 natural height (794x676 vs A4) |
+| `example-blueprint-sheet.html` | 04 Blueprint Sheet | 0 | 3 | Flow pages 3–4 (650x1123) & page 6 (794x691) vs A4 |
+| `example-soft-bento.html` | 05 Soft Bento | 0 | 1 | Flow page 6 natural height (794x653 vs A4) |
+| `example-open-letter.html` | 06 Open Letter | 0 | 1 | Flow page 6 natural height (794x765 vs A4) |
+| `example-counsels-brief.html` | 07 Counsel's Brief | 0 | 1 | Flow page 6 natural height (794x751 vs A4) |
+| `example-studio-monograph.html` | 08 Studio Monograph | 0 | 3 | Flow pages 3–4 (650x1123) & page 6 (794x651) vs A4 |
+| `example-clinical-chart.html` | 09 Clinical Chart | 0 | 2 | Flow page 3 (650x1123) & page 6 (794x807) vs A4 |
+| `example-signal-console.html` | 10 Signal Console | 0 | 1 | Flow page 6 natural height (794x699 vs A4) |
+
+All 10/10 examples compiled with **0 errors** and **0 table, CSS, font, token, or field warnings** after replacing all 86 `<th>` elements with `<td class="hd">`. The only warnings emitted by the local WeasyPrint engine are natural flow-page dimensions on non-facsimile pages.
+
+### Live MCP / staging note
+
+- Full `templates_design_check` via the `pandadoc-template-design` MCP wrapper also checks workspace privacy over the staging NATS tunnel (`kubectl port-forward svc/nats 14222:4222`), which was blocked by an expired AWS SSO session (`aws sso login` required). Clean-session live runs for E1–E5 will be recorded here once run against a live PandaDoc MCP connector.
