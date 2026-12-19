@@ -12,7 +12,7 @@ the result in chat, and the gotchas we hit on the way.
 ## Skills
 
 <!-- skills:start -->
-| Skill | Result |
+| Skill | Result<br><img src="gallery/media/spacer.png" width="440" height="1" alt=""> |
 | --- | --- |
 | [**Gantt chart in a PandaDoc document**](skills/pandadoc-gantt-chart/)<br><br>Adds a project timeline with filled bars to an existing proposal or SOW, in the document's own colours and table style. Native table, editable in PandaDoc.<br><br>**Try asking:** “Turn the implementation timeline into a Gantt chart right below the list.”<br><br>🧪 experimental | <a href="gallery/media/pandadoc-gantt-chart/after-list.webp"><img src="gallery/media/pandadoc-gantt-chart/after-list.webp" width="440" alt="Onboarding plan whose phase list becomes a Gantt chart in the document's colours"></a> |
 | [**Spreadsheet → native PandaDoc table, formulas kept**](skills/pandadoc-spreadsheet-table/)<br><br>Turns an Excel or Google Sheets range, a CSV or a table screenshot into an editable table with the sheet's merges, fills and number formats. Formulas are kept in the document, so changing an input recomputes every total.<br><br>**Try asking:** “Put the budget from budget.xlsx into the proposal under Budget, and keep the totals live.”<br><br>🧪 experimental | <a href="gallery/media/pandadoc-spreadsheet-table/after-table.webp"><img src="gallery/media/pandadoc-spreadsheet-table/after-table.webp" width="440" alt="Budget workbook with merged headers and formulas rebuilt as a native PandaDoc table with live totals"></a> |

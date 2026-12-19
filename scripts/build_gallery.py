@@ -19,7 +19,8 @@ BADGE = {"experimental": "🧪 experimental", "stable": "✅ stable", "upstreame
 def table(skills):
     if not skills:
         return "_First skills are on the way. Watch or star the repo to get them._"
-    rows = ["| Skill | Result |", "| --- | --- |"]
+    # GitHub sizes columns by their text; a 1 px spacer in the header keeps the picture column wide.
+    rows = ['| Skill | Result<br><img src="gallery/media/spacer.png" width="440" height="1" alt=""> |', "| --- | --- |"]
     for s in skills:
         name = s["name"]
         missing = [k for k in ("title", "summary", "prompt", "status") if k not in s]
