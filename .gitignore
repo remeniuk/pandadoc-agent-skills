@@ -1,0 +1,7 @@
+.DS_Store
+dist/
+__pycache__/
+.env
+# lab material never goes here: real doc ids live in ~/work/content/pandadoc-html-library
+lab/
+*.local.*

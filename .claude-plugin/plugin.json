@@ -1,0 +1,10 @@
+{
+  "name": "pandadoc-agent-skills",
+  "description": "Experimental agent skills for the PandaDoc MCP server: build Gantt charts, branded layouts and other native, editable PandaDoc documents from Claude, ChatGPT, Cursor or Codex. Unofficial; needs the official PandaDoc connector.",
+  "version": "0.1.0",
+  "author": { "name": "Vasil Remeniuk", "url": "https://github.com/remeniuk" },
+  "homepage": "https://github.com/remeniuk/pandadoc-agent-skills",
+  "repository": "https://github.com/remeniuk/pandadoc-agent-skills",
+  "license": "MIT",
+  "keywords": ["pandadoc", "mcp", "agent-skills", "claude-skills", "document-automation", "gantt", "proposals", "templates"]
+}

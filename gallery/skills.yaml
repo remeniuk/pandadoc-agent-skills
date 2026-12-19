@@ -1,0 +1,10 @@
+# One entry per skill. scripts/build_gallery.py renders the README table from this file.
+# status: experimental | stable | upstreamed (moved to PandaDoc/mcp-server-guide)
+skills: []
+# Example:
+# - name: gantt-shaded-cells
+#   title: Gantt chart in PandaDoc with AI
+#   summary: Project timeline as a native table; bars are shaded cells you can restyle in chat.
+#   status: experimental
+#   media: gallery/media/gantt-shaded-cells.gif
+#   prompt: "Build a Gantt chart for our Q1 launch in PandaDoc: 6 tasks, 12 weeks."

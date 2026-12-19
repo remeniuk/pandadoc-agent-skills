@@ -1,0 +1,52 @@
+#!/usr/bin/env python3
+"""Render the skills table in README.md from gallery/skills.yaml.
+
+Usage: python3 scripts/build_gallery.py          # rewrite README
+       python3 scripts/build_gallery.py --check  # exit 1 if README is stale
+Needs PyYAML (pip install pyyaml).
+"""
+import pathlib
+import sys
+
+import yaml
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+README = ROOT / "README.md"
+START, END = "<!-- skills:start -->", "<!-- skills:end -->"
+BADGE = {"experimental": "🧪 experimental", "stable": "✅ stable", "upstreamed": "⬆️ in official plugin"}
+
+
+def table(skills):
+    if not skills:
+        return "_First skills are on the way. Watch or star the repo to get them._"
+    rows = ["| Skill | What it does | Try asking | Status |", "| --- | --- | --- | --- |"]
+    for s in skills:
+        name = s["name"]
+        missing = [k for k in ("title", "summary", "prompt", "status") if k not in s]
+        if missing:
+            sys.exit(f"gallery/skills.yaml: {name} is missing {missing}")
+        if not (ROOT / "skills" / name / "SKILL.md").exists() and s["status"] != "upstreamed":
+            sys.exit(f"gallery/skills.yaml: skills/{name}/SKILL.md not found")
+        rows.append(f"| [**{s['title']}**](skills/{name}/) | {s['summary']} | “{s['prompt']}” | {BADGE.get(s['status'], s['status'])} |")
+    return "\n".join(rows)
+
+
+def main(check):
+    data = yaml.safe_load((ROOT / "gallery" / "skills.yaml").read_text()) or {}
+    text = README.read_text()
+    head, rest = text.split(START, 1)
+    _, tail = rest.split(END, 1)
+    new = f"{head}{START}\n{table(data.get('skills') or [])}\n{END}{tail}"
+    if check:
+        if new != text:
+            print("README skills table is stale: run python3 scripts/build_gallery.py")
+            return 1
+        print("build_gallery: README up to date")
+        return 0
+    README.write_text(new)
+    print("README updated")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main("--check" in sys.argv))
