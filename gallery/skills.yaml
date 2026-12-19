@@ -19,3 +19,21 @@ skills:
       before: gallery/media/pandadoc-key-terms-summary/before-contract.webp
       after: gallery/media/pandadoc-key-terms-summary/after-contract.webp
       alt: Managed IT services agreement that gets a key terms box with the renewal notice deadline highlighted
+  - name: pandadoc-spreadsheet-table
+    title: Spreadsheet → native PandaDoc table, formulas kept
+    summary: Turns an Excel or Google Sheets range, a CSV or a table screenshot into an editable table with the sheet's merges, fills and number formats. Formulas are kept in the document, so changing an input recomputes every total.
+    status: experimental
+    prompt: "Put the budget from budget.xlsx into the proposal under Budget, and keep the totals live."
+    media:
+      before: gallery/media/pandadoc-spreadsheet-table/before-sheet.webp
+      after: gallery/media/pandadoc-spreadsheet-table/after-table.webp
+      alt: Budget workbook with merged headers and formulas rebuilt as a native PandaDoc table with live totals
+  - name: pandadoc-process-steps
+    title: Process steps without a pasted diagram
+    summary: Turns a list of steps, phases or next steps into a native step strip, step cards or vertical timeline in the document's own colours, instead of a process picture nobody can edit.
+    status: experimental
+    prompt: "Turn the Next steps list into a visual step graphic and remove the plain list."
+    media:
+      before: gallery/media/pandadoc-process-steps/before-list.webp
+      after: gallery/media/pandadoc-process-steps/after-strip.webp
+      alt: Proposal whose numbered next steps become coloured step tiles in the proposal's teal

@@ -13,11 +13,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install pyyaml
+      - run: pip install pyyaml openpyxl
       - name: No private ids, links or e-mails
         run: python3 scripts/check_public.py
       - name: Gantt generator offline tests
         run: python3 evals/pandadoc-gantt-chart/test_build.py
+      - name: Key terms builder offline tests
+        run: python3 evals/pandadoc-key-terms-summary/test_build.py
+      - name: Process steps builder offline tests
+        run: python3 evals/pandadoc-process-steps/test_build.py
+      - name: Spreadsheet table offline tests
+        run: python3 evals/pandadoc-spreadsheet-table/test_build.py
       - name: README gallery is up to date
         run: python3 scripts/build_gallery.py --check
       - uses: actions/setup-node@v4
