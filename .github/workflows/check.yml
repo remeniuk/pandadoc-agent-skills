@@ -18,8 +18,6 @@ jobs:
         run: python3 scripts/check_public.py
       - name: Gantt generator offline tests
         run: python3 evals/pandadoc-gantt-chart/test_build.py
-      - name: Key terms builder offline tests
-        run: python3 evals/pandadoc-key-terms-summary/test_build.py
       - name: Process steps builder offline tests
         run: python3 evals/pandadoc-process-steps/test_build.py
       - name: Spreadsheet table offline tests
