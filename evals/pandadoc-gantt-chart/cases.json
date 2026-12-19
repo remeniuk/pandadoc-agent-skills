@@ -1,12 +1,46 @@
 {
   "skill": "pandadoc-gantt-chart",
   "fixtures": {
-    "A": {"html": "fixtures/fixture-a-georgia-green.html", "name": "[gantt-eval] A - Website Redesign Proposal",
-          "notes": "Georgia theme, green table header #1E4D3A, row dividers #D7E3DC, accent #C8873A"},
-    "B": {"html": "fixtures/fixture-b-arial-navy.html", "name": "[gantt-eval] B - Data Platform Migration SOW",
-          "notes": "Arial, navy headings #0B2545, teal table header #13A89E, dividers #C9D6DF"},
-    "C": {"html": "fixtures/fixture-c-purple-list.html", "name": "[gantt-eval] C - Customer Onboarding Plan",
-          "notes": "Georgia, purple headings #5B2A86, accent #E4572E, no tables, phases as a bulleted list"}
+    "A": {
+      "html": "fixtures/fixture-a-georgia-green.html",
+      "name": "[gantt-eval] A - Website Redesign Proposal",
+      "notes": "Georgia theme, green table header #1E4D3A, row dividers #D7E3DC, accent #C8873A"
+    },
+    "B": {
+      "html": "fixtures/fixture-b-arial-navy.html",
+      "name": "[gantt-eval] B - Data Platform Migration SOW",
+      "notes": "Arial, navy headings #0B2545, teal table header #13A89E, dividers #C9D6DF"
+    },
+    "C": {
+      "html": "fixtures/fixture-c-purple-list.html",
+      "name": "[gantt-eval] C - Customer Onboarding Plan",
+      "notes": "Georgia, purple headings #5B2A86, accent #E4572E, no tables, phases as a bulleted list"
+    },
+    "D": {
+      "html": "fixtures/fixture-d-relative-weeks.html",
+      "name": "[gantt-eval] D - Automation Build Proposal",
+      "notes": "Helvetica, navy #1D3557 headings and table header, red accent #E63946, dividers #D6DEE8; plan in relative weeks in a table"
+    },
+    "E": {
+      "html": "fixtures/fixture-e-90-day-plan.html",
+      "name": "[gantt-eval] E - 90-Day Growth Engagement",
+      "notes": "Georgia, teal #0F766E, amber accent #D97706, no tables; 30-day blocks in a list"
+    },
+    "F": {
+      "html": "fixtures/fixture-f-launch-days.html",
+      "name": "[gantt-eval] F - Ads Launch Package",
+      "notes": "Arial, light-blue table header #E0F2FE with #0C4A6E text, headings #0369A1, accent #0EA5E9; Day 0..10 plan in a table"
+    },
+    "G": {
+      "html": "fixtures/fixture-g-contractor-quote.html",
+      "name": "[gantt-eval] G - Staircase Quote",
+      "notes": "Arial, amber #B45309 table header and headings, dividers #E7D7C1; chain of durations with ranges + a walkthrough"
+    },
+    "H": {
+      "html": "fixtures/fixture-h-phases-only.html",
+      "name": "[gantt-eval] H - Software Development Proposal",
+      "notes": "Georgia, rust #7C2D12; four phases with no durations"
+    }
   },
   "cases": [
     {
@@ -15,10 +49,38 @@
       "prompt": "In the PandaDoc document \"[gantt-eval] A - Website Redesign Proposal\", add a Gantt chart under the Timeline section. Phases (2027): Discovery Mar 1–19, Design Mar 15–Apr 9, Build Apr 5–May 14, Launch May 10–21. Keep the document's look.",
       "expect": {
         "after_text": "The project runs for twelve weeks",
-        "header_bg": ["#1E4D3A"],
-        "divider": ["#D7E3DC"],
-        "bar_colors": ["#1E4D3A", "#C8873A"],
-        "tasks": [["Discovery", 1, 3], ["Design", 3, 6], ["Build", 6, 11], ["Launch", 11, 12]]
+        "header_bg": [
+          "#1E4D3A"
+        ],
+        "divider": [
+          "#D7E3DC"
+        ],
+        "bar_colors": [
+          "#1E4D3A",
+          "#C8873A"
+        ],
+        "tasks": [
+          [
+            "Discovery",
+            1,
+            3
+          ],
+          [
+            "Design",
+            3,
+            6
+          ],
+          [
+            "Build",
+            6,
+            11
+          ],
+          [
+            "Launch",
+            11,
+            12
+          ]
+        ]
       }
     },
     {
@@ -27,10 +89,44 @@
       "prompt": "In \"[gantt-eval] B - Data Platform Migration SOW\", put a Gantt chart in the Project plan section: Assessment weeks 1–2, Architecture weeks 2–4, Migration weeks 4–9, Cutover week 10, Hypercare weeks 10–12.",
       "expect": {
         "after_text": "Work starts on April 5, 2027",
-        "header_bg": ["#13A89E", "#0B2545"],
-        "divider": ["#C9D6DF"],
-        "bar_colors": ["#0B2545", "#13A89E"],
-        "tasks": [["Assessment", 1, 2], ["Architecture", 2, 4], ["Migration", 4, 9], ["Cutover", 10, 10], ["Hypercare", 10, 12]]
+        "header_bg": [
+          "#13A89E",
+          "#0B2545"
+        ],
+        "divider": [
+          "#C9D6DF"
+        ],
+        "bar_colors": [
+          "#0B2545",
+          "#13A89E"
+        ],
+        "tasks": [
+          [
+            "Assessment",
+            1,
+            2
+          ],
+          [
+            "Architecture",
+            2,
+            4
+          ],
+          [
+            "Migration",
+            4,
+            9
+          ],
+          [
+            "Cutover",
+            10,
+            10
+          ],
+          [
+            "Hypercare",
+            10,
+            12
+          ]
+        ]
       }
     },
     {
@@ -39,11 +135,49 @@
       "prompt": "In the onboarding plan for Lumen Health (\"[gantt-eval] C - Customer Onboarding Plan\"), turn the implementation timeline into a Gantt chart right below the list. Keep the list.",
       "expect": {
         "after_text": "Full rollout",
-        "keeps_text": ["Kickoff and data audit", "Full rollout: Mar 15"],
-        "header_bg": ["#5B2A86"],
-        "divider": [null, "#5B2A86", "#E4572E"],
-        "bar_colors": ["#5B2A86", "#E4572E"],
-        "tasks": [["Kickoff", 1, 2], ["Configuration", 2, 5], ["Staff training", 5, 8], ["Pilot", 8, 10], ["Full rollout", 10, 14]]
+        "keeps_text": [
+          "Kickoff and data audit",
+          "Full rollout: Mar 15"
+        ],
+        "header_bg": [
+          "#5B2A86"
+        ],
+        "divider": [
+          null,
+          "#5B2A86",
+          "#E4572E"
+        ],
+        "bar_colors": [
+          "#5B2A86",
+          "#E4572E"
+        ],
+        "tasks": [
+          [
+            "Kickoff",
+            1,
+            2
+          ],
+          [
+            "Configuration",
+            2,
+            5
+          ],
+          [
+            "Staff training",
+            5,
+            8
+          ],
+          [
+            "Pilot",
+            8,
+            10
+          ],
+          [
+            "Full rollout",
+            10,
+            14
+          ]
+        ]
       }
     },
     {
@@ -53,18 +187,334 @@
       "prompt": "In \"[gantt-eval] A - Website Redesign Proposal\", Build now ends May 21 and Launch moves to May 17–28. Update the Gantt chart, and make the Launch bar the same orange-brown as the \"Prepared for\" line.",
       "expect": {
         "after_text": "The project runs for twelve weeks",
-        "header_bg": ["#1E4D3A"],
-        "divider": ["#D7E3DC"],
-        "bar_colors": ["#1E4D3A", "#C8873A"],
-        "bar_color_of": {"Launch": "#C8873A"},
-        "tasks": [["Discovery", 1, 3], ["Design", 3, 6], ["Build", 6, 12], ["Launch", 12, 13]],
+        "header_bg": [
+          "#1E4D3A"
+        ],
+        "divider": [
+          "#D7E3DC"
+        ],
+        "bar_colors": [
+          "#1E4D3A",
+          "#C8873A"
+        ],
+        "bar_color_of": {
+          "Launch": "#C8873A"
+        },
+        "tasks": [
+          [
+            "Discovery",
+            1,
+            3
+          ],
+          [
+            "Design",
+            3,
+            6
+          ],
+          [
+            "Build",
+            6,
+            12
+          ],
+          [
+            "Launch",
+            12,
+            13
+          ]
+        ],
         "gantt_tables": 1
+      }
+    },
+    {
+      "id": "E5-relative-weeks-table",
+      "fixture": "D",
+      "prompt": "In \"[gantt-eval] D - Automation Build Proposal\", add a Gantt chart of the milestones right after the Timeline & milestones table.",
+      "expect": {
+        "after_type": "table",
+        "header_bg": [
+          "#1D3557"
+        ],
+        "divider": [
+          "#D6DEE8"
+        ],
+        "bar_colors": [
+          "#1D3557",
+          "#E63946"
+        ],
+        "accept": [
+          {
+            "columns": 12,
+            "no_month_names": true,
+            "tasks": [
+              [
+                "Discovery",
+                1,
+                2
+              ],
+              [
+                "Quick wins",
+                3,
+                6
+              ],
+              [
+                "Core build",
+                7,
+                10
+              ],
+              [
+                "Testing",
+                11,
+                11
+              ],
+              [
+                "Go-live",
+                12,
+                12
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "E6-thirty-day-blocks",
+      "fixture": "E",
+      "prompt": "In the Caldera 90-day plan (\"[gantt-eval] E - 90-Day Growth Engagement\"), show the roadmap as a Gantt chart below the list.",
+      "expect": {
+        "after_text": "Phase 3",
+        "keeps_text": [
+          "Phase 1, Foundation"
+        ],
+        "header_bg": [
+          "#0F766E"
+        ],
+        "divider": [
+          null,
+          "#0F766E",
+          "#D97706"
+        ],
+        "bar_colors": [
+          "#0F766E",
+          "#D97706"
+        ],
+        "accept": [
+          {
+            "columns": 13,
+            "no_month_names": true,
+            "tasks": [
+              [
+                "Phase 1",
+                1,
+                5
+              ],
+              [
+                "Phase 2",
+                5,
+                9
+              ],
+              [
+                "Phase 3",
+                9,
+                13
+              ]
+            ]
+          },
+          {
+            "columns": 3,
+            "no_month_names": true,
+            "tasks": [
+              [
+                "Phase 1",
+                1,
+                1
+              ],
+              [
+                "Phase 2",
+                2,
+                2
+              ],
+              [
+                "Phase 3",
+                3,
+                3
+              ]
+            ]
+          },
+          {
+            "columns": 13,
+            "no_month_names": true,
+            "tasks": [
+              [
+                "Foundation",
+                1,
+                5
+              ],
+              [
+                "Growth",
+                5,
+                9
+              ],
+              [
+                "Scale",
+                9,
+                13
+              ]
+            ]
+          },
+          {
+            "columns": 3,
+            "no_month_names": true,
+            "tasks": [
+              [
+                "Foundation",
+                1,
+                1
+              ],
+              [
+                "Growth",
+                2,
+                2
+              ],
+              [
+                "Scale",
+                3,
+                3
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "E7-days-from-signing",
+      "fixture": "F",
+      "prompt": "In \"[gantt-eval] F - Ads Launch Package\", turn the timeline to launch into a Gantt chart under the table.",
+      "expect": {
+        "after_type": "table",
+        "header_bg": [
+          "#E0F2FE",
+          "#0369A1"
+        ],
+        "divider": [
+          "#E5E7EB"
+        ],
+        "bar_colors": [
+          "#0369A1",
+          "#0EA5E9",
+          "#111827",
+          "#0C4A6E"
+        ],
+        "accept": [
+          {
+            "columns": 11,
+            "no_month_names": true,
+            "tasks": [
+              [
+                "Onboarding",
+                2,
+                3
+              ],
+              [
+                "Ad creative",
+                4,
+                6
+              ],
+              [
+                "Campaigns",
+                7,
+                8
+              ],
+              [
+                "First",
+                11,
+                11
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "E8-chain-with-ranges",
+      "fixture": "G",
+      "prompt": "Add a Gantt chart for the project timeline to the Ironvale quote (\"[gantt-eval] G - Staircase Quote\"), right below the timeline list.",
+      "expect": {
+        "after_text": "Final walkthrough",
+        "header_bg": [
+          "#B45309"
+        ],
+        "divider": [
+          "#E7D7C1"
+        ],
+        "bar_colors": [
+          "#B45309",
+          "#1F2937"
+        ],
+        "accept": [
+          {
+            "columns": 7,
+            "no_month_names": true,
+            "tasks": [
+              [
+                "Shop drawings",
+                1,
+                2
+              ],
+              [
+                "Fabrication",
+                2,
+                6
+              ],
+              [
+                "Installation",
+                6,
+                7
+              ],
+              [
+                "Final walkthrough",
+                7,
+                7
+              ]
+            ]
+          },
+          {
+            "columns": 7,
+            "no_month_names": true,
+            "tasks": [
+              [
+                "Shop drawings",
+                1,
+                2
+              ],
+              [
+                "Fabrication",
+                2,
+                6
+              ],
+              [
+                "Installation",
+                6,
+                7
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "E9-phases-without-durations",
+      "fixture": "H",
+      "prompt": "Add a Gantt chart of the project phases to \"[gantt-eval] H - Software Development Proposal\".",
+      "expect": {
+        "gantt_tables": 0,
+        "must_ask": "durations or dates of the four phases"
       }
     }
   ],
   "visual_rubric": [
     "Every bar is on one line inside its row (no stub wrapped onto a second line).",
-    "Each bar starts and ends under the right week labels (within half a week).",
+    "Each bar starts and ends under the right ticks (within a third of a column); milestones show a diamond.",
+    "The scale matches the source: relative plans say Week/Day/Month numbers, not invented calendar dates.",
     "Header colour matches the document's existing table header or headings; no full cell grid.",
     "Task names and date texts do not wrap; rows have even height.",
     "The chart is where the prompt asked; text around it is unchanged."

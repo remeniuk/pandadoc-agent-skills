@@ -11,7 +11,7 @@ import json
 import pathlib
 import sys
 
-NBSP = " "
+NBSP = "\u00a0"
 MONTHS = {m.lower() for m in "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec January February March "
           "April June July August September October November December".split()}
 
@@ -33,9 +33,15 @@ def segments(content):
 
 
 def bar_color(cell):
+    """Colour of a bar (spaces with a background) or a milestone diamond in this cell, else None."""
     segs = [s for s in segments(cell.get("content")) if s.get("text")]
-    if segs and all(set(s["text"]) <= {NBSP, " "} and s.get("background_color") for s in segs):
-        return segs[0]["background_color"].upper()
+    for s in segs:
+        if s["text"].strip() == "\u25c6" and s.get("color"):
+            return s["color"].upper()
+    if segs and all(set(s["text"]) <= {NBSP, " "} for s in segs):
+        filled = [s for s in segs if s.get("background_color")]
+        if filled:
+            return filled[0]["background_color"].upper()
     return None
 
 
@@ -64,13 +70,17 @@ def main(argv):
                     all_text.append(text_of(it["content"]))
     gantts = [i for i, it in enumerate(items) if it.get("type") == "table" and any(
         bar_color(c) for r in it["content"]["rows"] for c in r["cells"])]
-    check("one gantt table", len(gantts) == exp.get("gantt_tables", 1), f"found {len(gantts)}")
+    check("gantt tables", len(gantts) == exp.get("gantt_tables", 1), f"found {len(gantts)}")
     if not gantts:
         return finish(results)
     gi = gantts[0]
     table = items[gi]["content"]
-    prev = text_of(items[gi - 1]["content"]) if gi > 0 and items[gi - 1].get("type") == "text" else ""
-    check("placed after expected text", exp["after_text"].lower() in prev.lower(), prev[:80])
+    before = items[gi - 1] if gi > 0 else {}
+    if "after_type" in exp:
+        check("placed after expected block", before.get("type") == exp["after_type"], before.get("type"))
+    else:
+        prev = text_of(before.get("content")) if before.get("type") == "text" else ""
+        check("placed after expected text", exp["after_text"].lower() in prev.lower(), prev[-80:])
     for t in exp.get("keeps_text", []):
         check(f"keeps text: {t}", any(t in x for x in all_text))
 
@@ -89,30 +99,46 @@ def main(argv):
         "border_bottom_style") == "solid" else None for c in body}
     check("row dividers from document", divs <= {norm(x) for x in exp["divider"]}, str(divs))
 
-    lead = next((i for i, c in enumerate(header)
-                 if text_of(c.get("content")).strip().lower().rstrip(".") in MONTHS), None)
-    check("month header found", lead is not None)
+    ticks = rows[1]["cells"]
+    lead = next((i for i, c in enumerate(ticks) if text_of(c.get("content")).strip()), None)
+    check("tick row found", lead is not None)
     lead = lead or 0
+    ncols = len(header) - lead
+    month_names = any(text_of(c.get("content")).strip().lower().rstrip(".") in MONTHS for c in header)
     got = {}
-    for r in rows[1:]:
+    for r in rows[2:]:
         for i, c in enumerate(r["cells"]):
             col = bar_color(c)
             if col:
                 name = text_of(r["cells"][0].get("content")).strip()
                 span = c.get("col_span", 1) or 1
                 got[name] = (i - lead + 1, i - lead + span, col)
-    allowed = {norm(x) for x in exp["bar_colors"]}
-    for name, a, b in exp["tasks"]:
-        match = next((k for k in got if k.lower().startswith(name.lower())), None)
-        if not match:
-            check(f"bar {name}", False, f"no bar row; rows with bars: {list(got)}")
-            continue
-        s, e, col = got[match]
-        check(f"bar {name} weeks {a}-{b}", (s, e) == (a, b), f"got {s}-{e}")
-        check(f"bar {name} colour from document", col in allowed, col)
+    allowed = {norm(x) for x in exp.get("bar_colors", [])}
+    if allowed:
+        bad = {k: v[2] for k, v in got.items() if v[2] not in allowed}
+        check("bar colours from document", not bad, str(bad or sorted({v[2] for v in got.values()})))
+    accept = exp.get("accept") or [{"columns": None, "tasks": exp["tasks"]}]
+    best = None
+    for alt in accept:
+        miss = []
+        if alt.get("columns") and alt["columns"] != ncols:
+            miss.append(f"columns {ncols} != {alt['columns']}")
+        if alt.get("no_month_names") and month_names:
+            miss.append("calendar month names in a relative plan")
+        for name, a, b in alt["tasks"]:
+            m = next((k for k in got if k.lower().startswith(name.lower())), None)
+            if not m:
+                miss.append(f"{name}: no bar")
+            elif got[m][:2] != (a, b):
+                miss.append(f"{name}: {got[m][0]}-{got[m][1]} != {a}-{b}")
+        if best is None or len(miss) < len(best):
+            best = miss
+        if not miss:
+            break
+    check("bars on the expected columns", not best, "; ".join(best))
     for name, col in exp.get("bar_color_of", {}).items():
-        match = next((k for k in got if k.lower().startswith(name.lower())), None)
-        check(f"bar {name} colour is {col}", match and got[match][2] == norm(col), match and got[match][2])
+        m = next((k for k in got if k.lower().startswith(name.lower())), None)
+        check(f"bar {name} colour is {col}", m and got[m][2] == norm(col), m and got[m][2])
     return finish(results)
 
 

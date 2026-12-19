@@ -16,6 +16,8 @@ jobs:
       - run: pip install pyyaml
       - name: No private ids, links or e-mails
         run: python3 scripts/check_public.py
+      - name: Gantt generator offline tests
+        run: python3 evals/pandadoc-gantt-chart/test_build.py
       - name: README gallery is up to date
         run: python3 scripts/build_gallery.py --check
       - uses: actions/setup-node@v4
