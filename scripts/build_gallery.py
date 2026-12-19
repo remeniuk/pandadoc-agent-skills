@@ -19,7 +19,7 @@ BADGE = {"experimental": "🧪 experimental", "stable": "✅ stable", "upstreame
 def table(skills):
     if not skills:
         return "_First skills are on the way. Watch or star the repo to get them._"
-    rows = ["| Skill | Try asking | Status |", "| --- | --- | --- |"]
+    rows = ["| Skill | Result |", "| --- | --- |"]
     for s in skills:
         name = s["name"]
         missing = [k for k in ("title", "summary", "prompt", "status") if k not in s]
@@ -27,10 +27,9 @@ def table(skills):
             sys.exit(f"gallery/skills.yaml: {name} is missing {missing}")
         if not (ROOT / "skills" / name / "SKILL.md").exists() and s["status"] != "upstreamed":
             sys.exit(f"gallery/skills.yaml: skills/{name}/SKILL.md not found")
-        cell = f"[**{s['title']}**](skills/{name}/)<br>{s['summary']}"
-        if shots(s):
-            cell += f"<br><br>{shots(s)}"
-        rows.append(f"| {cell} | “{s['prompt']}” | {BADGE.get(s['status'], s['status'])} |")
+        text = (f"[**{s['title']}**](skills/{name}/)<br><br>{s['summary']}<br><br>"
+                f"**Try asking:** “{s['prompt']}”<br><br>{BADGE.get(s['status'], s['status'])}")
+        rows.append(f"| {text} | {shots(s)} |")
     return "\n".join(rows)
 
 
@@ -42,7 +41,7 @@ def shots(s):
     for key in ("before", "after"):
         if not (ROOT / m[key]).exists():
             sys.exit(f"gallery/skills.yaml: {s['name']}: {m[key]} not found")
-    img = lambda key: f'<a href="{m[key]}"><img src="{m[key]}" width="380" alt="{m["alt"]}"></a>'
+    img = lambda key: f'<a href="{m[key]}"><img src="{m[key]}" width="440" alt="{m["alt"]}"></a>'
     return img("after")   # the result only; "before" stays in skills.yaml for the skill pages
 
 
