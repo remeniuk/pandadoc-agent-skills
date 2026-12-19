@@ -12,7 +12,9 @@ the result in chat, and the gotchas we hit on the way.
 ## Skills
 
 <!-- skills:start -->
-_First skills are on the way. Watch or star the repo to get them._
+| Skill | What it does | Try asking | Status |
+| --- | --- | --- | --- |
+| [**Gantt chart in a PandaDoc document**](skills/pandadoc-gantt-chart/) | Adds a project timeline with filled bars to an existing proposal or SOW, in the document's own colours and table style. Native table, editable in PandaDoc. | “Add a Gantt chart under Timeline: Discovery Mar 1–19, Design Mar 15–Apr 9, Build Apr 5–May 14.” | 🧪 experimental |
 <!-- skills:end -->
 
 ## Install

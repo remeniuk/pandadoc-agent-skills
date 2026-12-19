@@ -1,0 +1,22 @@
+{
+  "container_uuid": "<page column uuid from content_get(get_document): root_node.uuid>",
+  "index": 8,
+  "name": "Project timeline",
+  "start": "2027-03-01",
+  "weeks": 12,
+  "label_header": "Phase",
+  "show_dates": true,
+  "tasks": [
+    {"name": "Discovery", "start": "2027-03-01", "end": "2027-03-19"},
+    {"name": "Design", "start": "2027-03-15", "end": "2027-04-09"},
+    {"name": "Build", "start_week": 6, "end_week": 11},
+    {"name": "Launch", "start_week": 11, "end_week": 12}
+  ],
+  "style": {
+    "header_bg": "#1E4D3A", "header_text": "#FFFFFF",
+    "bar_colors": ["#1E4D3A", "#C8873A"],
+    "text_color": "#1F2A24", "muted_color": "#1F2A24",
+    "font_size": "12", "divider_color": "#D7E3DC"
+  },
+  "layout": {"content_width": 688, "space_em": 0.25}
+}

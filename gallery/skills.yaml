@@ -1,10 +1,8 @@
 # One entry per skill. scripts/build_gallery.py renders the README table from this file.
 # status: experimental | stable | upstreamed (moved to PandaDoc/mcp-server-guide)
-skills: []
-# Example:
-# - name: gantt-shaded-cells
-#   title: Gantt chart in PandaDoc with AI
-#   summary: Project timeline as a native table; bars are shaded cells you can restyle in chat.
-#   status: experimental
-#   media: gallery/media/gantt-shaded-cells.gif
-#   prompt: "Build a Gantt chart for our Q1 launch in PandaDoc: 6 tasks, 12 weeks."
+skills:
+  - name: pandadoc-gantt-chart
+    title: Gantt chart in a PandaDoc document
+    summary: Adds a project timeline with filled bars to an existing proposal or SOW, in the document's own colours and table style. Native table, editable in PandaDoc.
+    status: experimental
+    prompt: "Add a Gantt chart under Timeline: Discovery Mar 1–19, Design Mar 15–Apr 9, Build Apr 5–May 14."
