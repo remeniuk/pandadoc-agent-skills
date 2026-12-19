@@ -43,7 +43,8 @@ def shots(s):
         if not (ROOT / m[key]).exists():
             sys.exit(f"gallery/skills.yaml: {s['name']}: {m[key]} not found")
     img = lambda key: f'<a href="{m[key]}"><img src="{m[key]}" width="360" alt="{m["alt"]} ({key})"></a>'
-    return f"{img('before')} → {img('after')}"
+    # A one-row inner table keeps before and after side by side; a plain cell wraps them under each other.
+    return f"<table><tr><td>{img('before')}</td><td>→</td><td>{img('after')}</td></tr></table>"
 
 
 def main(check):
