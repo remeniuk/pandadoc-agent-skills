@@ -12,17 +12,9 @@ the result in chat, and the gotchas we hit on the way.
 ## Skills
 
 <!-- skills:start -->
-| Skill | What it does | Try asking | Status |
-| --- | --- | --- | --- |
-| [**Gantt chart in a PandaDoc document**](skills/pandadoc-gantt-chart/) | Adds a project timeline with filled bars to an existing proposal or SOW, in the document's own colours and table style. Native table, editable in PandaDoc. | “Add a Gantt chart under Timeline: Discovery Mar 1–19, Design Mar 15–Apr 9, Build Apr 5–May 14.” | 🧪 experimental |
-
-### Gantt chart in a PandaDoc document
-
-<table>
-<tr><td width="50%"><img src="gallery/media/pandadoc-gantt-chart/before-list.webp" alt="Onboarding plan with a Gantt chart built from its timeline list (before)"><br><sub><b>Before.</b> A plan with phases as a bulleted list.</sub></td><td width="50%"><img src="gallery/media/pandadoc-gantt-chart/after-list.webp" alt="Onboarding plan with a Gantt chart built from its timeline list (after)"><br><sub><b>After.</b> “Turn the implementation timeline into a Gantt chart below the list.” Purple and orange come from the document.</sub></td></tr>
-<tr><td width="50%"><img src="gallery/media/pandadoc-gantt-chart/proposal-timeline.webp" alt="Website proposal with a green Gantt chart under Timeline"><br><sub>Proposal in Georgia; header and dividers copied from the document's Scope table.</sub></td><td width="50%"><img src="gallery/media/pandadoc-gantt-chart/sow-project-plan.webp" alt="Statement of work with a teal Gantt chart in the project plan"><br><sub>SOW in Arial; tasks given as week numbers.</sub></td></tr>
-</table>
-
+| Skill | What it does | Before → after | Try asking | Status |
+| --- | --- | --- | --- | --- |
+| [**Gantt chart in a PandaDoc document**](skills/pandadoc-gantt-chart/) | Adds a project timeline with filled bars to an existing proposal or SOW, in the document's own colours and table style. Native table, editable in PandaDoc. | <a href="gallery/media/pandadoc-gantt-chart/before-list.webp"><img src="gallery/media/pandadoc-gantt-chart/before-list.webp" width="220" alt="Onboarding plan whose phase list becomes a Gantt chart in the document's colours (before)"></a><br>↓<br><a href="gallery/media/pandadoc-gantt-chart/after-list.webp"><img src="gallery/media/pandadoc-gantt-chart/after-list.webp" width="220" alt="Onboarding plan whose phase list becomes a Gantt chart in the document's colours (after)"></a> | “Turn the implementation timeline into a Gantt chart right below the list.” | 🧪 experimental |
 <!-- skills:end -->
 
 ## Install

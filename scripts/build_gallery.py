@@ -19,7 +19,7 @@ BADGE = {"experimental": "🧪 experimental", "stable": "✅ stable", "upstreame
 def table(skills):
     if not skills:
         return "_First skills are on the way. Watch or star the repo to get them._"
-    rows = ["| Skill | What it does | Try asking | Status |", "| --- | --- | --- | --- |"]
+    rows = ["| Skill | What it does | Before → after | Try asking | Status |", "| --- | --- | --- | --- | --- |"]
     for s in skills:
         name = s["name"]
         missing = [k for k in ("title", "summary", "prompt", "status") if k not in s]
@@ -27,35 +27,20 @@ def table(skills):
             sys.exit(f"gallery/skills.yaml: {name} is missing {missing}")
         if not (ROOT / "skills" / name / "SKILL.md").exists() and s["status"] != "upstreamed":
             sys.exit(f"gallery/skills.yaml: skills/{name}/SKILL.md not found")
-        rows.append(f"| [**{s['title']}**](skills/{name}/) | {s['summary']} | “{s['prompt']}” | {BADGE.get(s['status'], s['status'])} |")
-    rows.append("")
-    for s in skills:
-        if s.get("media"):
-            rows.append(media_block(s))
+        rows.append(f"| [**{s['title']}**](skills/{name}/) | {s['summary']} | {shots(s)} | “{s['prompt']}” | {BADGE.get(s['status'], s['status'])} |")
     return "\n".join(rows)
 
 
-def media_block(s):
-    """Screenshot grid for one skill: a before/after pair, then examples, 2 per row."""
-    out = [f"### {s['title']}", ""]
-    for m in s["media"]:
-        for key in ("before", "after", "image"):
-            if key in m and not (ROOT / m[key]).exists():
-                sys.exit(f"gallery/skills.yaml: {s['name']}: {m[key]} not found")
-    cells = []
-    for m in s["media"]:
-        if "before" in m:
-            for key, label in (("before", "Before"), ("after", "After")):
-                cells.append(f'<td width="50%"><img src="{m[key]}" alt="{m["alt"]} ({label.lower()})"><br>'
-                             f'<sub><b>{label}.</b> {m["caption"] if key == "after" else m.get("before_caption", "")}</sub></td>')
-        else:
-            cells.append(f'<td width="50%"><img src="{m["image"]}" alt="{m["alt"]}"><br><sub>{m["caption"]}</sub></td>')
-    out.append("<table>")
-    for i in range(0, len(cells), 2):
-        out.append("<tr>" + "".join(cells[i:i + 2]) + "</tr>")
-    out.append("</table>")
-    out.append("")
-    return "\n".join(out)
+def shots(s):
+    """Before and after thumbnails for the table cell; each links to the full image."""
+    m = s.get("media") or {}
+    if not m:
+        return ""
+    for key in ("before", "after"):
+        if not (ROOT / m[key]).exists():
+            sys.exit(f"gallery/skills.yaml: {s['name']}: {m[key]} not found")
+    img = lambda key: f'<a href="{m[key]}"><img src="{m[key]}" width="220" alt="{m["alt"]} ({key})"></a>'
+    return f"{img('before')}<br>↓<br>{img('after')}"
 
 
 def main(check):
