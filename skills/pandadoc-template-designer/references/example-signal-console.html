@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<!-- Fictional sample firm; all facts are placeholders - replace with sourced facts -->
+<html><head><meta charset="utf-8"><title>Northvane Security - Proposal</title>
+<style>
+@page { size: A4; }
+body { margin:0; font-family: Helvetica, Arial, sans-serif; color:#12181F; }
+.page { width:794px; box-sizing:border-box; background:#FFFFFF; }
+.fx { height:1123px; overflow:hidden; position:relative; background:#12181F; }
+.flow { padding:48px 72px 56px 72px; }
+.mono { font-family:monospace; }
+.eyebrow { font-family:monospace; font-size:11px; font-weight:bold; color:#12181F; }
+h2 { font-family:Helvetica, Arial, sans-serif; font-weight:bold; font-size:40px; line-height:44px; margin:14px 0 18px 0; color:#12181F; }
+h3 { font-family:Helvetica, Arial, sans-serif; font-weight:bold; font-size:15px; line-height:20px; margin:0 0 6px 0; color:#12181F; }
+p { font-size:12.5px; line-height:19px; margin:0 0 10px 0; }
+table { width:100%; border-collapse:collapse; }
+td, td.hd { font-size:12px; line-height:17px; padding:10px 8px 10px 0; border-bottom:1px solid #C9CCC6; text-align:left; vertical-align:top; }
+td.hd { font-family:monospace; font-size:10px; font-weight:bold; color:#555B60; border-bottom:2px solid #12181F; }
+.id { font-family:monospace; font-size:11px; font-weight:bold; color:#12181F; width:64px; }
+.key { font-family:monospace; font-size:10px; font-weight:bold; color:#555B60; width:150px; }
+.ac { color:#22C58B; }
+header td { font-family:monospace; font-size:9px; padding:7px 10px; background:#E4F8F1; border-bottom:0; color:#12181F; }
+footer td { font-family:monospace; font-size:9px; color:#7F868B; padding:16px 0 0 0; border-bottom:0; }
+.total td { font-size:16px; font-weight:bold; border-bottom:2px solid #12181F; border-top:0; }
+</style></head>
+<body>
+
+<!-- COLOUR KEY (brand #22C58B, R+G+B 370 = cool, under 380)
+     GROUND #12181F  PAPER #F2F3EF  WHITE #FFFFFF (flow pages)  HAIRLINE #C9CCC6  MUTED #555B60
+     On dark: hairline #2B333C, muted #9AA1A6. Footers #7F868B.
+     ACCENT-LIGHT #85DFBF (on dark)  ACCENT-DARK #22C58B (on white; strokes, markers, type 24 px+)
+     TINT #E4F8F1 (flow header band)  DEEP #083123 (cover status bar) -->
+
+<!-- 1. COVER: facsimile, dark console. Masthead, status block, timestamped three-word title, dot-grid route, log tail, status bar. -->
+<div class="page fx" data-ir="facsimile">
+  <div style="position:absolute;left:56px;top:51px;width:10px;height:10px;background:#85DFBF;"></div>
+  <div style="position:absolute;left:76px;top:47px;width:360px;font-size:13px;font-weight:bold;color:#F2F3EF;">NORTHVANE SECURITY</div>
+  <div class="mono" style="position:absolute;left:438px;top:49px;width:300px;text-align:right;font-size:10px;color:#9AA1A6;">MDR / INCIDENT RESPONSE / EXPOSURE</div>
+  <div style="position:absolute;left:56px;top:78px;width:682px;border-top:1px solid #2B333C;"></div>
+
+  <!-- status block -->
+  <div class="mono" style="position:absolute;left:56px;top:104px;width:110px;font-size:10px;line-height:20px;color:#9AA1A6;">DOCUMENT<br>PREPARED FOR<br>DATE<br>STATUS</div>
+  <div class="mono" style="position:absolute;left:176px;top:104px;width:300px;font-size:11px;line-height:20px;color:#F2F3EF;">Proposal NV-01<br>[Client.Company]<br>[Proposal.Date]<br><span style="color:#85DFBF;">&#9632; Open for review</span></div>
+  <div class="mono" style="position:absolute;left:500px;top:104px;width:110px;font-size:10px;line-height:20px;color:#9AA1A6;">COVERAGE<br>SOC REGIONS<br>CONTAIN, MEDIAN<br>CLASSIFICATION</div>
+  <div class="mono" style="position:absolute;left:618px;top:104px;width:120px;text-align:right;font-size:11px;line-height:20px;color:#F2F3EF;">24/7/365<br>3<br>14 min<br>Confidential</div>
+  <div style="position:absolute;left:56px;top:204px;width:682px;border-top:1px solid #2B333C;"></div>
+
+  <!-- title: three verbs, each stamped with elapsed time -->
+  <div class="mono" style="position:absolute;left:56px;top:290px;width:100px;font-size:11px;color:#9AA1A6;">T+00:00</div>
+  <div style="position:absolute;left:176px;top:262px;width:560px;font-size:72px;line-height:80px;font-weight:bold;color:#F2F3EF;">Seen.</div>
+  <div class="mono" style="position:absolute;left:56px;top:370px;width:100px;font-size:11px;color:#9AA1A6;">T+00:04</div>
+  <div style="position:absolute;left:176px;top:342px;width:560px;font-size:72px;line-height:80px;font-weight:bold;color:#F2F3EF;">Triaged.</div>
+  <div class="mono" style="position:absolute;left:56px;top:450px;width:100px;font-size:11px;color:#85DFBF;">T+00:14</div>
+  <div style="position:absolute;left:176px;top:422px;width:560px;font-size:72px;line-height:80px;font-weight:bold;color:#85DFBF;">Contained.</div>
+  <div style="position:absolute;left:176px;top:524px;width:420px;font-size:13px;line-height:20px;color:#9AA1A6;">Managed detection and response for [Client.Company]: one team watching, one plan for every alert.</div>
+
+  <!-- SIGNATURE GRAPHIC: 14 x 6 dot grid, one accent route through five dots to a ringed, contained host -->
+  <svg style="position:absolute;left:0px;top:600px;" width="794" height="330" viewBox="0 0 794 330" xmlns="http://www.w3.org/2000/svg">
+    <g fill="#9AA1A6">
+      <circle cx="56" cy="30" r="1.5"/><circle cx="108" cy="30" r="1.5"/><circle cx="160" cy="30" r="1.5"/><circle cx="212" cy="30" r="1.5"/><circle cx="264" cy="30" r="1.5"/><circle cx="316" cy="30" r="1.5"/><circle cx="368" cy="30" r="1.5"/><circle cx="420" cy="30" r="1.5"/><circle cx="472" cy="30" r="1.5"/><circle cx="524" cy="30" r="1.5"/><circle cx="576" cy="30" r="1.5"/><circle cx="628" cy="30" r="1.5"/><circle cx="680" cy="30" r="1.5"/><circle cx="732" cy="30" r="1.5"/>
+      <circle cx="56" cy="82" r="1.5"/><circle cx="108" cy="82" r="1.5"/><circle cx="160" cy="82" r="1.5"/><circle cx="212" cy="82" r="1.5"/><circle cx="264" cy="82" r="1.5"/><circle cx="316" cy="82" r="1.5"/><circle cx="368" cy="82" r="1.5"/><circle cx="420" cy="82" r="1.5"/><circle cx="472" cy="82" r="1.5"/><circle cx="524" cy="82" r="1.5"/><circle cx="576" cy="82" r="1.5"/><circle cx="628" cy="82" r="1.5"/>
+      <circle cx="56" cy="134" r="1.5"/><circle cx="108" cy="134" r="1.5"/><circle cx="160" cy="134" r="1.5"/><circle cx="212" cy="134" r="1.5"/><circle cx="264" cy="134" r="1.5"/><circle cx="316" cy="134" r="1.5"/><circle cx="368" cy="134" r="1.5"/><circle cx="420" cy="134" r="1.5"/><circle cx="472" cy="134" r="1.5"/><circle cx="524" cy="134" r="1.5"/><circle cx="576" cy="134" r="1.5"/><circle cx="628" cy="134" r="1.5"/>
+      <circle cx="56" cy="186" r="1.5"/><circle cx="108" cy="186" r="1.5"/><circle cx="160" cy="186" r="1.5"/><circle cx="212" cy="186" r="1.5"/><circle cx="264" cy="186" r="1.5"/><circle cx="316" cy="186" r="1.5"/><circle cx="368" cy="186" r="1.5"/><circle cx="420" cy="186" r="1.5"/><circle cx="472" cy="186" r="1.5"/><circle cx="524" cy="186" r="1.5"/><circle cx="576" cy="186" r="1.5"/><circle cx="628" cy="186" r="1.5"/><circle cx="680" cy="186" r="1.5"/><circle cx="732" cy="186" r="1.5"/>
+      <circle cx="56" cy="238" r="1.5"/><circle cx="108" cy="238" r="1.5"/><circle cx="160" cy="238" r="1.5"/><circle cx="212" cy="238" r="1.5"/><circle cx="264" cy="238" r="1.5"/><circle cx="316" cy="238" r="1.5"/><circle cx="368" cy="238" r="1.5"/><circle cx="420" cy="238" r="1.5"/><circle cx="472" cy="238" r="1.5"/><circle cx="524" cy="238" r="1.5"/><circle cx="576" cy="238" r="1.5"/><circle cx="628" cy="238" r="1.5"/><circle cx="680" cy="238" r="1.5"/><circle cx="732" cy="238" r="1.5"/>
+      <circle cx="56" cy="290" r="1.5"/><circle cx="108" cy="290" r="1.5"/><circle cx="160" cy="290" r="1.5"/><circle cx="212" cy="290" r="1.5"/><circle cx="264" cy="290" r="1.5"/><circle cx="316" cy="290" r="1.5"/><circle cx="368" cy="290" r="1.5"/><circle cx="420" cy="290" r="1.5"/><circle cx="472" cy="290" r="1.5"/><circle cx="524" cy="290" r="1.5"/><circle cx="576" cy="290" r="1.5"/><circle cx="628" cy="290" r="1.5"/><circle cx="680" cy="290" r="1.5"/><circle cx="732" cy="290" r="1.5"/>
+    </g>
+    <polyline fill="none" stroke="#85DFBF" stroke-width="3" stroke-linejoin="miter" points="108,238 264,238 368,134 524,134 628,82"/>
+    <g fill="#85DFBF"><circle cx="108" cy="238" r="4"/><circle cx="264" cy="238" r="4"/><circle cx="368" cy="134" r="4"/><circle cx="524" cy="134" r="4"/></g>
+    <circle cx="628" cy="82" r="6" fill="#85DFBF"/><circle cx="628" cy="82" r="14" fill="none" stroke="#85DFBF" stroke-width="1"/>
+    <line x1="0" y1="326" x2="794" y2="326" stroke="#2B333C" stroke-width="1"/>
+  </svg>
+  <div class="mono" style="position:absolute;left:92px;top:850px;width:120px;font-size:9px;color:#9AA1A6;">01 ENDPOINT</div>
+  <div class="mono" style="position:absolute;left:248px;top:850px;width:120px;font-size:9px;color:#9AA1A6;">02 CORRELATE</div>
+  <div class="mono" style="position:absolute;left:380px;top:746px;width:120px;font-size:9px;color:#9AA1A6;">03 TRIAGE</div>
+  <div class="mono" style="position:absolute;left:536px;top:746px;width:120px;font-size:9px;color:#9AA1A6;">04 ANALYST</div>
+  <div class="mono" style="position:absolute;left:656px;top:666px;width:90px;font-size:9px;line-height:13px;color:#85DFBF;">FIG. 01 /<br>CONTAINED</div>
+  <div style="position:absolute;left:656px;top:696px;width:90px;font-size:10px;line-height:14px;color:#9AA1A6;">Four hops from alert to isolated host.</div>
+
+  <!-- log tail -->
+  <div class="mono" style="position:absolute;left:56px;top:950px;width:682px;font-size:9px;line-height:16px;color:#9AA1A6;">T+00:00:00&#160;&#160;edr&#160;&#160;&#160;&#160;&#160;alert.raised&#160;&#160;&#160;&#160;&#160;&#160;severity=high&#160;&#160;&#160;host=wks-0221<br>T+00:04:12&#160;&#160;soc&#160;&#160;&#160;&#160;&#160;triage.assigned&#160;&#160;&#160;analyst=on-shift&#160;&#160;queue=p1<br><span style="color:#85DFBF;">T+00:14:37&#160;&#160;ir&#160;&#160;&#160;&#160;&#160;&#160;host.isolated&#160;&#160;&#160;&#160;&#160;status=contained&#160;&#160;notify=[Client.Company]</span></div>
+
+  <!-- status bar -->
+  <div style="position:absolute;left:0px;top:1079px;width:794px;height:44px;background:#083123;"></div>
+  <div class="mono" style="position:absolute;left:56px;top:1095px;width:420px;font-size:9px;color:#85DFBF;">&#9632; PREPARED BY [Sender.FirstName] [Sender.LastName]</div>
+  <div class="mono" style="position:absolute;left:438px;top:1095px;width:300px;text-align:right;font-size:9px;color:#9AA1A6;">northvane.example / NV-01</div>
+</div>
+
+<!-- 2. WHO WE ARE: facsimile, dark. Spec block of four metrics, one hero numeral, rect-and-line architecture diagram. -->
+<div class="page fx" data-ir="facsimile">
+  <div style="position:absolute;left:56px;top:51px;width:10px;height:10px;background:#85DFBF;"></div>
+  <div style="position:absolute;left:76px;top:47px;width:360px;font-size:13px;font-weight:bold;color:#F2F3EF;">NORTHVANE SECURITY</div>
+  <div class="mono" style="position:absolute;left:438px;top:49px;width:300px;text-align:right;font-size:10px;font-weight:bold;color:#85DFBF;">01 / WHO WE ARE</div>
+  <div style="position:absolute;left:56px;top:78px;width:682px;border-top:1px solid #2B333C;"></div>
+  <div style="position:absolute;left:56px;top:112px;width:682px;font-size:40px;line-height:46px;font-weight:bold;color:#F2F3EF;">A security operations centre<br><span style="color:#85DFBF;">that never logs off.</span></div>
+
+  <!-- hero numeral -->
+  <div style="position:absolute;left:50px;top:236px;width:300px;font-size:200px;line-height:200px;font-weight:bold;color:#85DFBF;">14</div>
+  <div style="position:absolute;left:300px;top:270px;width:100px;font-size:36px;line-height:40px;font-weight:bold;color:#85DFBF;">min</div>
+  <div style="position:absolute;left:300px;top:320px;width:150px;font-size:11px;line-height:16px;color:#9AA1A6;">median time from first alert to a contained host, last 12 months</div>
+
+  <!-- spec block: three facts, each with a mark that draws it -->
+  <div style="position:absolute;left:470px;top:250px;width:268px;border-top:1px solid #2B333C;"></div>
+  <div class="mono" style="position:absolute;left:470px;top:262px;width:150px;font-size:9px;color:#9AA1A6;">COVERAGE</div>
+  <div class="mono" style="position:absolute;left:618px;top:260px;width:120px;text-align:right;font-size:13px;font-weight:bold;color:#F2F3EF;">24 / 24 h</div>
+  <svg style="position:absolute;left:470px;top:284px;" width="268" height="10" viewBox="0 0 268 10" xmlns="http://www.w3.org/2000/svg"><line x1="0" y1="5" x2="268" y2="5" stroke="#85DFBF" stroke-width="10" stroke-dasharray="9 2"/></svg>
+  <div style="position:absolute;left:470px;top:310px;width:268px;border-top:1px solid #2B333C;"></div>
+  <div class="mono" style="position:absolute;left:470px;top:322px;width:150px;font-size:9px;color:#9AA1A6;">SOC REGIONS</div>
+  <div class="mono" style="position:absolute;left:618px;top:320px;width:120px;text-align:right;font-size:13px;font-weight:bold;color:#F2F3EF;">3</div>
+  <svg style="position:absolute;left:470px;top:344px;" width="268" height="10" viewBox="0 0 268 10" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="86" height="10" fill="#85DFBF"/><rect x="91" y="0" width="86" height="10" fill="#85DFBF"/><rect x="182" y="0" width="86" height="10" fill="#85DFBF"/></svg>
+  <div style="position:absolute;left:470px;top:370px;width:268px;border-top:1px solid #2B333C;"></div>
+  <div class="mono" style="position:absolute;left:470px;top:382px;width:150px;font-size:9px;color:#9AA1A6;">RENEWAL RATE</div>
+  <div class="mono" style="position:absolute;left:618px;top:380px;width:120px;text-align:right;font-size:13px;font-weight:bold;color:#F2F3EF;">94%</div>
+  <svg style="position:absolute;left:470px;top:404px;" width="268" height="10" viewBox="0 0 268 10" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="4" width="268" height="2" fill="#2B333C"/><rect x="0" y="0" width="252" height="10" fill="#85DFBF"/></svg>
+  <div style="position:absolute;left:470px;top:430px;width:268px;border-top:1px solid #2B333C;"></div>
+
+  <!-- architecture diagram -->
+  <div class="mono" style="position:absolute;left:56px;top:560px;width:400px;font-size:9px;color:#85DFBF;">FIG. 02 / HOW A SIGNAL MOVES</div>
+  <div style="position:absolute;left:56px;top:578px;width:500px;font-size:11px;line-height:16px;color:#9AA1A6;">Your telemetry stays yours. We read it, decide, and act inside the limits you approve.</div>
+  <svg style="position:absolute;left:0px;top:620px;" width="794" height="300" viewBox="0 0 794 300" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none" stroke="#9AA1A6" stroke-width="1">
+      <rect x="56" y="20" width="150" height="200"/>
+      <rect x="233" y="70" width="150" height="100"/>
+      <rect x="410" y="70" width="150" height="100"/>
+      <line x1="206" y1="60" x2="220" y2="60"/><line x1="206" y1="100" x2="220" y2="100"/><line x1="206" y1="140" x2="220" y2="140"/><line x1="206" y1="180" x2="220" y2="180"/>
+      <line x1="220" y1="60" x2="220" y2="180"/><line x1="220" y1="120" x2="233" y2="120"/>
+    </g>
+    <line x1="383" y1="120" x2="410" y2="120" stroke="#85DFBF" stroke-width="3"/>
+    <line x1="560" y1="120" x2="587" y2="120" stroke="#85DFBF" stroke-width="3"/>
+    <rect x="587" y="70" width="151" height="100" fill="none" stroke="#85DFBF" stroke-width="1"/>
+    <circle cx="587" cy="120" r="4" fill="#85DFBF"/>
+    <line x1="0" y1="270" x2="794" y2="270" stroke="#2B333C" stroke-width="1"/>
+  </svg>
+  <div class="mono" style="position:absolute;left:68px;top:652px;width:130px;font-size:9px;color:#9AA1A6;">YOUR ESTATE</div>
+  <div class="mono" style="position:absolute;left:68px;top:674px;width:130px;font-size:11px;line-height:40px;color:#F2F3EF;">endpoints<br>cloud<br>identity<br>email</div>
+  <div class="mono" style="position:absolute;left:245px;top:702px;width:130px;font-size:9px;color:#9AA1A6;">PLATFORM</div>
+  <div style="position:absolute;left:245px;top:720px;width:130px;font-size:13px;line-height:17px;font-weight:bold;color:#F2F3EF;">Correlate and enrich</div>
+  <div class="mono" style="position:absolute;left:422px;top:702px;width:130px;font-size:9px;color:#9AA1A6;">SOC</div>
+  <div style="position:absolute;left:422px;top:720px;width:130px;font-size:13px;line-height:17px;font-weight:bold;color:#F2F3EF;">Analyst decides</div>
+  <div class="mono" style="position:absolute;left:599px;top:702px;width:130px;font-size:9px;color:#85DFBF;">RESPONSE</div>
+  <div style="position:absolute;left:599px;top:720px;width:130px;font-size:13px;line-height:17px;font-weight:bold;color:#85DFBF;">Isolate, block, report</div>
+  <div class="mono" style="position:absolute;left:245px;top:806px;width:493px;font-size:9px;line-height:14px;color:#9AA1A6;">Pre-approved actions run without waiting. Anything outside them goes to your named contact first.</div>
+
+  <div class="mono" style="position:absolute;left:56px;top:1068px;width:682px;font-size:9px;color:#7F868B;">Figures: placeholders for a fictional firm. Replace with published, sourced facts.</div>
+</div>
+
+<!-- 3. PRIORITIES AND APPROACH: flow page -->
+<div class="page flow">
+  <header><table><tr><td style="font-weight:bold;">&#9632; NORTHVANE SECURITY</td><td>NV-01 / [Client.Company]</td><td style="text-align:right;">STATUS: OPEN</td></tr></table></header>
+  <div class="eyebrow" style="margin-top:40px;"><span class="ac">&#9632;</span> 02 / PRIORITIES AND APPROACH</div>
+  <p style="font-family:Helvetica, Arial, sans-serif; font-weight:bold; font-size:40px; line-height:44px; margin:14px 0 18px 0; color:#12181F; ">What [Client.Company] needs<br><span class="ac">at 3 a.m. on a Sunday.</span></p>
+  <table style="margin-top:8px;">
+    <tr><td class="key">CONTEXT</td><td>[Project.Context]</td></tr>
+    <tr><td class="key">OUTCOMES</td><td>[Project.Outcomes]</td></tr>
+  </table>
+  <h3 style="margin-top:34px;">How every alert is handled</h3>
+  <table>
+    <tr><td class="hd" style="width:64px;">STEP</td><td class="hd" style="width:130px;">STAGE</td><td class="hd">WHAT HAPPENS</td><td class="hd" style="width:90px;">TARGET</td></tr>
+    <tr><td class="id">01</td><td><b>Detect</b></td><td>Endpoint, cloud, identity and email signals stream into one queue.</td><td class="mono" style="font-size:11px;">continuous</td></tr>
+    <tr><td class="id">02</td><td><b>Triage</b></td><td>An analyst confirms or dismisses the alert and sets its severity.</td><td class="mono" style="font-size:11px;">T+5 min</td></tr>
+    <tr><td class="id">03</td><td><b>Contain</b></td><td>Pre-approved actions isolate the host, revoke the session or block the sender.</td><td class="mono" style="font-size:11px;">T+15 min</td></tr>
+    <tr><td class="id">04</td><td><b>Harden</b></td><td>We close the gap that let it in and report it to your team in plain language.</td><td class="mono" style="font-size:11px;">T+5 days</td></tr>
+  </table>
+  <p style="margin-top:16px;color:#555B60;font-size:11px;">Targets are sample values. Replace them with the service levels in this agreement.</p>
+  <footer><table><tr><td>NORTHVANE // CONFIDENTIAL</td><td style="text-align:right;"><span data-ir="page-number">3 / 6</span></td></tr></table></footer>
+</div>
+
+<!-- 4. SCOPE AND TIMELINE: flow page, spec tables -->
+<div class="page flow">
+  <header><table><tr><td style="font-weight:bold;">&#9632; NORTHVANE SECURITY</td><td>NV-01 / [Client.Company]</td><td style="text-align:right;">STATUS: OPEN</td></tr></table></header>
+  <div class="eyebrow" style="margin-top:40px;"><span class="ac">&#9632;</span> 03 / SCOPE AND TIMELINE</div>
+  <p style="font-family:Helvetica, Arial, sans-serif; font-weight:bold; font-size:40px; line-height:44px; margin:14px 0 18px 0; color:#12181F; ">Live in two phases.<br><span class="ac">Watched from day one.</span></p>
+  <p>[Project.Scope]</p>
+  <table style="margin-top:14px;">
+    <tr><td class="hd" style="width:64px;">ID</td><td class="hd">PHASE</td><td class="hd">DELIVERABLE</td><td class="hd" style="width:110px;">TIMING</td></tr>
+    <tr><td class="id">PH-01</td><td>[Phase.One]</td><td>[Deliverable.One]</td><td>[Timeline.One]</td></tr>
+    <tr><td class="id">PH-02</td><td>[Phase.Two]</td><td>[Deliverable.Two]</td><td>[Timeline.Two]</td></tr>
+  </table>
+  <h3 style="margin-top:34px;">Service levels</h3>
+  <table>
+    <tr><td class="hd" style="width:64px;">SEV</td><td class="hd">MEANING</td><td class="hd" style="width:120px;">ACKNOWLEDGE</td><td class="hd" style="width:110px;">CONTAIN</td></tr>
+    <tr><td class="id"><span class="ac">&#9632;</span> P1</td><td>Active intrusion or data at risk</td><td>[SLA.P1Acknowledge]</td><td>[SLA.P1Contain]</td></tr>
+    <tr><td class="id">P2</td><td>Confirmed threat, no spread yet</td><td>[SLA.P2Acknowledge]</td><td>[SLA.P2Contain]</td></tr>
+    <tr><td class="id">P3</td><td>Suspicious activity, needs review</td><td>[SLA.P3Acknowledge]</td><td>Next business day</td></tr>
+  </table>
+  <div style="display:flex;margin-top:26px;">
+    <div style="width:310px;"><h3>Assumptions</h3><p>[Project.Assumptions]</p></div>
+    <div style="width:30px;"></div>
+    <div style="width:310px;"><h3>Not included</h3><p>[Project.Exclusions]</p></div>
+  </div>
+  <footer><table><tr><td>NORTHVANE // CONFIDENTIAL</td><td style="text-align:right;"><span data-ir="page-number">4 / 6</span></td></tr></table></footer>
+</div>
+
+<!-- 5. INVESTMENT: flow page, total, three tiers (recommended outlined), fee table -->
+<div class="page flow">
+  <header><table><tr><td style="font-weight:bold;">&#9632; NORTHVANE SECURITY</td><td>NV-01 / [Client.Company]</td><td style="text-align:right;">STATUS: OPEN</td></tr></table></header>
+  <div class="eyebrow" style="margin-top:40px;"><span class="ac">&#9632;</span> 04 / INVESTMENT</div>
+  <p style="font-family:Helvetica, Arial, sans-serif; font-weight:bold; font-size:40px; line-height:44px; margin:14px 0 18px 0; color:#12181F; ">One annual fee.<br><span class="ac">No per-incident surprises.</span></p>
+  <div style="display:flex;margin-top:22px;">
+    <div style="width:400px;">
+      <div class="eyebrow" style="color:#555B60;">TOTAL, FIRST YEAR (USD)</div>
+      <p style="font-size:64px;line-height:72px;font-weight:bold;color:#12181F;margin:4px 0 0 0;">[Fee.Total]</p>
+    </div>
+    <div style="width:250px;">
+      <div class="eyebrow" style="color:#555B60;">WHAT IT COVERS</div>
+      <p style="margin-top:8px;">[Fee.Includes]</p>
+    </div>
+  </div>
+  <div style="display:flex;margin-top:24px;">
+    <div style="flex:1;border:1px solid #C9CCC6;padding:14px 14px 4px 14px;">
+      <div class="eyebrow" style="color:#555B60;">TIER 1 / MONITOR</div>
+      <p style="margin-top:8px;">24/7 detection and triage. You act on our findings.</p>
+    </div>
+    <div style="width:12px;"></div>
+    <div style="flex:1;border:2px solid #22C58B;padding:13px 13px 3px 13px;">
+      <div class="eyebrow"><span class="ac">&#9632;</span> TIER 2 / RESPOND</div>
+      <p style="margin-top:8px;">Monitor, plus pre-approved containment. Recommended.</p>
+    </div>
+    <div style="width:12px;"></div>
+    <div style="flex:1;border:1px solid #C9CCC6;padding:14px 14px 4px 14px;">
+      <div class="eyebrow" style="color:#555B60;">TIER 3 / ASSURE</div>
+      <p style="margin-top:8px;">Respond, plus incident response retainer and quarterly testing.</p>
+    </div>
+  </div>
+  <table style="margin-top:26px;">
+    <tr><td class="hd" style="width:64px;">ID</td><td class="hd">SERVICE</td><td class="hd" style="width:140px;">FEE (USD)</td></tr>
+    <tr><td class="id">FE-01</td><td>[Phase.One]</td><td>[Fee.One]</td></tr>
+    <tr><td class="id">FE-02</td><td>[Phase.Two]</td><td>[Fee.Two]</td></tr>
+    <tr class="total"><td></td><td>Total</td><td>[Fee.Total]</td></tr>
+  </table>
+  <div style="display:flex;margin-top:22px;">
+    <div style="width:310px;"><h3>Payment terms</h3><p>[Fee.PaymentTerms]</p></div>
+    <div style="width:30px;"></div>
+    <div style="width:310px;"><h3>Valid until</h3><p>[Proposal.ValidUntil]</p></div>
+  </div>
+  <footer><table><tr><td>NORTHVANE // CONFIDENTIAL</td><td style="text-align:right;"><span data-ir="page-number">5 / 6</span></td></tr></table></footer>
+</div>
+
+<!-- 6. ACCEPTANCE: flow page, fields with roles -->
+<div class="page flow">
+  <header><table><tr><td style="font-weight:bold;">&#9632; NORTHVANE SECURITY</td><td>NV-01 / [Client.Company]</td><td style="text-align:right;">STATUS: OPEN</td></tr></table></header>
+  <div class="eyebrow" style="margin-top:40px;"><span class="ac">&#9632;</span> 05 / ACCEPTANCE</div>
+  <p style="font-family:Helvetica, Arial, sans-serif; font-weight:bold; font-size:40px; line-height:44px; margin:14px 0 18px 0; color:#12181F; ">Sign once.<br><span class="ac">We start watching.</span></p>
+  <p>[Agreement.Terms]</p>
+  <div style="border-top:2px solid #12181F;margin:28px 0 18px 0;"></div>
+  <div style="display:flex;">
+    <div style="width:300px;">
+      <div class="eyebrow" style="color:#555B60;">FOR [Client.Company]</div>
+      <div data-ir-field="signature" data-ir-name="client-signature" data-ir-role="Client" style="margin-top:26px;width:260px;height:56px;border-bottom:1px solid #12181F;">Sign here</div>
+      <p style="margin-top:14px;"><span data-ir-field="text" data-ir-name="client-name" data-ir-role="Client">Full name</span></p>
+      <p><span data-ir-field="text" data-ir-name="client-title" data-ir-role="Client">Title</span></p>
+      <p><span data-ir-field="date" data-ir-name="client-date" data-ir-role="Client">Date signed</span></p>
+    </div>
+    <div style="width:50px;"></div>
+    <div style="width:300px;">
+      <div class="eyebrow" style="color:#555B60;">FOR NORTHVANE SECURITY</div>
+      <div data-ir-field="signature" data-ir-name="sender-signature" data-ir-role="Sender" style="margin-top:26px;width:260px;height:56px;border-bottom:1px solid #12181F;">Sign here</div>
+      <p style="margin-top:14px;"><span data-ir-field="text" data-ir-name="sender-name" data-ir-role="Sender">Full name</span></p>
+      <p><span data-ir-field="text" data-ir-name="sender-title" data-ir-role="Sender">Title</span></p>
+      <p><span data-ir-field="date" data-ir-name="sender-date" data-ir-role="Sender">Date signed</span></p>
+    </div>
+  </div>
+  <table style="margin-top:40px;">
+    <tr><td class="key">NEXT</td><td>Onboarding call within two business days of signature. Sensors deploy in phase one; monitoring starts the day the first one reports.</td></tr>
+  </table>
+  <footer><table><tr><td>NORTHVANE // CONFIDENTIAL</td><td style="text-align:right;"><span data-ir="page-number">6 / 6</span></td></tr></table></footer>
+</div>
+</body></html>

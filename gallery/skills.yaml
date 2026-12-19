@@ -28,3 +28,12 @@ skills:
       before: gallery/media/pandadoc-process-steps/before-list.webp
       after: gallery/media/pandadoc-process-steps/after-strip.webp
       alt: Proposal whose numbered next steps become coloured step tiles in the proposal's teal
+  - name: pandadoc-template-designer
+    title: Branded proposal & agreement template in 10 design directions
+    summary: Designs a six-page proposal, engagement letter or SOW template in a company's own brand across ten art-directed styles (Cover Story, Boardroom Exhibit, Swiss Timetable, Blueprint Sheet, Soft Bento, Open Letter, Counsel's Brief, Studio Monograph, Clinical Chart, Signal Console), complete with [Token] variables and Client/Sender signature fields.
+    status: experimental
+    prompt: "Design a proposal template for Alder & Finch Advisory (alderfinch.example) with client and sender signatures."
+    media:
+      before: gallery/media/pandadoc-template-designer/after-covers.webp
+      after: gallery/media/pandadoc-template-designer/after-covers.webp
+      alt: Ten art-directed PandaDoc proposal template covers across distinct industries and brand palettes

@@ -22,6 +22,8 @@ jobs:
         run: python3 evals/pandadoc-process-steps/test_build.py
       - name: Spreadsheet table offline tests
         run: python3 evals/pandadoc-spreadsheet-table/test_build.py
+      - name: Template designer offline tests
+        run: python3 evals/pandadoc-template-designer/test_build.py
       - name: README gallery is up to date
         run: python3 scripts/build_gallery.py --check
       - uses: actions/setup-node@v4

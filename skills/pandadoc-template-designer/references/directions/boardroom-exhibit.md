@@ -1,0 +1,25 @@
+# 02 Boardroom Exhibit - recipe (as built: references/example-boardroom-exhibit.html, Corvane, brand #2F5BEA)
+Validated with 0 warnings. Use for ROI-led SaaS, finance, renewals. Never use without at least one sourced client or firm number.
+
+**Colour.** Every page on PAPER (cool #F2F3EF / warm #F4F1EA), ink = GROUND. AD = the one highlighted mark per exhibit, eyebrows, "EXHIBIT n" labels, [Fee.Total]. Every other mark GREY BAR = on-dark muted (#9AA1A6 cool / #A8A397 warm). TINT only on facsimile pages (cover plate, "So what" panel). No AL, no DEEP, no dark pages, no italics anywhere.
+**Type.** Action titles Arial bold 24/31 (facsimile) and the flow title 26/33 as a `<p>` styled like h2 (a `<br>` inside a flow `<h2>` becomes a space), two lines, each a full-sentence claim. Georgia regular for numerals (200 / 96 / 64) and the "So what" sentence (28 on p2, 18 on flow). Labels Arial bold 10 AD caps typed by hand. Captions 11 muted; sources 9 footer colour, on every exhibit.
+
+**Cover (facsimile 794x1123, paper).** Masthead: name 13 bold at 56,48; service line 10 muted right-aligned at 438,50 w300; 1 px ink rule at top 78.
+- "PROPOSAL FOR" 10 bold AD at top 110; [Client.Company] Georgia 26 at top 128.
+- "EXHIBIT 1" at 56,206 + exhibit caption at 140,206 (10 muted).
+- Hero: `[KPI]` Georgia 200/200 at left 46, top 236. Keep the token name <= 5 chars (a longer name cannot fit at 200 px) and the real value <= 4 chars ("38%", "-41%", "3.2x").
+- "READ AS" note: 1 px hairline at x560 top 300 h120; label at 578,300; 11/16 muted sentence at 578,318 w160.
+- Claim `[Outcome.Headline]` Arial bold 24/31 at 56,460 w600; source line 9 px at top 530.
+- Exhibit plate: TINT rect 0,600 794x360. SVG at 0,600 794x360: axis x192 y66-300 ink; gridlines x328/464/600/736 hairline; "Today" bar rect 192,90 520x64 GREY; "With <firm>" bar 192,190 330x64 AD; dashed ink drop line x712 y90-282; AD 2 px bracket y272 from 522 to 712 with end ticks. HTML labels: bar names 13 bold at 56,704 / 56,804 (+ 11 muted sub-caption 18 below), "Gap closed: [KPI]" 11 bold AD at 522,886, "schematic" source line at 56,928.
+- Meta: 2 px ink rule top 984; PREPARED FOR / DATE / PREPARED BY labels 9 bold muted at top 1002, x 56/300/500; values 13 at top 1018; web address and "PROPOSAL / CONFIDENTIAL" (mono) 9 px at top 1078.
+
+**P2 Who we are (facsimile).** Header 10 bold + "01 / WHO WE ARE" AD right, ink rule top 70. "EXHIBIT 2" top 98; action title top 116 (2 lines); caption top 190. Column chart SVG at 56,216 682x280: 13 bars w34 step 52 from x12, baseline y270, one AD bar (the claim's week), dashed threshold y240 with mono label right, 1 px AD leader up to an HTML annotation (11 bold AD + 11 muted). Mono week labels at top 492. Source top 514; hairline 546. Two Georgia 96 numerals at tops 562 (x50 and x424, vertical hairline x400), captions top 668. "WHAT WE RUN" ruled list: label at 56,730, rows at x192 every 36 px with hairlines. TINT "So what" panel 0,892 to page foot: label 56,924, Georgia 28/36 sentence at 192,918 w546.
+
+**Flow pages 3-6** (padding 56/72/64/72, two-cell header/footer tables, same on every page): eyebrow "0n / SECTION · EXHIBIT n"; action-title h2; caption; ONE exhibit; source line; body; then "So what" = 2 px ink top rule + AD label + Georgia 18 sentence.
+- P3 driver tree as a TABLE: root cell rowspan 3 (Georgia 20), then a 4 px connector column made of FILLED table cells (GREY, AD for the biggest driver, GREY) beside each branch row, text cells `height:64px; vertical-align:middle; padding-left:10px`. Never put SVGs inside table cells: PandaDoc pulls them out and draws them above the table (validation does not catch it).
+- P4 Gantt: ONE 650x18 timeline SVG strip ABOVE the scope table (hairline track + GREY bars, go-live bar AD), week labels in a borderless table under it; the scope table itself has no bar column. Per-row SVGs in table cells break in PandaDoc.
+- P5: [Fee.Total] Georgia 64 AD + "what it covers"; Good/Better/Best = flex row of three 200 px boxes, 1 px hairline border, recommended 2 px AD border (padding 13 vs 14 to keep size); label "OPTION B, RECOMMENDED" (one line, never a tier name + "recommended" - wraps). Then fee table + Georgia 20 total row.
+- P6: action title with [Proposal.ValidUntil]; terms; 2-row "what happens after you sign" table; 2 px rule; 8 fields exactly as SKILL.md.
+
+**Critique checks.** One AD mark per exhibit (count them). Every exhibit has caption + source. Every title is a sentence a CFO could repeat, not a topic ("Investment" fails). No italics. Bar lengths labelled "schematic" unless they are real data. [KPI] value fits 4 chars. Swap test: the cover metric and the bar names must be the firm's own unit of value.
+**Gotchas.** Facsimile tokens render at full size in the template, so a long token name at 200 px overflows - name hero tokens short. Borders on flow-page boxes survived (no warning). The 2 px rule div on flow pages becomes a picture (harmless). Option boxes: 3 x 160 px + 2 x 13 px gaps; PandaDoc spreads flex columns, so 3 x 176 already ran ~10 px past the margin. Right-aligned numbers in table cells come out left-aligned.

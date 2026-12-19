@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<!-- Fictional sample firm; all facts are placeholders - replace with sourced facts -->
+<html><head><meta charset="utf-8"><title>Tilepath - Proposal</title>
+<style>
+@page { size: A4; }
+body { margin:0; font-family: Arial, Helvetica, sans-serif; color:#1F173F; }
+.page { width:794px; box-sizing:border-box; background:#EFEBFE; }
+.fx { height:1123px; overflow:hidden; position:relative; }
+.a { position:absolute; }
+.t { position:absolute; background:#FFFFFF; border-radius:20px; box-shadow:0 1px 3px rgba(31,23,63,0.08); }
+.lbl { font-size:11px; font-weight:bold; color:#4A3796; }
+.flow { padding:48px 48px 56px 48px; }
+.eyebrow { font-size:11px; font-weight:bold; color:#4A3796; }
+h2 { font-family:Arial, Helvetica, sans-serif; font-weight:bold; font-size:40px; line-height:44px; margin:12px 0 24px 0; color:#1F173F; }
+h3 { font-family:Arial, Helvetica, sans-serif; font-weight:bold; font-size:16px; line-height:22px; margin:0 0 8px 0; color:#1F173F; }
+p { font-size:13.5px; line-height:21px; margin:0 0 10px 0; }
+.box { background:#FFFFFF; padding:24px; }
+.deep { background:#1F173F; padding:24px; color:#FFFFFF; }
+table { width:100%; border-collapse:collapse; }
+td, td.hd { font-size:13px; padding:14px 16px; text-align:left; vertical-align:top; }
+</style></head>
+<body>
+
+<!-- COLOUR KEY (brand #7B5CFA, cool, light: R+G+B 465).
+     BRAND/AL #7B5CFA (the one brand tile per page, large type on white)  AD #4A3796 (labels, small text, numerals on white)
+     TINT #EFEBFE (page ground)  DEEP #1F173F (ink, one deep tile per page)  WHITE #FFFFFF (tiles)
+     HAIRLINE #C9CCC6  MUTED #555B60  FOOTER #7F868B
+     Rounded corners (20-28 px) and the soft shadow live on facsimile pages only; flow pages use square tiles. -->
+
+<!-- 1. COVER: TINT ground, one large brand tile with 84 px title and the tile-path figure, then small tiles. -->
+<div class="page fx" data-ir="facsimile">
+  <svg class="a" style="left:32px;top:32px;" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <rect x="0" y="13" width="11" height="11" rx="3" fill="#7B5CFA"/><rect x="13" y="13" width="11" height="11" rx="3" fill="#7B5CFA"/><rect x="13" y="0" width="11" height="11" rx="3" fill="#1F173F"/>
+  </svg>
+  <div class="a" style="left:64px;top:33px;width:200px;font-size:20px;line-height:22px;font-weight:bold;color:#1F173F;">tilepath</div>
+  <div class="a" style="left:462px;top:38px;width:300px;text-align:right;font-size:12px;color:#555B60;">Onboarding proposal</div>
+
+  <!-- the one brand tile -->
+  <div class="a" style="left:32px;top:76px;width:730px;height:612px;background:#7B5CFA;border-radius:28px;"></div>
+  <div class="a" style="left:72px;top:116px;width:380px;font-size:12px;font-weight:bold;color:#EFEBFE;">A PROPOSAL FOR</div>
+  <div class="a" style="left:72px;top:138px;width:400px;font-size:30px;line-height:36px;color:#FFFFFF;">[Client.Company]</div>
+  <!-- SIGNATURE: the tile path. 6 x 5 grid, a staircase of 9 solid tiles from day 0 to the DEEP day-90 tile -->
+  <svg class="a" style="left:504px;top:116px;" width="218" height="180" viewBox="0 0 218 180" xmlns="http://www.w3.org/2000/svg">
+    <g fill="#FFFFFF" fill-opacity="0.16">
+      <rect x="0" y="0" width="28" height="28" rx="7"/><rect x="38" y="0" width="28" height="28" rx="7"/><rect x="76" y="0" width="28" height="28" rx="7"/><rect x="114" y="0" width="28" height="28" rx="7"/><rect x="152" y="0" width="28" height="28" rx="7"/>
+      <rect x="0" y="38" width="28" height="28" rx="7"/><rect x="38" y="38" width="28" height="28" rx="7"/><rect x="76" y="38" width="28" height="28" rx="7"/><rect x="114" y="38" width="28" height="28" rx="7"/>
+      <rect x="0" y="76" width="28" height="28" rx="7"/><rect x="38" y="76" width="28" height="28" rx="7"/><rect x="76" y="76" width="28" height="28" rx="7"/><rect x="190" y="76" width="28" height="28" rx="7"/>
+      <rect x="0" y="114" width="28" height="28" rx="7"/><rect x="152" y="114" width="28" height="28" rx="7"/><rect x="190" y="114" width="28" height="28" rx="7"/>
+      <rect x="76" y="152" width="28" height="28" rx="7"/><rect x="114" y="152" width="28" height="28" rx="7"/><rect x="152" y="152" width="28" height="28" rx="7"/><rect x="190" y="152" width="28" height="28" rx="7"/>
+    </g>
+    <g fill="#FFFFFF">
+      <rect x="0" y="152" width="28" height="28" rx="7"/><rect x="38" y="152" width="28" height="28" rx="7"/><rect x="38" y="114" width="28" height="28" rx="7"/><rect x="76" y="114" width="28" height="28" rx="7"/><rect x="114" y="114" width="28" height="28" rx="7"/><rect x="114" y="76" width="28" height="28" rx="7"/><rect x="152" y="76" width="28" height="28" rx="7"/><rect x="152" y="38" width="28" height="28" rx="7"/><rect x="190" y="38" width="28" height="28" rx="7"/>
+    </g>
+    <rect x="190" y="0" width="28" height="28" rx="7" fill="#1F173F"/>
+  </svg>
+  <div class="a" style="left:504px;top:308px;width:218px;text-align:right;font-family:monospace;font-size:10px;color:#EFEBFE;">FIG. 01 / DAY 0 TO DAY 90</div>
+  <div class="a" style="left:72px;top:400px;width:660px;font-size:84px;line-height:84px;font-weight:bold;color:#FFFFFF;">Day one,<br>done right.</div>
+  <div class="a" style="left:72px;top:592px;width:470px;font-size:16px;line-height:24px;color:#EFEBFE;">Every new hire set up, signed and welcomed before they walk through the door.</div>
+
+  <!-- row of three small tiles, 5 / 4 / 3 columns -->
+  <div class="t" style="left:32px;top:704px;width:295px;height:196px;"></div>
+  <div class="a lbl" style="left:56px;top:728px;width:250px;">TIME TO READY</div>
+  <div class="a" style="left:56px;top:750px;width:250px;font-size:52px;line-height:56px;font-weight:bold;color:#4A3796;">3 days</div>
+  <div class="a" style="left:56px;top:818px;width:240px;font-size:12px;line-height:18px;color:#555B60;">median from signed offer to a hire with laptop, logins and payroll done</div>
+
+  <div class="a" style="left:343px;top:704px;width:233px;height:196px;background:#1F173F;border-radius:20px;"></div>
+  <div class="a" style="left:367px;top:728px;width:190px;font-size:11px;font-weight:bold;color:#EFEBFE;">READY ON DAY ONE</div>
+  <div class="a" style="left:367px;top:750px;width:190px;font-size:52px;line-height:56px;font-weight:bold;color:#FFFFFF;">94%</div>
+  <svg class="a" style="left:367px;top:818px;" width="185" height="8" viewBox="0 0 185 8" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="185" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.16"/><rect x="0" y="0" width="174" height="8" rx="4" fill="#7B5CFA"/></svg>
+  <div class="a" style="left:367px;top:836px;width:190px;font-size:12px;line-height:18px;color:#EFEBFE;">of new hires finish every task before they start</div>
+
+  <div class="t" style="left:592px;top:704px;width:170px;height:196px;"></div>
+  <div class="a lbl" style="left:614px;top:728px;width:130px;">PREPARED BY</div>
+  <div class="a" style="left:614px;top:750px;width:130px;font-size:14px;line-height:20px;color:#1F173F;">[Sender.FirstName] [Sender.LastName]</div>
+  <div class="a" style="left:614px;top:858px;width:130px;font-size:11px;color:#555B60;">tilepath.example</div>
+
+  <!-- bottom row: who and when -->
+  <div class="t" style="left:32px;top:916px;width:481px;height:175px;"></div>
+  <div class="a lbl" style="left:56px;top:942px;width:200px;">ATTENTION</div>
+  <div class="a" style="left:56px;top:962px;width:220px;font-size:16px;line-height:22px;color:#1F173F;">[Client.FirstName] [Client.LastName]</div>
+  <div class="a lbl" style="left:300px;top:942px;width:190px;">DATE</div>
+  <div class="a" style="left:300px;top:962px;width:190px;font-size:16px;line-height:22px;color:#1F173F;">[Proposal.Date]</div>
+  <div class="a" style="left:56px;top:1052px;width:430px;font-size:11px;color:#555B60;">Onboarding software for HR teams. Offers, paperwork, equipment and first-week plans in one place.</div>
+  <div class="t" style="left:529px;top:916px;width:233px;height:175px;"></div>
+  <div class="a lbl" style="left:553px;top:942px;width:190px;">VALID UNTIL</div>
+  <div class="a" style="left:553px;top:962px;width:190px;font-size:16px;line-height:22px;color:#1F173F;">[Proposal.ValidUntil]</div>
+  <div class="a" style="left:553px;top:1052px;width:190px;font-size:11px;color:#555B60;">Confidential</div>
+</div>
+
+<!-- 2. WHO WE ARE: facsimile bento. Title tile, hero stat tile, one DEEP tile, one brand tile, quote tile. -->
+<div class="page fx" data-ir="facsimile">
+  <div class="t" style="left:32px;top:32px;width:730px;height:224px;"></div>
+  <div class="a lbl" style="left:64px;top:64px;width:300px;">01 / WHO WE ARE</div>
+  <div class="a" style="left:64px;top:88px;width:420px;font-size:40px;line-height:44px;font-weight:bold;color:#1F173F;">We do one thing:<br><span style="color:#7B5CFA;">the first 90 days.</span></div>
+  <div class="a" style="left:500px;top:92px;width:230px;font-size:13.5px;line-height:21px;color:#555B60;">Tilepath is onboarding software and nothing else. Offers, paperwork, equipment and first-week plans: one checklist, shared by HR and the new hire.</div>
+
+  <div class="t" style="left:32px;top:272px;width:481px;height:360px;"></div>
+  <div class="a lbl" style="left:64px;top:302px;width:300px;">CUSTOMERS</div>
+  <div class="a" style="left:58px;top:324px;width:450px;font-size:128px;line-height:128px;font-weight:bold;color:#4A3796;">2,400</div>
+  <div class="a" style="left:64px;top:462px;width:400px;font-size:14px;line-height:21px;color:#1F173F;">companies run their onboarding on Tilepath</div>
+  <div class="a" style="left:64px;top:526px;width:418px;border-top:1px solid #C9CCC6;"></div>
+  <div class="a" style="left:64px;top:546px;width:418px;font-size:12.5px;line-height:19px;color:#555B60;">From 20-person studios to retailers hiring 900 people before every holiday season.</div>
+
+  <div class="a" style="left:529px;top:272px;width:233px;height:360px;background:#1F173F;border-radius:20px;"></div>
+  <div class="a" style="left:553px;top:302px;width:190px;font-size:11px;font-weight:bold;color:#EFEBFE;">CHECKLIST DONE</div>
+  <div class="a" style="left:553px;top:326px;width:190px;font-size:72px;line-height:76px;font-weight:bold;color:#FFFFFF;">94%</div>
+  <div class="a" style="left:553px;top:412px;width:185px;font-size:13px;line-height:20px;color:#EFEBFE;">of new hires finish their checklist before day one</div>
+  <svg class="a" style="left:553px;top:560px;" width="185" height="10" viewBox="0 0 185 10" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="185" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.16"/><rect x="0" y="0" width="174" height="10" rx="5" fill="#7B5CFA"/></svg>
+  <div class="a" style="left:553px;top:580px;width:60px;font-family:monospace;font-size:10px;color:#EFEBFE;">0</div>
+  <div class="a" style="left:678px;top:580px;width:60px;text-align:right;font-family:monospace;font-size:10px;color:#EFEBFE;">100</div>
+
+  <div class="t" style="left:32px;top:648px;width:295px;height:196px;"></div>
+  <div class="a" style="left:56px;top:672px;width:100px;font-size:52px;line-height:56px;font-weight:bold;color:#4A3796;">31</div>
+  <div class="a" style="left:142px;top:682px;width:165px;font-size:12px;line-height:18px;color:#555B60;">countries with local paperwork built in</div>
+  <svg class="a" style="left:56px;top:772px;" width="244" height="16" viewBox="0 0 244 16" xmlns="http://www.w3.org/2000/svg"><line x1="0" y1="8" x2="244" y2="8" stroke="#7B5CFA" stroke-width="16" stroke-dasharray="2 6"/></svg>
+  <div class="a" style="left:56px;top:800px;width:244px;font-family:monospace;font-size:10px;color:#555B60;">ONE MARK PER COUNTRY</div>
+
+  <div class="a" style="left:343px;top:648px;width:170px;height:196px;background:#7B5CFA;border-radius:20px;"></div>
+  <div class="a" style="left:365px;top:672px;width:130px;font-size:40px;line-height:44px;font-weight:bold;color:#FFFFFF;">Day 0</div>
+  <div class="a" style="left:365px;top:728px;width:128px;font-size:12px;line-height:18px;color:#FFFFFF;">Laptop, logins and contract ready before the start date.</div>
+
+  <div class="t" style="left:529px;top:648px;width:233px;height:196px;"></div>
+  <div class="a" style="left:553px;top:672px;width:190px;font-size:52px;line-height:56px;font-weight:bold;color:#4A3796;">120+</div>
+  <div class="a" style="left:553px;top:740px;width:185px;font-size:12px;line-height:18px;color:#555B60;">HR, payroll and IT systems connected, so nobody types a new hire in twice</div>
+
+  <div class="t" style="left:32px;top:860px;width:730px;height:231px;"></div>
+  <div class="a" style="left:58px;top:872px;width:80px;font-family:Georgia, serif;font-size:120px;line-height:120px;color:#7B5CFA;">&#8220;</div>
+  <div class="a" style="left:140px;top:900px;width:580px;font-family:Georgia, serif;font-style:italic;font-size:26px;line-height:36px;color:#1F173F;">Our new starters used to spend day one waiting for a laptop. Now they spend it with customers.</div>
+  <div class="a lbl" style="left:140px;top:1030px;width:580px;">HEAD OF PEOPLE, SAMPLE CUSTOMER. REPLACE WITH AN APPROVED CLIENT QUOTE</div>
+</div>
+
+<!-- 3. PRIORITIES: flow page, square tiles on TINT (white boxes; one DEEP box). -->
+<div class="page flow">
+  <header><table><tr><td style="background:#FFFFFF;font-size:13px;font-weight:bold;color:#1F173F;">tilepath</td><td style="background:#FFFFFF;font-size:11px;color:#555B60;text-align:right;">Proposal for [Client.Company]</td></tr></table></header>
+  <div class="eyebrow" style="margin-top:36px;">02 / YOUR PRIORITIES</div>
+  <p style="font-family:Arial, Helvetica, sans-serif; font-weight:bold; font-size:40px; line-height:44px; margin:12px 0 24px 0; color:#1F173F; ">Where you are today,<br><span style="color:#7B5CFA;">and where day 90 lands.</span></p>
+  <div style="display:flex;gap:16px;">
+    <div class="box" style="flex:3;"><div class="eyebrow" style="margin-bottom:10px;">TODAY</div><p>[Project.Context]</p></div>
+    <div class="box" style="flex:2;"><div class="eyebrow" style="margin-bottom:10px;">BY DAY 90</div><p>[Project.Outcomes]</p></div>
+  </div>
+  <div style="height:16px;"></div>
+  <div class="deep">
+    <div style="font-size:11px;font-weight:bold;color:#EFEBFE;margin-bottom:10px;">OUR APPROACH</div>
+    <p style="font-size:20px;line-height:28px;color:#FFFFFF;margin:0;">We map your current onboarding, rebuild it as one checklist, and run your next ten hires through it with you before you go live.</p>
+  </div>
+  <div style="height:16px;"></div>
+  <div style="display:flex;gap:16px;">
+    <div class="box" style="flex:1;"><h3>Before day one</h3><p style="color:#555B60;">Offer signed, paperwork done, equipment shipped.</p></div>
+    <div class="box" style="flex:1;"><h3>Week one</h3><p style="color:#555B60;">A plan for every day, a buddy, the right access.</p></div>
+    <div class="box" style="flex:1;"><h3>Day 90</h3><p style="color:#555B60;">Check-in, feedback and a report HR can act on.</p></div>
+  </div>
+  <footer><table><tr><td style="background:#FFFFFF;font-size:10px;color:#7F868B;">tilepath.example &#183; Confidential</td><td style="background:#FFFFFF;font-size:10px;color:#7F868B;text-align:right;"><span data-ir="page-number">3 / 6</span></td></tr></table></footer>
+</div>
+
+<!-- 4. SCOPE AND TIMELINE: flow page. Table rows as white strips separated by TINT. -->
+<div class="page flow">
+  <header><table><tr><td style="background:#FFFFFF;font-size:13px;font-weight:bold;color:#1F173F;">tilepath</td><td style="background:#FFFFFF;font-size:11px;color:#555B60;text-align:right;">Proposal for [Client.Company]</td></tr></table></header>
+  <div class="eyebrow" style="margin-top:36px;">03 / SCOPE AND TIMELINE</div>
+  <p style="font-family:Arial, Helvetica, sans-serif; font-weight:bold; font-size:40px; line-height:44px; margin:12px 0 24px 0; color:#1F173F; ">Three phases.<br><span style="color:#7B5CFA;">Live before your next hire.</span></p>
+  <p>[Project.Scope]</p>
+  <table style="margin-top:16px;">
+    <tr><td class="hd" style="background:#1F173F;color:#FFFFFF;font-size:11px;width:40px;">NO.</td><td class="hd" style="background:#1F173F;color:#FFFFFF;font-size:11px;">PHASE</td><td class="hd" style="background:#1F173F;color:#FFFFFF;font-size:11px;">WHAT YOU GET</td><td class="hd" style="background:#1F173F;color:#FFFFFF;font-size:11px;">WHEN</td></tr>
+    <tr><td style="background:#FFFFFF;border-bottom:6px solid #EFEBFE;font-size:20px;font-weight:bold;color:#7B5CFA;">1</td><td style="background:#FFFFFF;border-bottom:6px solid #EFEBFE;">[Phase.One]</td><td style="background:#FFFFFF;border-bottom:6px solid #EFEBFE;">[Deliverable.One]</td><td style="background:#FFFFFF;border-bottom:6px solid #EFEBFE;">[Timeline.One]</td></tr>
+    <tr><td style="background:#FFFFFF;border-bottom:6px solid #EFEBFE;font-size:20px;font-weight:bold;color:#7B5CFA;">2</td><td style="background:#FFFFFF;border-bottom:6px solid #EFEBFE;">[Phase.Two]</td><td style="background:#FFFFFF;border-bottom:6px solid #EFEBFE;">[Deliverable.Two]</td><td style="background:#FFFFFF;border-bottom:6px solid #EFEBFE;">[Timeline.Two]</td></tr>
+    <tr><td style="background:#FFFFFF;border-bottom:6px solid #EFEBFE;font-size:20px;font-weight:bold;color:#7B5CFA;">3</td><td style="background:#FFFFFF;border-bottom:6px solid #EFEBFE;">[Phase.Three]</td><td style="background:#FFFFFF;border-bottom:6px solid #EFEBFE;">[Deliverable.Three]</td><td style="background:#FFFFFF;border-bottom:6px solid #EFEBFE;">[Timeline.Three]</td></tr>
+  </table>
+  <div style="height:16px;"></div>
+  <div style="display:flex;gap:16px;">
+    <div class="box" style="flex:1;"><div class="eyebrow" style="margin-bottom:10px;">ASSUMPTIONS</div><p>[Project.Assumptions]</p></div>
+    <div class="box" style="flex:1;"><div class="eyebrow" style="margin-bottom:10px;">NOT INCLUDED</div><p>[Project.Exclusions]</p></div>
+  </div>
+  <footer><table><tr><td style="background:#FFFFFF;font-size:10px;color:#7F868B;">tilepath.example &#183; Confidential</td><td style="background:#FFFFFF;font-size:10px;color:#7F868B;text-align:right;"><span data-ir="page-number">4 / 6</span></td></tr></table></footer>
+</div>
+
+<!-- 5. INVESTMENT: Good / Better / Best tiles, recommended outlined in brand; DEEP total tile beside terms. -->
+<div class="page flow">
+  <header><table><tr><td style="background:#FFFFFF;font-size:13px;font-weight:bold;color:#1F173F;">tilepath</td><td style="background:#FFFFFF;font-size:11px;color:#555B60;text-align:right;">Proposal for [Client.Company]</td></tr></table></header>
+  <div class="eyebrow" style="margin-top:36px;">04 / INVESTMENT</div>
+  <p style="font-family:Arial, Helvetica, sans-serif; font-weight:bold; font-size:40px; line-height:44px; margin:12px 0 24px 0; color:#1F173F; ">Pick a plan.<br><span style="color:#7B5CFA;">Move up any quarter.</span></p>
+  <div style="display:flex;gap:16px;">
+    <div class="box" style="flex:1;">
+      <div class="eyebrow" style="color:#555B60;">GOOD</div>
+      <h3 style="margin-top:6px;">Essentials</h3>
+      <p style="font-size:32px;line-height:38px;font-weight:bold;color:#4A3796;margin:10px 0 2px 0;">[Fee.Good]</p>
+      <p style="font-size:11px;color:#555B60;">per year</p>
+      <ul style="margin:12px 0 0 0;padding-left:18px;font-size:12.5px;line-height:20px;"><li>Offer and paperwork flows</li><li>One onboarding checklist</li><li>Email support</li></ul>
+    </div>
+    <div class="box" style="flex:1;border:2px solid #7B5CFA;">
+      <div class="eyebrow" style="color:#7B5CFA;">BETTER / RECOMMENDED</div>
+      <h3 style="margin-top:6px;">Growth</h3>
+      <p style="font-size:32px;line-height:38px;font-weight:bold;color:#4A3796;margin:10px 0 2px 0;">[Fee.Better]</p>
+      <p style="font-size:11px;color:#555B60;">per year</p>
+      <ul style="margin:12px 0 0 0;padding-left:18px;font-size:12.5px;line-height:20px;"><li>Everything in Essentials</li><li>Equipment and IT access</li><li>HRIS and payroll sync</li><li>Named onboarding lead</li></ul>
+    </div>
+    <div class="box" style="flex:1;">
+      <div class="eyebrow" style="color:#555B60;">BEST</div>
+      <h3 style="margin-top:6px;">Scale</h3>
+      <p style="font-size:32px;line-height:38px;font-weight:bold;color:#4A3796;margin:10px 0 2px 0;">[Fee.Best]</p>
+      <p style="font-size:11px;color:#555B60;">per year</p>
+      <ul style="margin:12px 0 0 0;padding-left:18px;font-size:12.5px;line-height:20px;"><li>Everything in Growth</li><li>Multi-country paperwork</li><li>SSO and audit log</li><li>Quarterly reviews</li></ul>
+    </div>
+  </div>
+  <div style="height:16px;"></div>
+  <div style="display:flex;gap:16px;">
+    <div class="deep" style="flex:3;">
+      <div style="font-size:11px;font-weight:bold;color:#EFEBFE;">SELECTED PLAN, FIRST YEAR (USD)</div>
+      <p style="font-size:48px;line-height:56px;font-weight:bold;color:#FFFFFF;margin:10px 0 6px 0;">[Fee.Total]</p>
+      <p style="font-size:12.5px;color:#EFEBFE;margin:0;">[Fee.Includes]</p>
+    </div>
+    <div class="box" style="flex:2;">
+      <div class="eyebrow">PAYMENT TERMS</div>
+      <p style="margin-top:8px;">[Fee.PaymentTerms]</p>
+      <div class="eyebrow" style="margin-top:16px;">VALID UNTIL</div>
+      <p style="margin-top:8px;">[Proposal.ValidUntil]</p>
+    </div>
+  </div>
+  <footer><table><tr><td style="background:#FFFFFF;font-size:10px;color:#7F868B;">tilepath.example &#183; Confidential</td><td style="background:#FFFFFF;font-size:10px;color:#7F868B;text-align:right;"><span data-ir="page-number">5 / 6</span></td></tr></table></footer>
+</div>
+
+<!-- 6. ACCEPTANCE: two square tiles with the fields. -->
+<div class="page flow">
+  <header><table><tr><td style="background:#FFFFFF;font-size:13px;font-weight:bold;color:#1F173F;">tilepath</td><td style="background:#FFFFFF;font-size:11px;color:#555B60;text-align:right;">Proposal for [Client.Company]</td></tr></table></header>
+  <div class="eyebrow" style="margin-top:36px;">05 / ACCEPTANCE</div>
+  <p style="font-family:Arial, Helvetica, sans-serif; font-weight:bold; font-size:40px; line-height:44px; margin:12px 0 24px 0; color:#1F173F; ">Sign today.<br><span style="color:#7B5CFA;">Onboard your next hire with us.</span></p>
+  <p>[Agreement.Terms]</p>
+  <div style="height:16px;"></div>
+  <div style="display:flex;gap:16px;">
+    <div class="box" style="flex:1;">
+      <div class="eyebrow">FOR [Client.Company]</div>
+      <div data-ir-field="signature" data-ir-name="client-signature" data-ir-role="Client" style="margin-top:24px;width:260px;height:56px;border-bottom:1px solid #1F173F;">Sign here</div>
+      <p style="margin-top:14px;"><span data-ir-field="text" data-ir-name="client-name" data-ir-role="Client">Full name</span></p>
+      <p><span data-ir-field="text" data-ir-name="client-title" data-ir-role="Client">Title</span></p>
+      <p><span data-ir-field="date" data-ir-name="client-date" data-ir-role="Client">Date signed</span></p>
+    </div>
+    <div class="box" style="flex:1;">
+      <div class="eyebrow">FOR TILEPATH</div>
+      <div data-ir-field="signature" data-ir-name="sender-signature" data-ir-role="Sender" style="margin-top:24px;width:260px;height:56px;border-bottom:1px solid #1F173F;">Sign here</div>
+      <p style="margin-top:14px;"><span data-ir-field="text" data-ir-name="sender-name" data-ir-role="Sender">Full name</span></p>
+      <p><span data-ir-field="text" data-ir-name="sender-title" data-ir-role="Sender">Title</span></p>
+      <p><span data-ir-field="date" data-ir-name="sender-date" data-ir-role="Sender">Date signed</span></p>
+    </div>
+  </div>
+  <footer><table><tr><td style="background:#FFFFFF;font-size:10px;color:#7F868B;">tilepath.example &#183; Confidential</td><td style="background:#FFFFFF;font-size:10px;color:#7F868B;text-align:right;"><span data-ir="page-number">6 / 6</span></td></tr></table></footer>
+</div>
+</body></html>

@@ -4,6 +4,7 @@ New skill = minor version. Fix to a skill = patch.
 
 ## 0.1.0 (unreleased)
 
+- New skill `pandadoc-template-designer` 0.1.0: art-directed proposal, SOW and engagement letter templates in a company's brand across 10 design directions, with `[Token]` variables and 8 Client/Sender acceptance fields (signature, name, title, date). Offline eval suite covers all 10 direction examples and 5 eval cases (see evals/pandadoc-template-designer).
 - New skill `pandadoc-spreadsheet-table` 0.1.0: Excel or Google Sheets range, CSV or a table screenshot as a
   native table with merges, fills, number formats and widths; formulas kept in document metadata and
   recomputed when an input changes. Field-tested on 59 production table screenshots.

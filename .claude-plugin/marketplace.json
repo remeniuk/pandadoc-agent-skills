@@ -1,14 +1,23 @@
 {
   "name": "pandadoc-agent-skills",
   "description": "Experimental PandaDoc agent skills. Unofficial. The official plugin is PandaDoc/mcp-server-guide.",
-  "owner": { "name": "Vasil Remeniuk" },
+  "owner": {
+    "name": "Vasil Remeniuk"
+  },
   "plugins": [
     {
       "name": "pandadoc-agent-skills",
       "source": ".",
-      "description": "Experimental skills for the PandaDoc MCP server: Gantt charts, spreadsheet tables, process steps and other native, editable PandaDoc content.",
+      "description": "Experimental skills for the PandaDoc MCP server: branded proposal templates, Gantt charts, spreadsheet tables, process steps and other native, editable PandaDoc content.",
       "category": "productivity",
-      "keywords": ["pandadoc", "mcp", "agent-skills", "gantt", "document-automation"]
+      "keywords": [
+        "pandadoc",
+        "mcp",
+        "agent-skills",
+        "gantt",
+        "document-automation",
+        "templates"
+      ]
     }
   ]
 }

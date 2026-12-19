@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<!-- Fictional sample firm; all facts are placeholders - replace with sourced facts -->
+<html><head><meta charset="utf-8"><title>Studio Oleander - Proposal</title>
+<style>
+@page { size: A4; }
+body { margin:0; font-family: Arial, Helvetica, sans-serif; color:#1E1E1A; }
+.page { width:794px; box-sizing:border-box; background:#FFFFFF; }
+.fx { height:1123px; overflow:hidden; position:relative; }
+.flow { padding:56px 72px 64px 72px; }
+.serif { font-family:Georgia, 'Times New Roman', serif; }
+.mono { font-family:monospace; }
+.label { font-family:monospace; font-size:10px; color:#993620; }
+.cap { font-family:Georgia, serif; font-style:italic; font-size:18px; line-height:26px; color:#993620; }
+h2 { font-family:Arial, Helvetica, sans-serif; font-weight:bold; font-size:44px; line-height:48px; margin:14px 0 10px 0; color:#1E1E1A; }
+h3 { font-family:Arial, Helvetica, sans-serif; font-weight:bold; font-size:16px; line-height:22px; margin:0 0 6px 0; color:#1E1E1A; }
+p { font-size:12.5px; line-height:19px; margin:0 0 10px 0; }
+table { width:100%; border-collapse:collapse; }
+td, td.hd { font-size:12px; padding:11px 0; border-bottom:1px solid #CFC9BC; text-align:left; vertical-align:top; }
+td.hd { font-family:monospace; font-size:10px; font-weight:normal; color:#993620; border-bottom:1px solid #1E1E1A; }
+.num { text-align:right; }
+.total td { font-size:20px; font-weight:bold; border-bottom:6px solid #FF5A36; padding-top:14px; }
+</style></head>
+<body>
+
+<!-- COLOUR KEY (Studio Monograph, brand #FF5A36, warm; R+G+B 399 > 380).
+     BRAND / AL #FF5A36 (cover field, plates, thick rules)   AD #993620 (accent text on white)
+     DEEP #40170E (text on the brand field)   TINT #FFEBE7 (unused here; reserve for tinted plates)
+     Inner ground #FFFFFF. Ink #1E1E1A. Hairline #CFC9BC. Muted #5E5A52. Footer #8C877C. -->
+
+<!-- 1. COVER: full-bleed brand field, giant Arial bold headline cropped by the right edge, Plate 01 composition, colophon. -->
+<div class="page fx" data-ir="facsimile" style="background:#FF5A36;">
+  <div style="position:absolute;left:48px;top:40px;width:300px;font-size:12px;font-weight:bold;color:#40170E;">STUDIO OLEANDER</div>
+  <div style="position:absolute;left:446px;top:41px;width:300px;text-align:right;font-family:monospace;font-size:10px;color:#40170E;">MONOGRAPH 01 / PROPOSAL</div>
+  <div style="position:absolute;left:48px;top:64px;width:698px;border-top:1px solid #40170E;"></div>
+  <div class="serif" style="position:absolute;left:48px;top:86px;width:698px;font-size:18px;line-height:26px;font-style:italic;color:#40170E;">A proposal for [Client.Company]</div>
+  <!-- Giant type, cropped by the right edge: drawn as art so the crop survives conversion. -->
+  <div data-ir="art" style="position:absolute;left:0px;top:150px;width:794px;height:290px;overflow:hidden;">
+    <div style="position:absolute;left:40px;top:0px;width:1200px;white-space:nowrap;font-family:Arial, Helvetica, sans-serif;font-weight:bold;font-size:150px;line-height:136px;color:#40170E;">Make it<br>an occasion.</div>
+  </div>
+  <!-- PLATE 01: concentric rings, every seat facing one moment. Cropped by the right edge. -->
+  <svg style="position:absolute;left:0px;top:470px;" width="794" height="490" viewBox="0 0 794 490" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none" stroke="#40170E" stroke-width="1">
+      <circle cx="600" cy="250" r="56"/><circle cx="600" cy="250" r="80"/><circle cx="600" cy="250" r="104"/><circle cx="600" cy="250" r="128"/><circle cx="600" cy="250" r="176"/><circle cx="600" cy="250" r="200"/><circle cx="600" cy="250" r="224"/>
+    </g>
+    <circle cx="600" cy="250" r="152" fill="none" stroke="#40170E" stroke-width="3"/>
+    <circle cx="600" cy="250" r="30" fill="#FFFFFF"/>
+    <line x1="48" y1="250" x2="570" y2="250" stroke="#40170E" stroke-width="1"/>
+  </svg>
+  <div style="position:absolute;left:48px;top:668px;width:260px;font-family:monospace;font-size:10px;color:#40170E;">PLATE 01 / THE ROOM</div>
+  <div class="serif" style="position:absolute;left:48px;top:736px;width:270px;font-size:18px;line-height:26px;font-style:italic;color:#40170E;">Every seat faces one moment. We design that moment, then the room around it.</div>
+  <!-- Colophon -->
+  <div style="position:absolute;left:48px;top:984px;width:698px;border-top:1px solid #40170E;"></div>
+  <div style="position:absolute;left:48px;top:998px;width:190px;font-size:9px;font-weight:bold;color:#40170E;">FOR</div>
+  <div style="position:absolute;left:48px;top:1013px;width:200px;font-size:13px;line-height:17px;color:#40170E;">[Client.Company]</div>
+  <div style="position:absolute;left:268px;top:998px;width:190px;font-size:9px;font-weight:bold;color:#40170E;">ATTENTION</div>
+  <div style="position:absolute;left:268px;top:1013px;width:200px;font-size:13px;line-height:17px;color:#40170E;">[Client.FirstName] [Client.LastName]</div>
+  <div style="position:absolute;left:488px;top:998px;width:110px;font-size:9px;font-weight:bold;color:#40170E;">DATE</div>
+  <div style="position:absolute;left:488px;top:1013px;width:120px;font-size:13px;line-height:17px;color:#40170E;">[Proposal.Date]</div>
+  <div style="position:absolute;left:618px;top:998px;width:128px;font-size:9px;font-weight:bold;color:#40170E;">PREPARED BY</div>
+  <div style="position:absolute;left:618px;top:1013px;width:128px;font-size:13px;line-height:17px;color:#40170E;">[Sender.FirstName] [Sender.LastName]</div>
+  <div style="position:absolute;left:48px;top:1080px;width:300px;font-size:9px;color:#40170E;">studiooleander.example</div>
+  <div style="position:absolute;left:446px;top:1080px;width:300px;text-align:right;font-family:monospace;font-size:9px;color:#40170E;">BRAND / SPACES / EVENTS</div>
+</div>
+
+<!-- 2. WHO WE ARE: monograph spread. Left half is the one full-colour plate (Plate 02 draws the hero fact: 42 squares, one white). Right half is a white text column. -->
+<div class="page fx" data-ir="facsimile">
+  <div style="position:absolute;left:0px;top:0px;width:397px;height:1123px;background:#FF5A36;"></div>
+  <div style="position:absolute;left:40px;top:41px;width:300px;font-family:monospace;font-size:10px;color:#40170E;">PLATE 02</div>
+  <svg style="position:absolute;left:48px;top:300px;" width="300" height="352" viewBox="0 0 300 352" xmlns="http://www.w3.org/2000/svg">
+    <g fill="#40170E">
+      <rect x="0" y="0" width="40" height="40"/><rect x="52" y="0" width="40" height="40"/><rect x="104" y="0" width="40" height="40"/><rect x="156" y="0" width="40" height="40"/><rect x="208" y="0" width="40" height="40"/><rect x="260" y="0" width="40" height="40"/>
+      <rect x="0" y="52" width="40" height="40"/><rect x="52" y="52" width="40" height="40"/><rect x="104" y="52" width="40" height="40"/><rect x="156" y="52" width="40" height="40"/><rect x="208" y="52" width="40" height="40"/><rect x="260" y="52" width="40" height="40"/>
+      <rect x="0" y="104" width="40" height="40"/><rect x="52" y="104" width="40" height="40"/><rect x="104" y="104" width="40" height="40"/><rect x="156" y="104" width="40" height="40"/><rect x="208" y="104" width="40" height="40"/><rect x="260" y="104" width="40" height="40"/>
+      <rect x="0" y="156" width="40" height="40"/><rect x="52" y="156" width="40" height="40"/><rect x="104" y="156" width="40" height="40"/><rect x="156" y="156" width="40" height="40"/><rect x="260" y="156" width="40" height="40"/>
+      <rect x="0" y="208" width="40" height="40"/><rect x="52" y="208" width="40" height="40"/><rect x="104" y="208" width="40" height="40"/><rect x="156" y="208" width="40" height="40"/><rect x="208" y="208" width="40" height="40"/><rect x="260" y="208" width="40" height="40"/>
+      <rect x="0" y="260" width="40" height="40"/><rect x="52" y="260" width="40" height="40"/><rect x="104" y="260" width="40" height="40"/><rect x="156" y="260" width="40" height="40"/><rect x="208" y="260" width="40" height="40"/><rect x="260" y="260" width="40" height="40"/>
+      <rect x="0" y="312" width="40" height="40"/><rect x="52" y="312" width="40" height="40"/><rect x="104" y="312" width="40" height="40"/><rect x="156" y="312" width="40" height="40"/><rect x="208" y="312" width="40" height="40"/><rect x="260" y="312" width="40" height="40"/>
+    </g>
+    <rect x="208" y="156" width="40" height="40" fill="#FFFFFF"/>
+  </svg>
+  <div style="position:absolute;left:48px;top:996px;width:300px;font-family:monospace;font-size:10px;color:#40170E;">PLATE 02 / 42 PEOPLE, ONE LEAD</div>
+  <div class="serif" style="position:absolute;left:48px;top:1016px;width:310px;font-size:18px;line-height:26px;font-style:italic;color:#40170E;">Forty-one makers, and one lead<br>named for you on day one.</div>
+  <!-- right column -->
+  <div style="position:absolute;left:437px;top:40px;width:160px;font-size:10px;font-weight:bold;">STUDIO OLEANDER</div>
+  <div style="position:absolute;left:586px;top:41px;width:160px;text-align:right;font-family:monospace;font-size:10px;color:#993620;">01 / WHO WE ARE</div>
+  <div style="position:absolute;left:437px;top:62px;width:309px;border-top:1px solid #1E1E1A;"></div>
+  <div style="position:absolute;left:430px;top:92px;width:316px;font-size:150px;line-height:150px;font-weight:bold;">42</div>
+  <div class="serif" style="position:absolute;left:437px;top:250px;width:309px;font-size:18px;line-height:26px;font-style:italic;color:#993620;">people in one studio: designers,<br>producers and builders.</div>
+  <div style="position:absolute;left:437px;top:340px;width:309px;font-size:24px;line-height:29px;font-weight:bold;">We design the moments<br>a brand is remembered by.</div>
+  <div style="position:absolute;left:437px;top:420px;width:309px;font-size:12.5px;line-height:19px;color:#5E5A52;">Identity, the space it lives in and the night it launches, made by one team. Nothing is handed over between agencies.</div>
+  <div style="position:absolute;left:437px;top:496px;width:309px;border-top:1px solid #CFC9BC;"></div>
+  <!-- two facts, each drawn: 16 ticks for 16 years, 11 dots for 11 cities -->
+  <div style="position:absolute;left:434px;top:514px;width:140px;font-size:64px;line-height:64px;font-weight:bold;">16</div>
+  <div style="position:absolute;left:437px;top:584px;width:140px;font-size:11px;line-height:15px;color:#5E5A52;">years of brand events, since 2009</div>
+  <svg style="position:absolute;left:437px;top:624px;" width="136" height="14" viewBox="0 0 136 14" xmlns="http://www.w3.org/2000/svg"><g stroke="#1E1E1A" stroke-width="2"><line x1="1" y1="0" x2="1" y2="14"/><line x1="10" y1="0" x2="10" y2="14"/><line x1="19" y1="0" x2="19" y2="14"/><line x1="28" y1="0" x2="28" y2="14"/><line x1="37" y1="0" x2="37" y2="14"/><line x1="46" y1="0" x2="46" y2="14"/><line x1="55" y1="0" x2="55" y2="14"/><line x1="64" y1="0" x2="64" y2="14"/><line x1="73" y1="0" x2="73" y2="14"/><line x1="82" y1="0" x2="82" y2="14"/><line x1="91" y1="0" x2="91" y2="14"/><line x1="100" y1="0" x2="100" y2="14"/><line x1="109" y1="0" x2="109" y2="14"/><line x1="118" y1="0" x2="118" y2="14"/><line x1="127" y1="0" x2="127" y2="14"/></g><line x1="135" y1="0" x2="135" y2="14" stroke="#FF5A36" stroke-width="2"/></svg>
+  <div style="position:absolute;left:605px;top:514px;width:140px;font-size:64px;line-height:64px;font-weight:bold;">11</div>
+  <div style="position:absolute;left:608px;top:584px;width:138px;font-size:11px;line-height:15px;color:#5E5A52;">cities with a show running this year</div>
+  <svg style="position:absolute;left:608px;top:624px;" width="136" height="14" viewBox="0 0 136 14" xmlns="http://www.w3.org/2000/svg"><g fill="#1E1E1A"><circle cx="5" cy="7" r="4"/><circle cx="17" cy="7" r="4"/><circle cx="29" cy="7" r="4"/><circle cx="41" cy="7" r="4"/><circle cx="53" cy="7" r="4"/><circle cx="65" cy="7" r="4"/><circle cx="77" cy="7" r="4"/><circle cx="89" cy="7" r="4"/><circle cx="101" cy="7" r="4"/><circle cx="113" cy="7" r="4"/><circle cx="125" cy="7" r="4"/></g></svg>
+  <div style="position:absolute;left:437px;top:660px;width:136px;font-family:monospace;font-size:9px;color:#5E5A52;">2009 / 2025</div>
+  <div style="position:absolute;left:608px;top:660px;width:136px;font-family:monospace;font-size:9px;color:#5E5A52;">ONE DOT PER CITY</div>
+  <div style="position:absolute;left:437px;top:700px;width:309px;border-top:1px solid #CFC9BC;"></div>
+  <div style="position:absolute;left:437px;top:720px;width:309px;font-family:monospace;font-size:10px;color:#993620;">WHAT WE MAKE</div>
+  <div style="position:absolute;left:437px;top:742px;width:309px;font-size:13px;line-height:24px;">Brand identity and campaigns<br>Spaces, retail and exhibitions<br>Launches and live events</div>
+  <div style="position:absolute;left:437px;top:838px;width:309px;border-top:6px solid #FF5A36;"></div>
+  <div class="serif" style="position:absolute;left:437px;top:864px;width:309px;font-size:21px;line-height:29px;font-style:italic;">&#8220;They turned a product launch into the night our team still talks about.&#8221;</div>
+  <div style="position:absolute;left:437px;top:964px;width:309px;font-size:9px;line-height:13px;font-weight:bold;color:#993620;">NAME, TITLE, CLIENT. REPLACE WITH AN APPROVED CLIENT QUOTE</div>
+  <div style="position:absolute;left:437px;top:1080px;width:309px;font-size:9px;color:#8C877C;">Figures are placeholders. Use published facts and name the source.</div>
+</div>
+
+<!-- 3. PRIORITIES AND APPROACH: flow, wide left margin column for plate-style labels. -->
+<div class="page flow">
+  <header><table><tr><td style="font-size:10px;font-weight:bold;border-bottom:1px solid #1E1E1A;">STUDIO OLEANDER</td><td style="font-size:10px;text-align:right;border-bottom:1px solid #1E1E1A;">PROPOSAL FOR [Client.Company]</td></tr></table></header>
+  <div class="label" style="margin-top:40px;">02 / YOUR PRIORITIES</div>
+  <p style="font-family:Arial, Helvetica, sans-serif; font-weight:bold; font-size:44px; line-height:48px; margin:14px 0 10px 0; color:#1E1E1A; ">What [Client.Company]<br>wants people to feel.</p>
+  <p class="cap" style="margin:0 0 26px 0;">And the work we will make to get them there.</p>
+  <div style="border-top:6px solid #FF5A36;margin:0 0 22px 0;"></div>
+  <div style="display:flex;">
+    <div style="width:190px;"><div class="label">02.1</div><p class="cap" style="margin-top:4px;">The brief</p></div>
+    <div style="width:460px;"><h3>Context</h3><p>[Project.Context]</p></div>
+  </div>
+  <div style="border-top:1px solid #CFC9BC;margin:14px 0 18px 0;"></div>
+  <div style="display:flex;">
+    <div style="width:190px;"><div class="label">02.2</div><p class="cap" style="margin-top:4px;">The feeling</p></div>
+    <div style="width:460px;"><h3>Outcomes</h3><p>[Project.Outcomes]</p></div>
+  </div>
+  <div style="border-top:1px solid #CFC9BC;margin:14px 0 18px 0;"></div>
+  <div style="display:flex;">
+    <div style="width:190px;"><div class="label">02.3</div><p class="cap" style="margin-top:4px;">The making</p></div>
+    <div style="width:460px;"><h3>Our approach</h3><p>We start from the one moment a guest will remember, design it first, then build the identity, the space and the run of show around it. Replace this paragraph with the approach for this engagement.</p></div>
+  </div>
+  <div style="border-top:1px solid #CFC9BC;margin:18px 0 22px 0;"></div>
+  <svg width="650" height="170" viewBox="0 0 650 170" xmlns="http://www.w3.org/2000/svg"><line x1="0" y1="160" x2="650" y2="160" stroke="#1E1E1A" stroke-width="1"/><rect x="0" y="120" width="40" height="40" fill="#1E1E1A"/><rect x="190" y="70" width="90" height="90" fill="#1E1E1A"/><circle cx="560" cy="85" r="75" fill="#FF5A36"/><line x1="40" y1="140" x2="190" y2="140" stroke="#1E1E1A" stroke-width="1"/><line x1="280" y1="115" x2="485" y2="115" stroke="#1E1E1A" stroke-width="1"/></svg>
+  <div style="display:flex;margin-top:12px;">
+    <div style="width:190px;"><div class="label">PLATE 03 / THE MOMENT</div></div>
+    <div style="width:460px;"><p class="cap" style="margin:0;">A brief, a build, and the one moment both of them serve.</p></div>
+  </div>
+  <footer><table><tr><td style="font-size:9px;color:#8C877C;border-bottom:0;">Studio Oleander / Confidential</td><td style="font-size:9px;color:#8C877C;text-align:right;border-bottom:0;"><span data-ir="page-number">3 / 6</span></td></tr></table></footer>
+</div>
+
+<!-- 4. SCOPE AND TIMELINE: flow, run-of-show table. -->
+<div class="page flow">
+  <header><table><tr><td style="font-size:10px;font-weight:bold;border-bottom:1px solid #1E1E1A;">STUDIO OLEANDER</td><td style="font-size:10px;text-align:right;border-bottom:1px solid #1E1E1A;">PROPOSAL FOR [Client.Company]</td></tr></table></header>
+  <div class="label" style="margin-top:40px;">03 / SCOPE AND RUN OF SHOW</div>
+  <p style="font-family:Arial, Helvetica, sans-serif; font-weight:bold; font-size:44px; line-height:48px; margin:14px 0 10px 0; color:#1E1E1A; ">Three acts.<br>One opening night.</p>
+  <p class="cap" style="margin:0 0 26px 0;">Each act ends with something you can see, walk through or hold.</p>
+  <div style="border-top:6px solid #FF5A36;margin:0 0 6px 0;"></div>
+  <p style="margin-top:16px;">[Project.Scope]</p>
+  <svg style="margin-top:22px;" width="650" height="40" viewBox="0 0 650 40" xmlns="http://www.w3.org/2000/svg"><line x1="0" y1="20" x2="650" y2="20" stroke="#CFC9BC" stroke-width="1"/><rect x="0" y="13" width="200" height="14" fill="#1E1E1A"/><rect x="210" y="13" width="250" height="14" fill="#1E1E1A"/><rect x="470" y="13" width="140" height="14" fill="#FF5A36"/><circle cx="630" cy="20" r="6" fill="#FF5A36"/><circle cx="630" cy="20" r="14" fill="none" stroke="#FF5A36" stroke-width="1"/></svg>
+  <div style="display:flex;margin-top:6px;">
+    <div style="width:210px;"><div class="label">ACT 01</div></div>
+    <div style="width:260px;"><div class="label">ACT 02</div></div>
+    <div style="width:180px;"><div class="label">ACT 03 / OPENING NIGHT</div></div>
+  </div>
+  <table style="margin-top:22px;">
+    <tr><td class="hd" style="width:70px;">ACT</td><td class="hd">PHASE</td><td class="hd">DELIVERABLE</td><td class="hd num" style="width:110px;">TIMING</td></tr>
+    <tr><td style="font-size:22px;font-weight:bold;color:#993620;">01</td><td>[Phase.One]</td><td>[Deliverable.One]</td><td class="num">[Timeline.One]</td></tr>
+    <tr><td style="font-size:22px;font-weight:bold;color:#993620;">02</td><td>[Phase.Two]</td><td>[Deliverable.Two]</td><td class="num">[Timeline.Two]</td></tr>
+    <tr><td style="font-size:22px;font-weight:bold;color:#993620;">03</td><td>[Phase.Three]</td><td>[Deliverable.Three]</td><td class="num">[Timeline.Three]</td></tr>
+  </table>
+  <div style="display:flex;margin-top:26px;">
+    <div style="width:190px;"><div class="label">03.1</div><p class="cap" style="margin-top:4px;">In the room</p></div>
+    <div style="width:460px;"><h3>Assumptions</h3><p>[Project.Assumptions]</p></div>
+  </div>
+  <div style="display:flex;margin-top:12px;">
+    <div style="width:190px;"><div class="label">03.2</div><p class="cap" style="margin-top:4px;">Off stage</p></div>
+    <div style="width:460px;"><h3>Not included</h3><p>[Project.Exclusions]</p></div>
+  </div>
+  <footer><table><tr><td style="font-size:9px;color:#8C877C;border-bottom:0;">Studio Oleander / Confidential</td><td style="font-size:9px;color:#8C877C;text-align:right;border-bottom:0;"><span data-ir="page-number">4 / 6</span></td></tr></table></footer>
+</div>
+
+<!-- 5. INVESTMENT: flow, giant total. -->
+<div class="page flow">
+  <header><table><tr><td style="font-size:10px;font-weight:bold;border-bottom:1px solid #1E1E1A;">STUDIO OLEANDER</td><td style="font-size:10px;text-align:right;border-bottom:1px solid #1E1E1A;">PROPOSAL FOR [Client.Company]</td></tr></table></header>
+  <div class="label" style="margin-top:40px;">04 / INVESTMENT</div>
+  <p style="font-family:Arial, Helvetica, sans-serif; font-weight:bold; font-size:44px; line-height:48px; margin:14px 0 10px 0; color:#1E1E1A; ">One fee.<br>Fixed before the build.</p>
+  <p class="cap" style="margin:0 0 26px 0;">No overtime clock running behind the curtain.</p>
+  <div style="border-top:6px solid #FF5A36;margin:0 0 22px 0;"></div>
+  <div style="display:flex;">
+    <div style="width:420px;">
+      <div class="label">TOTAL INVESTMENT (USD)</div>
+      <p style="font-size:64px;line-height:72px;font-weight:bold;color:#993620;margin:6px 0 0 0;">[Fee.Total]</p>
+    </div>
+    <div style="width:230px;">
+      <div class="label">WHAT IT COVERS</div>
+      <p style="margin-top:8px;">[Fee.Includes]</p>
+    </div>
+  </div>
+  <table style="margin-top:26px;">
+    <tr><td class="hd" style="width:70px;">ACT</td><td class="hd">SERVICE</td><td class="hd num">FEE (USD)</td></tr>
+    <tr><td style="font-size:18px;font-weight:bold;color:#993620;">01</td><td>[Phase.One]</td><td class="num">[Fee.One]</td></tr>
+    <tr><td style="font-size:18px;font-weight:bold;color:#993620;">02</td><td>[Phase.Two]</td><td class="num">[Fee.Two]</td></tr>
+    <tr><td style="font-size:18px;font-weight:bold;color:#993620;">03</td><td>[Phase.Three]</td><td class="num">[Fee.Three]</td></tr>
+    <tr class="total"><td></td><td>Total</td><td class="num">[Fee.Total]</td></tr>
+  </table>
+  <div style="display:flex;margin-top:22px;">
+    <div style="width:310px;"><div class="label">PAYMENT TERMS</div><p style="margin-top:8px;">[Fee.PaymentTerms]</p></div>
+    <div style="width:30px;"></div>
+    <div style="width:310px;"><div class="label">VALID UNTIL</div><p style="margin-top:8px;">[Proposal.ValidUntil]</p></div>
+  </div>
+  <footer><table><tr><td style="font-size:9px;color:#8C877C;border-bottom:0;">Studio Oleander / Confidential</td><td style="font-size:9px;color:#8C877C;text-align:right;border-bottom:0;"><span data-ir="page-number">5 / 6</span></td></tr></table></footer>
+</div>
+
+<!-- 6. ACCEPTANCE: flow, fields with roles. -->
+<div class="page flow">
+  <header><table><tr><td style="font-size:10px;font-weight:bold;border-bottom:1px solid #1E1E1A;">STUDIO OLEANDER</td><td style="font-size:10px;text-align:right;border-bottom:1px solid #1E1E1A;">PROPOSAL FOR [Client.Company]</td></tr></table></header>
+  <div class="label" style="margin-top:40px;">05 / ACCEPTANCE</div>
+  <h2>Curtain up.</h2>
+  <p class="cap" style="margin:0 0 26px 0;">Two signatures, and the studio starts on act one.</p>
+  <div style="border-top:6px solid #FF5A36;margin:0 0 22px 0;"></div>
+  <p>[Agreement.Terms]</p>
+  <div style="border-top:1px solid #1E1E1A;margin:28px 0 18px 0;"></div>
+  <div style="display:flex;">
+    <div style="width:300px;">
+      <div class="label">FOR [Client.Company]</div>
+      <div data-ir-field="signature" data-ir-name="client-signature" data-ir-role="Client" style="margin-top:26px;width:260px;height:56px;border-bottom:1px solid #1E1E1A;">Sign here</div>
+      <p style="margin-top:14px;"><span data-ir-field="text" data-ir-name="client-name" data-ir-role="Client">Full name</span></p>
+      <p><span data-ir-field="text" data-ir-name="client-title" data-ir-role="Client">Title</span></p>
+      <p><span data-ir-field="date" data-ir-name="client-date" data-ir-role="Client">Date signed</span></p>
+    </div>
+    <div style="width:50px;"></div>
+    <div style="width:300px;">
+      <div class="label">FOR STUDIO OLEANDER</div>
+      <div data-ir-field="signature" data-ir-name="sender-signature" data-ir-role="Sender" style="margin-top:26px;width:260px;height:56px;border-bottom:1px solid #1E1E1A;">Sign here</div>
+      <p style="margin-top:14px;"><span data-ir-field="text" data-ir-name="sender-name" data-ir-role="Sender">Full name</span></p>
+      <p><span data-ir-field="text" data-ir-name="sender-title" data-ir-role="Sender">Title</span></p>
+      <p><span data-ir-field="date" data-ir-name="sender-date" data-ir-role="Sender">Date signed</span></p>
+    </div>
+  </div>
+  <footer><table><tr><td style="font-size:9px;color:#8C877C;border-bottom:0;">Studio Oleander / Confidential</td><td style="font-size:9px;color:#8C877C;text-align:right;border-bottom:0;"><span data-ir="page-number">6 / 6</span></td></tr></table></footer>
+</div>
+</body></html>

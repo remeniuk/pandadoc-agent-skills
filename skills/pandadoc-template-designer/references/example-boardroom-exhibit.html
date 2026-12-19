@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<!-- Fictional sample firm; all facts are placeholders - replace with sourced facts -->
+<html><head><meta charset="utf-8"><title>Corvane - Proposal</title>
+<style>
+@page { size: A4; }
+body { margin:0; font-family: Arial, Helvetica, sans-serif; color:#12181F; }
+.page { width:794px; box-sizing:border-box; background:#F2F3EF; }
+.fx { height:1123px; overflow:hidden; position:relative; }
+.flow { padding:56px 72px 64px 72px; }
+.eyebrow { font-family:Arial; font-size:10px; color:#2F5BEA; font-weight:bold; }
+.serif { font-family:Georgia, 'Times New Roman', serif; }
+.mono { font-family:monospace; }
+h2 { font-family:Arial, Helvetica, sans-serif; font-weight:bold; font-size:26px; line-height:33px; margin:10px 0 6px 0; color:#12181F; }
+h3 { font-family:Arial, Helvetica, sans-serif; font-weight:bold; font-size:13px; line-height:19px; margin:22px 0 4px 0; color:#12181F; }
+p { font-size:12.5px; line-height:19px; margin:0 0 10px 0; }
+.cap { font-size:11px; line-height:16px; color:#555B60; }
+.src { font-size:9px; line-height:13px; color:#7F868B; }
+table { width:100%; border-collapse:collapse; }
+td, td.hd { font-size:12px; padding:10px 8px 10px 0; border-bottom:1px solid #C9CCC6; text-align:left; vertical-align:top; }
+td.hd { font-size:9px; color:#555B60; border-bottom:1px solid #12181F; }
+.num { text-align:right; }
+.total td { font-family:Georgia, serif; font-size:20px; border-bottom:2px solid #12181F; }
+</style></head>
+<body>
+
+<!-- COLOUR KEY (brand #2F5BEA, cool; R+G+B 372 < 380)
+     PAPER #F2F3EF (ground of every page)  INK #12181F  HAIRLINE #C9CCC6  MUTED #555B60  FOOTER #7F868B
+     GREY BAR #9AA1A6 (every non-highlighted mark)
+     AD #2F5BEA (the one highlighted mark per exhibit, eyebrows, exhibit labels)
+     TINT #E6EBFC (facsimile pages only: cover exhibit plate, "So what" panel)
+     AL #8DA5F3 and DEEP #0C173B are not used in this direction. -->
+
+<!-- 1. COVER: facsimile, paper. One client number at 200 px, one-line claim, before/after exhibit plate. -->
+<div class="page fx" data-ir="facsimile">
+  <div style="position:absolute;left:56px;top:48px;width:300px;font-size:13px;font-weight:bold;">CORVANE</div>
+  <div style="position:absolute;left:438px;top:50px;width:300px;text-align:right;font-size:10px;color:#555B60;">Revenue operations software</div>
+  <div style="position:absolute;left:56px;top:78px;width:682px;border-top:1px solid #12181F;"></div>
+  <div style="position:absolute;left:56px;top:110px;width:300px;font-size:10px;font-weight:bold;color:#2F5BEA;">PROPOSAL FOR</div>
+  <div class="serif" style="position:absolute;left:56px;top:128px;width:682px;font-size:26px;line-height:32px;">[Client.Company]</div>
+  <div style="position:absolute;left:56px;top:206px;width:200px;font-size:10px;font-weight:bold;color:#2F5BEA;">EXHIBIT 1</div>
+  <div style="position:absolute;left:140px;top:206px;width:598px;font-size:10px;color:#555B60;">Estimated reduction in forecast error at week 4 of the quarter</div>
+  <div class="serif" style="position:absolute;left:46px;top:236px;width:692px;font-size:200px;line-height:200px;">[KPI]</div>
+  <div style="position:absolute;left:560px;top:300px;width:1px;height:120px;background:#C9CCC6;"></div>
+  <div style="position:absolute;left:578px;top:300px;width:160px;font-size:10px;font-weight:bold;color:#2F5BEA;">READ AS</div>
+  <div style="position:absolute;left:578px;top:318px;width:160px;font-size:11px;line-height:16px;color:#555B60;">Less forecast error at week 4 of the quarter, by the end of phase 2, against your own CRM history.</div>
+  <div style="position:absolute;left:56px;top:460px;width:600px;font-size:24px;line-height:31px;font-weight:bold;">[Outcome.Headline]</div>
+  <div style="position:absolute;left:56px;top:530px;width:600px;" class="src">Source: [Client.Company] CRM history and Corvane analysis. Estimate, validated in phase 1.</div>
+  <!-- exhibit plate: TINT, full bleed -->
+  <div style="position:absolute;left:0px;top:600px;width:794px;height:360px;background:#E6EBFC;"></div>
+  <div style="position:absolute;left:56px;top:628px;width:300px;font-size:10px;font-weight:bold;color:#2F5BEA;">BEFORE AND AFTER</div>
+  <div style="position:absolute;left:192px;top:628px;width:546px;font-size:10px;color:#555B60;">Forecast error at week 4, illustrative</div>
+  <svg style="position:absolute;left:0px;top:600px;" width="794" height="360" viewBox="0 0 794 360" xmlns="http://www.w3.org/2000/svg">
+    <g stroke="#C9CCC6" stroke-width="1"><line x1="328" y1="66" x2="328" y2="300"/><line x1="464" y1="66" x2="464" y2="300"/><line x1="600" y1="66" x2="600" y2="300"/><line x1="736" y1="66" x2="736" y2="300"/></g>
+    <rect x="192" y="90" width="520" height="64" fill="#9AA1A6"/>
+    <rect x="192" y="190" width="330" height="64" fill="#2F5BEA"/>
+    <line x1="712" y1="90" x2="712" y2="282" stroke="#12181F" stroke-width="1" stroke-dasharray="3 4"/>
+    <line x1="522" y1="272" x2="712" y2="272" stroke="#2F5BEA" stroke-width="2"/>
+    <line x1="522" y1="264" x2="522" y2="280" stroke="#2F5BEA" stroke-width="2"/>
+    <line x1="712" y1="264" x2="712" y2="280" stroke="#2F5BEA" stroke-width="2"/>
+    <line x1="192" y1="66" x2="192" y2="300" stroke="#12181F" stroke-width="1"/>
+  </svg>
+  <div style="position:absolute;left:56px;top:704px;width:130px;font-size:13px;font-weight:bold;">Today</div>
+  <div style="position:absolute;left:56px;top:722px;width:130px;" class="cap">spreadsheet roll-up</div>
+  <div style="position:absolute;left:56px;top:804px;width:130px;font-size:13px;font-weight:bold;color:#2F5BEA;">With Corvane</div>
+  <div style="position:absolute;left:56px;top:822px;width:130px;" class="cap">after phase 2</div>
+  <div style="position:absolute;left:522px;top:886px;width:216px;font-size:11px;font-weight:bold;color:#2F5BEA;">Gap closed: [KPI]</div>
+  <div style="position:absolute;left:56px;top:928px;width:682px;" class="src">Bar lengths are schematic. The figure above is the estimate for this engagement.</div>
+  <!-- meta row -->
+  <div style="position:absolute;left:56px;top:984px;width:682px;border-top:2px solid #12181F;"></div>
+  <div style="position:absolute;left:56px;top:1002px;width:220px;font-size:9px;font-weight:bold;color:#555B60;">PREPARED FOR</div>
+  <div style="position:absolute;left:56px;top:1018px;width:230px;font-size:13px;">[Client.FirstName] [Client.LastName]</div>
+  <div style="position:absolute;left:300px;top:1002px;width:160px;font-size:9px;font-weight:bold;color:#555B60;">DATE</div>
+  <div style="position:absolute;left:300px;top:1018px;width:180px;font-size:13px;">[Proposal.Date]</div>
+  <div style="position:absolute;left:500px;top:1002px;width:238px;font-size:9px;font-weight:bold;color:#555B60;">PREPARED BY</div>
+  <div style="position:absolute;left:500px;top:1018px;width:238px;font-size:13px;">[Sender.FirstName] [Sender.LastName]</div>
+  <div style="position:absolute;left:56px;top:1078px;width:300px;font-size:9px;color:#7F868B;">corvane.example</div>
+  <div style="position:absolute;left:438px;top:1078px;width:300px;text-align:right;font-family:monospace;font-size:9px;color:#7F868B;">PROPOSAL / CONFIDENTIAL</div>
+</div>
+
+<!-- 2. WHO WE ARE: facsimile. Action title, one column exhibit with one highlighted bar, two numerals, So-what panel. -->
+<div class="page fx" data-ir="facsimile">
+  <div style="position:absolute;left:56px;top:48px;width:300px;font-size:10px;font-weight:bold;">CORVANE</div>
+  <div style="position:absolute;left:438px;top:48px;width:300px;text-align:right;font-size:10px;font-weight:bold;color:#2F5BEA;">01 / WHO WE ARE</div>
+  <div style="position:absolute;left:56px;top:70px;width:682px;border-top:1px solid #12181F;"></div>
+  <div style="position:absolute;left:56px;top:98px;width:200px;font-size:10px;font-weight:bold;color:#2F5BEA;">EXHIBIT 2</div>
+  <div style="position:absolute;left:56px;top:116px;width:682px;font-size:24px;line-height:31px;font-weight:bold;">Teams on Corvane trust their forecast by week 4,<br>eight weeks before the benchmark.</div>
+  <div style="position:absolute;left:56px;top:190px;width:682px;" class="cap">Forecast error by week of quarter, Corvane customers, % of final bookings</div>
+  <svg style="position:absolute;left:56px;top:216px;" width="682" height="280" viewBox="0 0 682 280" xmlns="http://www.w3.org/2000/svg">
+    <rect x="12" y="50" width="34" height="220" fill="#9AA1A6"/>
+    <rect x="64" y="120" width="34" height="150" fill="#9AA1A6"/>
+    <rect x="116" y="180" width="34" height="90" fill="#9AA1A6"/>
+    <rect x="168" y="240" width="34" height="30" fill="#2F5BEA"/>
+    <rect x="220" y="244" width="34" height="26" fill="#9AA1A6"/>
+    <rect x="272" y="248" width="34" height="22" fill="#9AA1A6"/>
+    <rect x="324" y="251" width="34" height="19" fill="#9AA1A6"/>
+    <rect x="376" y="254" width="34" height="16" fill="#9AA1A6"/>
+    <rect x="428" y="257" width="34" height="13" fill="#9AA1A6"/>
+    <rect x="480" y="259" width="34" height="11" fill="#9AA1A6"/>
+    <rect x="532" y="261" width="34" height="9" fill="#9AA1A6"/>
+    <rect x="584" y="264" width="34" height="6" fill="#9AA1A6"/>
+    <rect x="636" y="267" width="34" height="3" fill="#9AA1A6"/>
+    <line x1="0" y1="240" x2="682" y2="240" stroke="#12181F" stroke-width="1" stroke-dasharray="3 4"/>
+    <line x1="185" y1="236" x2="185" y2="160" stroke="#2F5BEA" stroke-width="1"/>
+    <line x1="0" y1="270" x2="682" y2="270" stroke="#12181F" stroke-width="1"/>
+  </svg>
+  <div style="position:absolute;left:250px;top:366px;width:220px;font-size:11px;line-height:15px;font-weight:bold;color:#2F5BEA;">Week 4: inside &#177;3% of final</div>
+  <div style="position:absolute;left:250px;top:382px;width:220px;" class="cap">the first week the forecast holds</div>
+  <div style="position:absolute;left:538px;top:438px;width:200px;text-align:right;font-family:monospace;font-size:9px;">&#177;3% OF FINAL</div>
+  <div class="mono" style="position:absolute;left:68px;top:492px;width:34px;text-align:center;font-size:9px;color:#555B60;">W1</div>
+  <div class="mono" style="position:absolute;left:224px;top:492px;width:34px;text-align:center;font-size:9px;font-weight:bold;color:#2F5BEA;">W4</div>
+  <div class="mono" style="position:absolute;left:380px;top:492px;width:34px;text-align:center;font-size:9px;color:#555B60;">W7</div>
+  <div class="mono" style="position:absolute;left:536px;top:492px;width:34px;text-align:center;font-size:9px;color:#555B60;">W10</div>
+  <div class="mono" style="position:absolute;left:692px;top:492px;width:34px;text-align:center;font-size:9px;color:#555B60;">W13</div>
+  <div style="position:absolute;left:56px;top:514px;width:682px;" class="src">Source: Corvane customer benchmark, 2025. Sample data for a fictional firm; replace with sourced figures.</div>
+  <div style="position:absolute;left:56px;top:546px;width:682px;border-top:1px solid #C9CCC6;"></div>
+  <!-- numerals -->
+  <div class="serif" style="position:absolute;left:50px;top:562px;width:330px;font-size:96px;line-height:100px;">1,200</div>
+  <div style="position:absolute;left:56px;top:668px;width:300px;" class="cap">revenue teams run their quarterly forecast on Corvane</div>
+  <div style="position:absolute;left:400px;top:566px;width:1px;height:120px;background:#C9CCC6;"></div>
+  <div class="serif" style="position:absolute;left:424px;top:562px;width:300px;font-size:96px;line-height:100px;">94%</div>
+  <div style="position:absolute;left:430px;top:668px;width:300px;" class="cap">gross revenue retention, 2025</div>
+  <div style="position:absolute;left:56px;top:712px;width:682px;border-top:1px solid #C9CCC6;"></div>
+  <!-- service lines as a ruled list -->
+  <div style="position:absolute;left:56px;top:730px;width:130px;font-size:10px;font-weight:bold;color:#2F5BEA;">WHAT WE RUN</div>
+  <div style="position:absolute;left:192px;top:728px;width:546px;font-size:13px;line-height:20px;">Forecasting and call management</div>
+  <div style="position:absolute;left:192px;top:756px;width:546px;border-top:1px solid #C9CCC6;"></div>
+  <div style="position:absolute;left:192px;top:764px;width:546px;font-size:13px;line-height:20px;">Pipeline inspection and deal health</div>
+  <div style="position:absolute;left:192px;top:792px;width:546px;border-top:1px solid #C9CCC6;"></div>
+  <div style="position:absolute;left:192px;top:800px;width:546px;font-size:13px;line-height:20px;">Territory, quota and capacity planning</div>
+  <div style="position:absolute;left:192px;top:828px;width:546px;border-top:1px solid #C9CCC6;"></div>
+  <div style="position:absolute;left:192px;top:836px;width:546px;font-size:13px;line-height:20px;">Revenue analytics for finance and the board</div>
+  <!-- So what panel: TINT, full bleed -->
+  <div style="position:absolute;left:0px;top:892px;width:794px;height:231px;background:#E6EBFC;"></div>
+  <div style="position:absolute;left:56px;top:924px;width:130px;font-size:10px;font-weight:bold;color:#2F5BEA;">SO WHAT</div>
+  <div class="serif" style="position:absolute;left:192px;top:918px;width:546px;font-size:28px;line-height:36px;">You see the number the board will hear while there is still time to change it.</div>
+  <div style="position:absolute;left:192px;top:1068px;width:546px;" class="src">Figures on this page are placeholders for a fictional firm.</div>
+</div>
+
+<!-- 3. PRIORITIES AND APPROACH: flow page. Driver tree exhibit as a table (labels stay editable). -->
+<div class="page flow">
+  <header><table><tr><td style="font-size:10px;font-weight:bold;border-bottom:1px solid #12181F;">CORVANE</td><td style="font-size:10px;text-align:right;border-bottom:1px solid #12181F;">PROPOSAL FOR [Client.Company]</td></tr></table></header>
+  <div class="eyebrow" style="margin-top:36px;">02 / YOUR PRIORITIES &#183; EXHIBIT 3</div>
+  <p style="font-family:Arial, Helvetica, sans-serif; font-weight:bold; font-size:26px; line-height:33px; margin:10px 0 6px 0; color:#12181F; ">Three drivers explain most forecast error.<br>We fix the biggest one first.</p>
+  <p class="cap" style="margin-bottom:18px;">Driver tree for [Client.Company]; highlighted branch is phase 1</p>
+  <table>
+    <tr>
+      <td rowspan="3" style="width:150px;border-bottom:0;padding:0;vertical-align:middle;"><span class="serif" style="font-size:20px;line-height:26px;">Forecast the board trusts</span></td>
+      <td style="width:56px;border-bottom:0;padding:0;"><svg width="56" height="64" viewBox="0 0 56 64" xmlns="http://www.w3.org/2000/svg"><line x1="20" y1="32" x2="20" y2="64" stroke="#12181F" stroke-width="1"/><line x1="20" y1="32" x2="56" y2="32" stroke="#12181F" stroke-width="1"/></svg></td>
+      <td style="border-bottom:1px solid #C9CCC6;padding:0 0 0 10px;height:64px;vertical-align:middle;"><b>Pipeline coverage.</b> Is there enough qualified pipeline to reach the number?</td>
+    </tr>
+    <tr>
+      <td style="border-bottom:0;padding:0;"><svg width="56" height="64" viewBox="0 0 56 64" xmlns="http://www.w3.org/2000/svg"><line x1="0" y1="32" x2="20" y2="32" stroke="#12181F" stroke-width="1"/><line x1="20" y1="0" x2="20" y2="64" stroke="#12181F" stroke-width="1"/><line x1="20" y1="32" x2="56" y2="32" stroke="#2F5BEA" stroke-width="3"/></svg></td>
+      <td style="border-bottom:1px solid #C9CCC6;padding:0 0 0 10px;height:64px;vertical-align:middle;color:#2F5BEA;"><b>Stage conversion.</b> Do deals move when the CRM says they do? We start here.</td>
+    </tr>
+    <tr>
+      <td style="border-bottom:0;padding:0;"><svg width="56" height="64" viewBox="0 0 56 64" xmlns="http://www.w3.org/2000/svg"><line x1="20" y1="0" x2="20" y2="32" stroke="#12181F" stroke-width="1"/><line x1="20" y1="32" x2="56" y2="32" stroke="#12181F" stroke-width="1"/></svg></td>
+      <td style="border-bottom:1px solid #C9CCC6;padding:0 0 0 10px;height:64px;vertical-align:middle;"><b>Slip rate.</b> How many committed deals move to next quarter, and why?</td>
+    </tr>
+  </table>
+  <p class="src" style="margin-top:8px;">Source: Corvane approach. Order of drivers confirmed with [Client.Company] in week 1.</p>
+  <h3 style="margin-top:30px;">Situation</h3><p>[Project.Context]</p>
+  <h3>What has to be true</h3><p>[Project.Outcomes]</p>
+  <h3>Our approach</h3><p>We rebuild the forecast from stage evidence, not rep judgment, then hand the call to your team. Replace this paragraph with the approach for this engagement.</p>
+  <div style="border-top:2px solid #12181F;margin-top:24px;padding-top:12px;">
+    <div class="eyebrow">SO WHAT</div>
+    <p class="serif" style="font-size:18px;line-height:26px;margin-top:6px;">One honest driver fixed in phase 1 moves the forecast more than ten dashboards.</p>
+  </div>
+  <footer><table><tr><td style="font-size:9px;color:#7F868B;border-bottom:0;">Corvane &#183; Confidential</td><td style="font-size:9px;color:#7F868B;text-align:right;border-bottom:0;"><span data-ir="page-number">3 / 6</span></td></tr></table></footer>
+</div>
+
+<!-- 4. SCOPE AND TIMELINE: flow page. Gantt exhibit inside the table, one bar highlighted. -->
+<div class="page flow">
+  <header><table><tr><td style="font-size:10px;font-weight:bold;border-bottom:1px solid #12181F;">CORVANE</td><td style="font-size:10px;text-align:right;border-bottom:1px solid #12181F;">PROPOSAL FOR [Client.Company]</td></tr></table></header>
+  <div class="eyebrow" style="margin-top:36px;">03 / SCOPE AND TIMELINE &#183; EXHIBIT 4</div>
+  <p style="font-family:Arial, Helvetica, sans-serif; font-weight:bold; font-size:26px; line-height:33px; margin:10px 0 6px 0; color:#12181F; ">Your team calls its first forecast on<br>Corvane in week 11, not next year.</p>
+  <p class="cap" style="margin-bottom:12px;">Phases and weeks, schematic; highlighted bar is go-live</p>
+  <p>[Project.Scope]</p>
+  <table style="margin-top:14px;">
+    <tr><td class="hd" style="width:34px;">NO.</td><td class="hd" style="width:150px;">PHASE</td><td class="hd">DELIVERABLE</td><td class="hd" style="width:200px;">WEEKS 1 TO 12</td><td class="hd num" style="width:80px;">TIMING</td></tr>
+    <tr><td class="serif" style="font-size:16px;">01</td><td>[Phase.One]</td><td>[Deliverable.One]</td><td><svg width="196" height="14" viewBox="0 0 196 14" xmlns="http://www.w3.org/2000/svg"><line x1="0" y1="7" x2="196" y2="7" stroke="#C9CCC6" stroke-width="1"/><rect x="0" y="2" width="64" height="10" fill="#9AA1A6"/></svg></td><td class="num">[Timeline.One]</td></tr>
+    <tr><td class="serif" style="font-size:16px;">02</td><td>[Phase.Two]</td><td>[Deliverable.Two]</td><td><svg width="196" height="14" viewBox="0 0 196 14" xmlns="http://www.w3.org/2000/svg"><line x1="0" y1="7" x2="196" y2="7" stroke="#C9CCC6" stroke-width="1"/><rect x="65" y="2" width="98" height="10" fill="#9AA1A6"/></svg></td><td class="num">[Timeline.Two]</td></tr>
+    <tr><td class="serif" style="font-size:16px;color:#2F5BEA;">03</td><td>[Phase.Three]</td><td>[Deliverable.Three]</td><td><svg width="196" height="14" viewBox="0 0 196 14" xmlns="http://www.w3.org/2000/svg"><line x1="0" y1="7" x2="196" y2="7" stroke="#C9CCC6" stroke-width="1"/><rect x="164" y="2" width="32" height="10" fill="#2F5BEA"/></svg></td><td class="num">[Timeline.Three]</td></tr>
+  </table>
+  <p class="src" style="margin-top:8px;">Source: Corvane delivery plan. Weeks are shown for scale; dates are confirmed at kickoff.</p>
+  <div style="display:flex;margin-top:14px;">
+    <div style="width:310px;"><h3>Assumptions</h3><p>[Project.Assumptions]</p></div>
+    <div style="width:30px;"></div>
+    <div style="width:310px;"><h3>Not included</h3><p>[Project.Exclusions]</p></div>
+  </div>
+  <div style="border-top:2px solid #12181F;margin-top:20px;padding-top:12px;">
+    <div class="eyebrow">SO WHAT</div>
+    <p class="serif" style="font-size:18px;line-height:26px;margin-top:6px;">Go-live lands before your next board meeting, so the first number they see is ours together.</p>
+  </div>
+  <footer><table><tr><td style="font-size:9px;color:#7F868B;border-bottom:0;">Corvane &#183; Confidential</td><td style="font-size:9px;color:#7F868B;text-align:right;border-bottom:0;"><span data-ir="page-number">4 / 6</span></td></tr></table></footer>
+</div>
+
+<!-- 5. INVESTMENT: flow page. Total, Good / Better / Best with the recommended option outlined in AD, fee table. -->
+<div class="page flow">
+  <header><table><tr><td style="font-size:10px;font-weight:bold;border-bottom:1px solid #12181F;">CORVANE</td><td style="font-size:10px;text-align:right;border-bottom:1px solid #12181F;">PROPOSAL FOR [Client.Company]</td></tr></table></header>
+  <div class="eyebrow" style="margin-top:36px;">04 / INVESTMENT &#183; EXHIBIT 5</div>
+  <p style="font-family:Arial, Helvetica, sans-serif; font-weight:bold; font-size:26px; line-height:33px; margin:10px 0 6px 0; color:#12181F; ">One fixed annual fee, recovered<br>within [Payback.Period].</p>
+  <div style="display:flex;margin-top:18px;">
+    <div style="width:400px;">
+      <div class="eyebrow">RECOMMENDED OPTION, PER YEAR (USD)</div>
+      <p class="serif" style="font-size:64px;line-height:72px;color:#2F5BEA;margin:4px 0 0 0;">[Fee.Total]</p>
+    </div>
+    <div style="width:250px;">
+      <div class="eyebrow">WHAT IT COVERS</div>
+      <p style="margin-top:8px;">[Fee.Includes]</p>
+    </div>
+  </div>
+  <div style="display:flex;margin-top:22px;">
+    <div style="width:160px;border:1px solid #C9CCC6;padding:14px;">
+      <p style="font-size:10px;font-weight:bold;color:#555B60;margin:0 0 2px 0;">OPTION A</p>
+      <p style="font-size:12px;font-weight:bold;margin:0 0 6px 0;">Forecast</p>
+      <p class="serif" style="font-size:24px;line-height:30px;margin:0 0 6px 0;">[Fee.Good]</p>
+      <p class="cap" style="margin:0;">Forecasting and call management for one sales team.</p>
+    </div>
+    <div style="width:13px;"></div>
+    <div style="width:160px;border:2px solid #2F5BEA;padding:13px;">
+      <p style="font-size:10px;font-weight:bold;color:#2F5BEA;margin:0 0 2px 0;">OPTION B, RECOMMENDED</p>
+      <p style="font-size:12px;font-weight:bold;margin:0 0 6px 0;">Forecast and pipeline</p>
+      <p class="serif" style="font-size:24px;line-height:30px;margin:0 0 6px 0;">[Fee.Better]</p>
+      <p class="cap" style="margin:0;">Adds pipeline inspection and deal health for every team.</p>
+    </div>
+    <div style="width:13px;"></div>
+    <div style="width:160px;border:1px solid #C9CCC6;padding:14px;">
+      <p style="font-size:10px;font-weight:bold;color:#555B60;margin:0 0 2px 0;">OPTION C</p>
+      <p style="font-size:12px;font-weight:bold;margin:0 0 6px 0;">Full revenue plan</p>
+      <p class="serif" style="font-size:24px;line-height:30px;margin:0 0 6px 0;">[Fee.Best]</p>
+      <p class="cap" style="margin:0;">Adds territory, quota and capacity planning.</p>
+    </div>
+  </div>
+  <table style="margin-top:26px;">
+    <tr><td class="hd" style="width:34px;">NO.</td><td class="hd">ITEM, RECOMMENDED OPTION</td><td class="hd num">FEE (USD)</td></tr>
+    <tr><td class="serif" style="font-size:16px;">01</td><td>[Phase.One]</td><td class="num">[Fee.One]</td></tr>
+    <tr><td class="serif" style="font-size:16px;">02</td><td>[Phase.Two]</td><td class="num">[Fee.Two]</td></tr>
+    <tr class="total"><td></td><td>Total</td><td class="num">[Fee.Total]</td></tr>
+  </table>
+  <div style="display:flex;margin-top:4px;">
+    <div style="width:310px;"><h3>Payment terms</h3><p>[Fee.PaymentTerms]</p></div>
+    <div style="width:30px;"></div>
+    <div style="width:310px;"><h3>Valid until</h3><p>[Proposal.ValidUntil]</p></div>
+  </div>
+  <footer><table><tr><td style="font-size:9px;color:#7F868B;border-bottom:0;">Corvane &#183; Confidential</td><td style="font-size:9px;color:#7F868B;text-align:right;border-bottom:0;"><span data-ir="page-number">5 / 6</span></td></tr></table></footer>
+</div>
+
+<!-- 6. ACCEPTANCE: flow page, fields with roles -->
+<div class="page flow">
+  <header><table><tr><td style="font-size:10px;font-weight:bold;border-bottom:1px solid #12181F;">CORVANE</td><td style="font-size:10px;text-align:right;border-bottom:1px solid #12181F;">PROPOSAL FOR [Client.Company]</td></tr></table></header>
+  <div class="eyebrow" style="margin-top:36px;">05 / ACCEPTANCE</div>
+  <p style="font-family:Arial, Helvetica, sans-serif; font-weight:bold; font-size:26px; line-height:33px; margin:10px 0 6px 0; color:#12181F; ">Sign by [Proposal.ValidUntil] to hold<br>a week-1 kickoff slot.</p>
+  <p style="margin-top:14px;">[Agreement.Terms]</p>
+  <table style="margin-top:16px;">
+    <tr><td class="hd" style="width:34px;">NEXT</td><td class="hd">WHAT HAPPENS AFTER YOU SIGN</td><td class="hd num">WHEN</td></tr>
+    <tr><td class="serif" style="font-size:16px;color:#2F5BEA;">01</td><td>Kickoff with your revenue and finance leads</td><td class="num">Week 1</td></tr>
+    <tr><td class="serif" style="font-size:16px;">02</td><td>CRM history connected and driver tree confirmed</td><td class="num">Week 2</td></tr>
+  </table>
+  <div style="border-top:2px solid #12181F;margin:30px 0 18px 0;"></div>
+  <div style="display:flex;">
+    <div style="width:300px;">
+      <div class="eyebrow">FOR [Client.Company]</div>
+      <div data-ir-field="signature" data-ir-name="client-signature" data-ir-role="Client" style="margin-top:26px;width:260px;height:56px;border-bottom:1px solid #12181F;">Sign here</div>
+      <p style="margin-top:14px;"><span data-ir-field="text" data-ir-name="client-name" data-ir-role="Client">Full name</span></p>
+      <p><span data-ir-field="text" data-ir-name="client-title" data-ir-role="Client">Title</span></p>
+      <p><span data-ir-field="date" data-ir-name="client-date" data-ir-role="Client">Date signed</span></p>
+    </div>
+    <div style="width:50px;"></div>
+    <div style="width:300px;">
+      <div class="eyebrow">FOR CORVANE</div>
+      <div data-ir-field="signature" data-ir-name="sender-signature" data-ir-role="Sender" style="margin-top:26px;width:260px;height:56px;border-bottom:1px solid #12181F;">Sign here</div>
+      <p style="margin-top:14px;"><span data-ir-field="text" data-ir-name="sender-name" data-ir-role="Sender">Full name</span></p>
+      <p><span data-ir-field="text" data-ir-name="sender-title" data-ir-role="Sender">Title</span></p>
+      <p><span data-ir-field="date" data-ir-name="sender-date" data-ir-role="Sender">Date signed</span></p>
+    </div>
+  </div>
+  <footer><table><tr><td style="font-size:9px;color:#7F868B;border-bottom:0;">Corvane &#183; Confidential</td><td style="font-size:9px;color:#7F868B;text-align:right;border-bottom:0;"><span data-ir="page-number">6 / 6</span></td></tr></table></footer>
+</div>
+</body></html>

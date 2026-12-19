@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+@page { size: A4; margin: 0; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #12181F; background: #F2F3EF; }
+.page { width: 794px; height: 1123px; position: relative; overflow: hidden; background: #12181F; color: #F2F3EF; }
+.flow { padding: 48px 56px; background: #F2F3EF; }
+.h2like { font-size: 26px; line-height: 32px; font-weight: bold; margin: 0 0 16px 0; }
+table { width: 100%; border-collapse: collapse; }
+td.hd { font-size: 11px; font-weight: bold; color: #12181F; border-bottom: 2px solid #12181F; padding: 8px 6px; }
+td { font-size: 12px; padding: 8px 6px; border-bottom: 1px solid #C9CCC6; }
+</style>
+</head>
+<body>
+<div class="page" data-ir="facsimile">
+  <div style="position:absolute; top:80px; left:64px; font-size:44px; font-weight:bold;">[Client.Company]</div>
+  <div style="position:absolute; top:160px; left:64px; font-size:14px;">Prepared on [Proposal.Date] for [Client.FirstName] [Client.LastName]</div>
+</div>
+<div class="page" data-ir="facsimile">
+  <div style="position:absolute; top:80px; left:64px; font-size:28px; font-weight:bold;">Executive Summary</div>
+  <div style="position:absolute; top:140px; left:64px; font-size:13px;">[Project.Context] — [Project.Outcomes]</div>
+</div>
+<div class="flow">
+  <p class="h2like">Scope and<br>Deliverables</p>
+  <p>[Project.Scope]</p>
+  <table>
+    <tr><td class="hd">Phase</td><td class="hd">Deliverable</td><td class="hd">Timing</td><td class="hd">Fee</td></tr>
+    <tr><td>[Phase.One]</td><td>[Deliverable.One]</td><td>[Timeline.One]</td><td>[Fee.One]</td></tr>
+    <tr><td>Total</td><td></td><td></td><td>[Fee.Total]</td></tr>
+  </table>
+  <p style="font-size:11px; color:#12181F; background-color:#F2F3EF;">Payment terms: [Fee.PaymentTerms]. Contact: hello@example.com</p>
+  <div style="margin-top:32px;">
+    <div data-ir-field="signature" data-ir-name="client-signature" data-ir-role="Client">Sign here</div>
+    <span data-ir-field="text" data-ir-name="client-name" data-ir-role="Client">Full name</span>
+    <span data-ir-field="text" data-ir-name="client-title" data-ir-role="Client">Title</span>
+    <span data-ir-field="date" data-ir-name="client-date" data-ir-role="Client">Date signed</span>
+  </div>
+  <div style="margin-top:24px;">
+    <div data-ir-field="signature" data-ir-name="sender-signature" data-ir-role="Sender">Sign here</div>
+    <span data-ir-field="text" data-ir-name="sender-name" data-ir-role="Sender">[Sender.FirstName] [Sender.LastName]</span>
+    <span data-ir-field="text" data-ir-name="sender-title" data-ir-role="Sender">Title</span>
+    <span data-ir-field="date" data-ir-name="sender-date" data-ir-role="Sender">Date signed</span>
+  </div>
+</div>
+</body>
+</html>

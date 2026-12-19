@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<!-- Fictional sample firm; all facts are placeholders - replace with sourced facts -->
+<html><head><meta charset="utf-8"><title>Harrow &amp; Finch Engineers - Proposal</title>
+<style>
+@page { size: A4; }
+body { margin:0; font-family: Arial, Helvetica, sans-serif; color:#12181F; }
+.page { width:794px; box-sizing:border-box; background:#F2F3EF; }
+.fx { height:1123px; overflow:hidden; position:relative; }
+.a { position:absolute; }
+.m { font-family:monospace; }
+.flow { padding:56px 72px 64px 72px; }
+.eyebrow { font-family:monospace; font-size:11px; color:#1F4E5F; }
+h2 { font-family:Arial, Helvetica, sans-serif; font-weight:bold; font-size:36px; line-height:40px; margin:14px 0 8px 0; color:#12181F; }
+h3 { font-family:Arial, Helvetica, sans-serif; font-weight:bold; font-size:13px; line-height:18px; margin:0 0 6px 0; color:#12181F; }
+p { font-size:12.5px; line-height:19px; margin:0 0 10px 0; }
+table { width:100%; border-collapse:collapse; }
+td { font-size:12px; padding:10px 8px 10px 0; border-bottom:1px solid #C9CCC6; text-align:left; vertical-align:top; }
+td.hd { font-family:monospace; font-size:10px; font-weight:normal; color:#1F4E5F; border-bottom:1px solid #12181F; }
+.no { font-family:monospace; font-size:12px; color:#1F4E5F; width:48px; }
+.total td { font-size:18px; font-weight:bold; border-top:2px solid #12181F; border-bottom:2px solid #12181F; }
+</style></head>
+<body>
+
+<!-- COLOUR KEY (brand #1F4E5F, cool, deep).
+     DEEP #081418 (cover ground)  BRAND/AD #1F4E5F (lines on paper, grid on dark)  AL #849EA7 (lines on dark)
+     TINT #E4EAEC  PAPER #F2F3EF  INK #12181F  HAIRLINE #C9CCC6  MUTED #555B60
+     On dark: hairline #2B333C, muted #9AA1A6. Footers #7F868B.
+     REDLINE: one 3 px stroke per page. On the dark cover it is PAPER; on paper pages it is AD. -->
+
+<!-- 1. COVER: drawing sheet. Frame inset 24 px with zone ticks, grid, dimensioned elevation, title block bottom-right. -->
+<div class="page fx" data-ir="facsimile" style="background:#081418;">
+  <svg class="a" style="left:0;top:0;" width="794" height="1123" viewBox="0 0 794 1123" xmlns="http://www.w3.org/2000/svg">
+    <!-- drawing grid, 24 px, in brand on deep -->
+    <g stroke="#1F4E5F" stroke-width="1" fill="none">
+      <polyline points="48,392 48,884 72,884 72,392 96,392 96,884 120,884 120,392 144,392 144,884 168,884 168,392 192,392 192,884 216,884 216,392 240,392 240,884 264,884 264,392 288,392 288,884 312,884 312,392 336,392 336,884 360,884 360,392 384,392 384,884 408,884 408,392 432,392 432,884 456,884 456,392 480,392 480,884 504,884 504,392 528,392 528,884 552,884 552,392 576,392 576,884 600,884 600,392 624,392 624,884 648,884 648,392 672,392 672,884 696,884 696,392 720,392 720,884 744,884 744,392"/>
+      <polyline points="24,416 770,416 770,440 24,440 24,464 770,464 770,488 24,488 24,512 770,512 770,536 24,536 24,560 770,560 770,584 24,584 24,608 770,608 770,632 24,632 24,656 770,656 770,680 24,680 24,704 770,704 770,728 24,728 24,752 770,752 770,776 24,776 24,800 770,800 770,824 24,824 24,848 770,848 770,872 24,872"/>
+    </g>
+    <!-- sheet frame, zone ticks, header rule, grid bounds -->
+    <g stroke="#849EA7" stroke-width="1" fill="none">
+      <rect x="24" y="24" width="746" height="1075"/>
+      <line x1="24" y1="76" x2="770" y2="76"/>
+      <line x1="24" y1="392" x2="770" y2="392"/>
+      <line x1="24" y1="884" x2="770" y2="884"/>
+    </g>
+    <line x1="24" y1="20" x2="770" y2="20" stroke="#849EA7" stroke-width="8" stroke-dasharray="1 92"/>
+    <line x1="24" y1="1103" x2="770" y2="1103" stroke="#849EA7" stroke-width="8" stroke-dasharray="1 92"/>
+    <line x1="20" y1="24" x2="20" y2="1099" stroke="#849EA7" stroke-width="8" stroke-dasharray="1 178"/>
+    <line x1="774" y1="24" x2="774" y2="1099" stroke="#849EA7" stroke-width="8" stroke-dasharray="1 178"/>
+    <!-- elevation: footbridge, Warren truss -->
+    <g stroke="#849EA7" stroke-width="1" fill="none">
+      <line x1="139" y1="560" x2="655" y2="560"/>
+      <polyline points="96,640 139,560 182,640 225,560 268,640 311,560 354,640 397,560 440,640 483,560 526,640 569,560 612,640 655,560 698,640"/>
+      <rect x="84" y="640" width="626" height="14"/>
+      <rect x="60" y="654" width="60" height="110"/>
+      <rect x="674" y="654" width="60" height="110"/>
+      <polyline points="24,764 120,764 168,820 626,820 674,764 770,764"/>
+      <line x1="151" y1="800" x2="643" y2="800" stroke-dasharray="10 6"/>
+      <line x1="397" y1="400" x2="397" y2="876" stroke-dasharray="14 4 2 4"/>
+      <!-- span dimension -->
+      <line x1="96" y1="470" x2="698" y2="470"/>
+      <line x1="96" y1="458" x2="96" y2="632"/>
+      <line x1="698" y1="458" x2="698" y2="632"/>
+      <line x1="90" y1="476" x2="102" y2="464"/>
+      <line x1="692" y1="476" x2="704" y2="464"/>
+      <!-- height dimension -->
+      <line x1="740" y1="560" x2="740" y2="640"/>
+      <line x1="662" y1="560" x2="748" y2="560"/>
+      <line x1="716" y1="640" x2="748" y2="640"/>
+      <line x1="734" y1="566" x2="746" y2="554"/>
+      <line x1="734" y1="646" x2="746" y2="634"/>
+    </g>
+    <!-- REDLINE: checked deflected shape, the one 3 px stroke -->
+    <polyline fill="none" stroke="#F2F3EF" stroke-width="3" points="96,664 140,672 182,679 225,684 268,688 311,692 354,693 397,694 440,693 483,692 526,688 569,684 612,679 655,672 698,664"/>
+    <circle cx="397" cy="694" r="6" fill="#F2F3EF"/><circle cx="397" cy="694" r="14" fill="none" stroke="#F2F3EF" stroke-width="1"/>
+    <!-- title block -->
+    <g stroke="#849EA7" stroke-width="1" fill="none">
+      <rect x="410" y="900" width="360" height="199"/>
+      <line x1="410" y1="948" x2="770" y2="948"/>
+      <line x1="410" y1="996" x2="770" y2="996"/>
+      <line x1="410" y1="1046" x2="770" y2="1046"/>
+      <line x1="610" y1="996" x2="610" y2="1099"/>
+      <line x1="690" y1="1046" x2="690" y2="1099"/>
+    </g>
+  </svg>
+  <!-- zone labels -->
+  <div class="a m" style="left:60px;top:6px;width:20px;text-align:center;font-size:9px;color:#849EA7;">1</div>
+  <div class="a m" style="left:153px;top:6px;width:20px;text-align:center;font-size:9px;color:#849EA7;">2</div>
+  <div class="a m" style="left:246px;top:6px;width:20px;text-align:center;font-size:9px;color:#849EA7;">3</div>
+  <div class="a m" style="left:339px;top:6px;width:20px;text-align:center;font-size:9px;color:#849EA7;">4</div>
+  <div class="a m" style="left:432px;top:6px;width:20px;text-align:center;font-size:9px;color:#849EA7;">5</div>
+  <div class="a m" style="left:525px;top:6px;width:20px;text-align:center;font-size:9px;color:#849EA7;">6</div>
+  <div class="a m" style="left:618px;top:6px;width:20px;text-align:center;font-size:9px;color:#849EA7;">7</div>
+  <div class="a m" style="left:711px;top:6px;width:20px;text-align:center;font-size:9px;color:#849EA7;">8</div>
+  <div class="a m" style="left:4px;top:107px;width:12px;font-size:9px;color:#849EA7;">A</div>
+  <div class="a m" style="left:4px;top:286px;width:12px;font-size:9px;color:#849EA7;">B</div>
+  <div class="a m" style="left:4px;top:465px;width:12px;font-size:9px;color:#849EA7;">C</div>
+  <div class="a m" style="left:4px;top:644px;width:12px;font-size:9px;color:#849EA7;">D</div>
+  <div class="a m" style="left:4px;top:823px;width:12px;font-size:9px;color:#849EA7;">E</div>
+  <div class="a m" style="left:4px;top:1002px;width:12px;font-size:9px;color:#849EA7;">F</div>
+  <!-- masthead -->
+  <div class="a" style="left:48px;top:44px;width:340px;font-size:13px;font-weight:bold;color:#F2F3EF;">HARROW &amp; FINCH ENGINEERS</div>
+  <div class="a m" style="left:386px;top:46px;width:360px;text-align:right;font-size:10px;color:#9AA1A6;">STRUCTURAL / CIVIL / BRIDGES</div>
+  <div class="a m" style="left:48px;top:112px;width:300px;font-size:10px;color:#849EA7;">A PROPOSAL FOR</div>
+  <div class="a" style="left:48px;top:130px;width:690px;font-size:28px;line-height:34px;color:#F2F3EF;">[Client.Company]</div>
+  <div class="a" style="left:48px;top:200px;width:690px;font-size:48px;line-height:52px;font-weight:bold;color:#F2F3EF;">BUILT TO CARRY<br><span style="color:#849EA7;">WHAT COMES NEXT.</span></div>
+  <div class="a" style="left:48px;top:322px;width:420px;font-size:13px;line-height:19px;color:#9AA1A6;">Structural and civil engineering for bridges, transit and the public buildings around them.</div>
+  <div class="a m" style="left:526px;top:340px;width:220px;text-align:right;font-size:9px;color:#849EA7;">DWG NO. HF-PROP-001 / ISSUE A</div>
+  <!-- drawing labels -->
+  <div class="a m" style="left:297px;top:454px;width:200px;text-align:center;font-size:10px;color:#849EA7;">SPAN 48 000</div>
+  <div class="a m" style="left:686px;top:594px;width:46px;text-align:right;font-size:10px;color:#849EA7;">6 400</div>
+  <div class="a m" style="left:420px;top:708px;width:240px;font-size:9px;line-height:13px;color:#F2F3EF;">FIG. 01 / DEFLECTION AT MIDSPAN</div>
+  <div class="a" style="left:420px;top:723px;width:240px;font-size:10px;line-height:14px;color:#9AA1A6;">Every span checked by hand, then by model.</div>
+  <div class="a" style="left:48px;top:846px;width:300px;font-size:11px;font-weight:bold;color:#F2F3EF;">ELEVATION / TYPICAL FOOTBRIDGE</div>
+  <div class="a m" style="left:48px;top:862px;width:300px;font-size:9px;color:#849EA7;">SCALE 1:200 / DIMENSIONS IN MM</div>
+  <!-- general notes -->
+  <div class="a" style="left:48px;top:906px;width:330px;font-size:10px;font-weight:bold;color:#849EA7;">GENERAL NOTES</div>
+  <div class="a m" style="left:48px;top:926px;width:340px;font-size:9px;line-height:15px;color:#9AA1A6;">1. Structural and civil engineers since 1987.<br>2. Bridges, transit structures, public buildings.<br>3. A chartered engineer leads every project.<br>4. Issued for review. Not for construction.</div>
+  <div class="a m" style="left:48px;top:1072px;width:300px;font-size:9px;color:#849EA7;">harrowfinch.example</div>
+  <!-- title block text -->
+  <div class="a m" style="left:420px;top:908px;width:340px;font-size:9px;color:#849EA7;">PROJECT</div>
+  <div class="a" style="left:420px;top:922px;width:340px;font-size:13px;font-weight:bold;color:#F2F3EF;">Structural engineering proposal</div>
+  <div class="a m" style="left:420px;top:956px;width:340px;font-size:9px;color:#849EA7;">CLIENT</div>
+  <div class="a" style="left:420px;top:970px;width:340px;font-size:13px;color:#F2F3EF;">[Client.Company]</div>
+  <div class="a m" style="left:420px;top:1004px;width:180px;font-size:9px;color:#849EA7;">ATTENTION</div>
+  <div class="a" style="left:420px;top:1018px;width:184px;font-size:11px;line-height:14px;color:#F2F3EF;">[Client.FirstName] [Client.LastName]</div>
+  <div class="a m" style="left:620px;top:1004px;width:140px;font-size:9px;color:#849EA7;">DATE</div>
+  <div class="a" style="left:620px;top:1018px;width:144px;font-size:11px;line-height:14px;color:#F2F3EF;">[Proposal.Date]</div>
+  <div class="a m" style="left:420px;top:1054px;width:180px;font-size:9px;color:#849EA7;">PREPARED BY</div>
+  <div class="a" style="left:420px;top:1068px;width:184px;font-size:11px;line-height:14px;color:#F2F3EF;">[Sender.FirstName] [Sender.LastName]</div>
+  <div class="a m" style="left:620px;top:1054px;width:64px;font-size:9px;color:#849EA7;">SHEET</div>
+  <div class="a" style="left:620px;top:1068px;width:64px;font-size:15px;font-weight:bold;color:#F2F3EF;">01/06</div>
+  <div class="a m" style="left:700px;top:1054px;width:60px;font-size:9px;color:#849EA7;">REV</div>
+  <div class="a" style="left:700px;top:1068px;width:60px;font-size:15px;font-weight:bold;color:#F2F3EF;">A</div>
+</div>
+
+<!-- 2. WHO WE ARE: paper sheet, same frame in AD. Hero numeral measured by a dimension line (the page's redline). -->
+<div class="page fx" data-ir="facsimile">
+  <svg class="a" style="left:0;top:0;" width="794" height="1123" viewBox="0 0 794 1123" xmlns="http://www.w3.org/2000/svg">
+    <g stroke="#1F4E5F" stroke-width="1" fill="none">
+      <rect x="24" y="24" width="746" height="1075"/>
+      <line x1="24" y1="76" x2="770" y2="76"/>
+      <rect x="470" y="1010" width="300" height="89"/>
+      <line x1="470" y1="1054" x2="770" y2="1054"/>
+      <line x1="670" y1="1054" x2="670" y2="1099"/>
+      <line x1="48" y1="580" x2="746" y2="580" stroke="#C9CCC6"/>
+      <line x1="397" y1="604" x2="397" y2="790" stroke="#C9CCC6"/>
+      <line x1="48" y1="814" x2="746" y2="814" stroke="#C9CCC6"/>
+      <!-- extension lines of the hero dimension -->
+      <line x1="52" y1="500" x2="52" y2="538"/>
+      <line x1="346" y1="500" x2="346" y2="538"/>
+      <line x1="46" y1="536" x2="58" y2="524"/>
+      <line x1="340" y1="536" x2="352" y2="524"/>
+    </g>
+    <line x1="24" y1="20" x2="770" y2="20" stroke="#1F4E5F" stroke-width="8" stroke-dasharray="1 92"/>
+    <line x1="24" y1="1103" x2="770" y2="1103" stroke="#1F4E5F" stroke-width="8" stroke-dasharray="1 92"/>
+    <line x1="20" y1="24" x2="20" y2="1099" stroke="#1F4E5F" stroke-width="8" stroke-dasharray="1 178"/>
+    <line x1="774" y1="24" x2="774" y2="1099" stroke="#1F4E5F" stroke-width="8" stroke-dasharray="1 178"/>
+    <!-- REDLINE: dimension under the hero numeral -->
+    <line x1="52" y1="530" x2="346" y2="530" stroke="#1F4E5F" stroke-width="3"/>
+    <!-- 38 years: one tick per year -->
+    <line x1="48" y1="752" x2="345" y2="752" stroke="#1F4E5F" stroke-width="12" stroke-dasharray="1 7"/>
+    <line x1="48" y1="759" x2="345" y2="759" stroke="#1F4E5F" stroke-width="1"/>
+    <!-- 4 offices: four marks -->
+    <g fill="#1F4E5F"><rect x="424" y="740" width="20" height="20"/><rect x="456" y="740" width="20" height="20"/><rect x="488" y="740" width="20" height="20"/><rect x="520" y="740" width="20" height="20"/></g>
+    <rect x="48" y="840" width="1" height="96" fill="#1F4E5F"/>
+  </svg>
+  <div class="a m" style="left:60px;top:6px;width:20px;text-align:center;font-size:9px;color:#1F4E5F;">1</div>
+  <div class="a m" style="left:153px;top:6px;width:20px;text-align:center;font-size:9px;color:#1F4E5F;">2</div>
+  <div class="a m" style="left:246px;top:6px;width:20px;text-align:center;font-size:9px;color:#1F4E5F;">3</div>
+  <div class="a m" style="left:339px;top:6px;width:20px;text-align:center;font-size:9px;color:#1F4E5F;">4</div>
+  <div class="a m" style="left:432px;top:6px;width:20px;text-align:center;font-size:9px;color:#1F4E5F;">5</div>
+  <div class="a m" style="left:525px;top:6px;width:20px;text-align:center;font-size:9px;color:#1F4E5F;">6</div>
+  <div class="a m" style="left:618px;top:6px;width:20px;text-align:center;font-size:9px;color:#1F4E5F;">7</div>
+  <div class="a m" style="left:711px;top:6px;width:20px;text-align:center;font-size:9px;color:#1F4E5F;">8</div>
+  <div class="a m" style="left:4px;top:107px;width:12px;font-size:9px;color:#1F4E5F;">A</div>
+  <div class="a m" style="left:4px;top:286px;width:12px;font-size:9px;color:#1F4E5F;">B</div>
+  <div class="a m" style="left:4px;top:465px;width:12px;font-size:9px;color:#1F4E5F;">C</div>
+  <div class="a m" style="left:4px;top:644px;width:12px;font-size:9px;color:#1F4E5F;">D</div>
+  <div class="a m" style="left:4px;top:823px;width:12px;font-size:9px;color:#1F4E5F;">E</div>
+  <div class="a m" style="left:4px;top:1002px;width:12px;font-size:9px;color:#1F4E5F;">F</div>
+  <div class="a" style="left:48px;top:44px;width:340px;font-size:13px;font-weight:bold;color:#12181F;">HARROW &amp; FINCH ENGINEERS</div>
+  <div class="a m" style="left:386px;top:46px;width:360px;text-align:right;font-size:10px;color:#1F4E5F;">SHEET 02 / WHO WE ARE</div>
+  <div class="a m" style="left:48px;top:112px;width:300px;font-size:10px;color:#1F4E5F;">01 / WHO WE ARE</div>
+  <div class="a" style="left:48px;top:132px;width:690px;font-size:40px;line-height:44px;font-weight:bold;color:#12181F;">WE ENGINEER THE PART<br><span style="color:#1F4E5F;">NOBODY SEES.</span></div>
+  <div class="a" style="left:48px;top:240px;width:460px;font-size:14px;line-height:21px;color:#555B60;">Foundations, connections, load paths. The work that decides whether a structure lasts a hundred years is the work nobody photographs. It is the only work we do.</div>
+  <div class="a" style="left:40px;top:330px;width:340px;font-size:180px;line-height:180px;font-weight:bold;color:#1F4E5F;">212</div>
+  <div class="a m" style="left:52px;top:546px;width:320px;font-size:9px;color:#555B60;">212 BRIDGES DESIGNED SINCE 1987</div>
+  <div class="a m" style="left:430px;top:372px;width:316px;font-size:9px;color:#1F4E5F;">FIG. 02 / BRIDGES</div>
+  <div class="a" style="left:430px;top:392px;width:316px;font-size:12.5px;line-height:19px;color:#12181F;">From 12 m footbridges to a 310 m rail viaduct. A chartered engineer signs every calculation package, and the same engineer answers the phone when the contractor calls.</div>
+  <div class="a" style="left:46px;top:604px;width:200px;font-size:96px;line-height:100px;font-weight:bold;color:#12181F;">38</div>
+  <div class="a" style="left:190px;top:630px;width:190px;font-size:11px;line-height:16px;color:#555B60;">years in practice, one tick per year</div>
+  <div class="a m" style="left:48px;top:768px;width:60px;font-size:9px;color:#555B60;">1987</div>
+  <div class="a m" style="left:286px;top:768px;width:60px;text-align:right;font-size:9px;color:#555B60;">2025</div>
+  <div class="a" style="left:420px;top:604px;width:120px;font-size:96px;line-height:100px;font-weight:bold;color:#12181F;">4</div>
+  <div class="a" style="left:500px;top:630px;width:240px;font-size:11px;line-height:16px;color:#555B60;">offices, each with its own drawing office and checking engineer</div>
+  <div class="a m" style="left:424px;top:768px;width:300px;font-size:9px;color:#555B60;">LEEDS / BRISTOL / GLASGOW / CARDIFF</div>
+  <div class="a m" style="left:68px;top:840px;width:300px;font-size:9px;color:#1F4E5F;">CLIENT NOTE</div>
+  <div class="a" style="left:68px;top:858px;width:640px;font-size:24px;line-height:32px;color:#12181F;">They found the problem in the drawings, not on site.</div>
+  <div class="a m" style="left:68px;top:912px;width:640px;font-size:9px;color:#555B60;">REPLACE WITH AN APPROVED CLIENT QUOTE, NAME AND ROLE</div>
+  <div class="a m" style="left:48px;top:1072px;width:300px;font-size:9px;color:#1F4E5F;">harrowfinch.example</div>
+  <div class="a m" style="left:480px;top:1018px;width:280px;font-size:9px;color:#1F4E5F;">WHO WE ARE</div>
+  <div class="a" style="left:480px;top:1031px;width:280px;font-size:11px;font-weight:bold;color:#12181F;">HARROW &amp; FINCH ENGINEERS</div>
+  <div class="a m" style="left:480px;top:1062px;width:180px;font-size:9px;color:#1F4E5F;">SHEET</div>
+  <div class="a" style="left:480px;top:1075px;width:180px;font-size:13px;font-weight:bold;color:#12181F;">02/06</div>
+  <div class="a m" style="left:680px;top:1062px;width:80px;font-size:9px;color:#1F4E5F;">REV</div>
+  <div class="a" style="left:680px;top:1075px;width:80px;font-size:13px;font-weight:bold;color:#12181F;">A</div>
+</div>
+
+<!-- 3. PRIORITIES: flow page. Title-block header, numbered schedule, method strip (redline = stage that carries the design). -->
+<div class="page flow">
+  <header><table><tr><td style="font-size:10px;font-weight:bold;border-bottom:2px solid #12181F;">HARROW &amp; FINCH ENGINEERS</td><td style="font-size:10px;border-bottom:2px solid #12181F;">PROPOSAL FOR [Client.Company]</td><td style="font-family:monospace;font-size:10px;border-bottom:2px solid #12181F;">SHEET 03/06 &#160; REV A</td></tr></table></header>
+  <div class="eyebrow" style="margin-top:40px;">SHEET 03 / YOUR PRIORITIES</div>
+  <p style="font-family:Arial, Helvetica, sans-serif; font-weight:bold; font-size:36px; line-height:40px; margin:14px 0 8px 0; color:#12181F; ">WHAT THE STRUCTURE<br><span style="color:#1F4E5F;">HAS TO CARRY.</span></p>
+  <div style="border-top:1px solid #C9CCC6;margin:22px 0 18px 0;"></div>
+  <div style="display:flex;">
+    <div style="width:120px;font-size:28px;line-height:30px;font-weight:bold;color:#1F4E5F;">3.1</div>
+    <div style="width:530px;"><h3>CONTEXT</h3><p>[Project.Context]</p></div>
+  </div>
+  <div style="border-top:1px solid #C9CCC6;margin:14px 0 18px 0;"></div>
+  <div style="display:flex;">
+    <div style="width:120px;font-size:28px;line-height:30px;font-weight:bold;color:#1F4E5F;">3.2</div>
+    <div style="width:530px;"><h3>OUTCOMES</h3><p>[Project.Outcomes]</p></div>
+  </div>
+  <div style="border-top:1px solid #C9CCC6;margin:14px 0 18px 0;"></div>
+  <div style="display:flex;">
+    <div style="width:120px;font-size:28px;line-height:30px;font-weight:bold;color:#1F4E5F;">3.3</div>
+    <div style="width:530px;"><h3>OUR METHOD</h3><p>We survey before we model, and we check by hand before we issue. Replace this paragraph with the method for this project.</p></div>
+  </div>
+  <svg style="margin-top:22px;" width="650" height="28" viewBox="0 0 650 28" xmlns="http://www.w3.org/2000/svg">
+    <line x1="0" y1="14" x2="650" y2="14" stroke="#1F4E5F" stroke-width="1"/>
+    <line x1="162" y1="14" x2="325" y2="14" stroke="#1F4E5F" stroke-width="3"/>
+    <g stroke="#1F4E5F" stroke-width="1"><line x1="1" y1="4" x2="1" y2="24"/><line x1="162" y1="4" x2="162" y2="24"/><line x1="325" y1="4" x2="325" y2="24"/><line x1="487" y1="4" x2="487" y2="24"/><line x1="649" y1="4" x2="649" y2="24"/></g>
+  </svg>
+  <table style="margin-top:6px;">
+    <tr><td style="width:25%;border-bottom:0;"><span class="m" style="font-size:10px;color:#1F4E5F;">01 SURVEY</span><br><span style="font-size:11px;color:#555B60;">Site, records, existing loads</span></td><td style="width:25%;border-bottom:0;"><span class="m" style="font-size:10px;color:#1F4E5F;">02 MODEL</span><br><span style="font-size:11px;color:#555B60;">Options, sizing, load paths</span></td><td style="width:25%;border-bottom:0;"><span class="m" style="font-size:10px;color:#1F4E5F;">03 CHECK</span><br><span style="font-size:11px;color:#555B60;">Independent hand check</span></td><td style="width:25%;border-bottom:0;"><span class="m" style="font-size:10px;color:#1F4E5F;">04 ISSUE</span><br><span style="font-size:11px;color:#555B60;">Drawings and calculations</span></td></tr>
+  </table>
+  <footer><table><tr><td style="font-size:9px;color:#7F868B;border-bottom:0;">Issued for review. Not for construction.</td><td style="font-size:9px;color:#7F868B;border-bottom:0;"><span data-ir="page-number">3 / 6</span></td></tr></table></footer>
+</div>
+
+<!-- 4. SCOPE AND PROGRAMME: flow page. Numbered schedule table + Gantt of rects (redline = critical path bar). -->
+<div class="page flow">
+  <header><table><tr><td style="font-size:10px;font-weight:bold;border-bottom:2px solid #12181F;">HARROW &amp; FINCH ENGINEERS</td><td style="font-size:10px;border-bottom:2px solid #12181F;">PROPOSAL FOR [Client.Company]</td><td style="font-family:monospace;font-size:10px;border-bottom:2px solid #12181F;">SHEET 04/06 &#160; REV A</td></tr></table></header>
+  <div class="eyebrow" style="margin-top:40px;">SHEET 04 / SCOPE AND PROGRAMME</div>
+  <p style="font-family:Arial, Helvetica, sans-serif; font-weight:bold; font-size:36px; line-height:40px; margin:14px 0 8px 0; color:#12181F; ">THREE STAGES.<br><span style="color:#1F4E5F;">ONE CHECKED DESIGN.</span></p>
+  <p style="margin-top:14px;">[Project.Scope]</p>
+  <table style="margin-top:16px;">
+    <tr><td class="hd">NO.</td><td class="hd">STAGE</td><td class="hd">DELIVERABLE</td><td class="hd">PROGRAMME</td></tr>
+    <tr><td class="no">4.1</td><td>[Phase.One]</td><td>[Deliverable.One]</td><td>[Timeline.One]</td></tr>
+    <tr><td class="no">4.2</td><td>[Phase.Two]</td><td>[Deliverable.Two]</td><td>[Timeline.Two]</td></tr>
+    <tr><td class="no">4.3</td><td>[Phase.Three]</td><td>[Deliverable.Three]</td><td>[Timeline.Three]</td></tr>
+  </table>
+  <div class="eyebrow" style="margin-top:26px;">FIG. 03 / INDICATIVE PROGRAMME, WEEKS 0 TO 12</div>
+  <svg style="margin-top:8px;" width="650" height="112" viewBox="0 0 650 112" xmlns="http://www.w3.org/2000/svg">
+    <line x1="0" y1="6" x2="650" y2="6" stroke="#1F4E5F" stroke-width="8" stroke-dasharray="1 53"/>
+    <line x1="0" y1="10" x2="650" y2="10" stroke="#12181F" stroke-width="1"/>
+    <rect x="0" y="24" width="162" height="18" fill="#E4EAEC" stroke="#1F4E5F" stroke-width="1"/>
+    <rect x="135" y="52" width="351" height="18" fill="#E4EAEC" stroke="#1F4E5F" stroke-width="3"/>
+    <rect x="432" y="80" width="217" height="18" fill="#E4EAEC" stroke="#1F4E5F" stroke-width="1"/>
+    <line x1="0" y1="110" x2="650" y2="110" stroke="#C9CCC6" stroke-width="1"/>
+  </svg>
+  <table style="width:650px;margin:0;"><tr><td class="m" style="font-size:9px;color:#555B60;padding:0;border:0;width:216px;">WK&#160;0</td><td class="m" style="font-size:9px;color:#555B60;padding:0;border:0;width:217px;">WK&#160;4</td><td class="m" style="font-size:9px;color:#555B60;padding:0;border:0;width:157px;">WK&#160;8</td><td class="m" style="font-size:9px;color:#555B60;padding:0;border:0;width:60px;">WK&#160;12</td></tr></table>
+  <p style="font-size:11px;color:#555B60;margin-top:6px;">Stage 4.2 (heavy outline) is the critical path. Replace with the agreed programme.</p>
+  <div style="display:flex;margin-top:14px;">
+    <div style="width:310px;"><h3>ASSUMPTIONS</h3><p>[Project.Assumptions]</p></div>
+    <div style="width:30px;"></div>
+    <div style="width:310px;"><h3>NOT INCLUDED</h3><p>[Project.Exclusions]</p></div>
+  </div>
+  <footer><table><tr><td style="font-size:9px;color:#7F868B;border-bottom:0;">Issued for review. Not for construction.</td><td style="font-size:9px;color:#7F868B;border-bottom:0;"><span data-ir="page-number">4 / 6</span></td></tr></table></footer>
+</div>
+
+<!-- 5. INVESTMENT: flow page. Total measured by a 3 px rule (redline), fee schedule, terms. -->
+<div class="page flow">
+  <header><table><tr><td style="font-size:10px;font-weight:bold;border-bottom:2px solid #12181F;">HARROW &amp; FINCH ENGINEERS</td><td style="font-size:10px;border-bottom:2px solid #12181F;">PROPOSAL FOR [Client.Company]</td><td style="font-family:monospace;font-size:10px;border-bottom:2px solid #12181F;">SHEET 05/06 &#160; REV A</td></tr></table></header>
+  <div class="eyebrow" style="margin-top:40px;">SHEET 05 / INVESTMENT</div>
+  <p style="font-family:Arial, Helvetica, sans-serif; font-weight:bold; font-size:36px; line-height:40px; margin:14px 0 8px 0; color:#12181F; ">FIXED FEE.<br><span style="color:#1F4E5F;">CHANGES SIGNED OFF FIRST.</span></p>
+  <div style="border-top:3px solid #1F4E5F;margin:24px 0 14px 0;"></div>
+  <div style="display:flex;">
+    <div style="width:400px;">
+      <div class="eyebrow">TOTAL FEE (USD)</div>
+      <p style="font-size:56px;line-height:64px;font-weight:bold;color:#1F4E5F;margin:6px 0 0 0;">[Fee.Total]</p>
+    </div>
+    <div style="width:250px;">
+      <div class="eyebrow">WHAT IT COVERS</div>
+      <p style="margin-top:8px;">[Fee.Includes]</p>
+    </div>
+  </div>
+  <table style="margin-top:26px;">
+    <tr><td class="hd">NO.</td><td class="hd">STAGE</td><td class="hd">FEE (USD)</td></tr>
+    <tr><td class="no">5.1</td><td>[Phase.One]</td><td>[Fee.One]</td></tr>
+    <tr><td class="no">5.2</td><td>[Phase.Two]</td><td>[Fee.Two]</td></tr>
+    <tr><td class="no">5.3</td><td>[Phase.Three]</td><td>[Fee.Three]</td></tr>
+    <tr class="total"><td></td><td>TOTAL</td><td>[Fee.Total]</td></tr>
+  </table>
+  <div style="display:flex;margin-top:22px;">
+    <div style="width:310px;"><h3>PAYMENT TERMS</h3><p>[Fee.PaymentTerms]</p></div>
+    <div style="width:30px;"></div>
+    <div style="width:310px;"><h3>VALID UNTIL</h3><p>[Proposal.ValidUntil]</p></div>
+  </div>
+  <footer><table><tr><td style="font-size:9px;color:#7F868B;border-bottom:0;">Issued for review. Not for construction.</td><td style="font-size:9px;color:#7F868B;border-bottom:0;"><span data-ir="page-number">5 / 6</span></td></tr></table></footer>
+</div>
+
+<!-- 6. ACCEPTANCE: flow page. Revision table, then fields for both roles. -->
+<div class="page flow">
+  <header><table><tr><td style="font-size:10px;font-weight:bold;border-bottom:2px solid #12181F;">HARROW &amp; FINCH ENGINEERS</td><td style="font-size:10px;border-bottom:2px solid #12181F;">PROPOSAL FOR [Client.Company]</td><td style="font-family:monospace;font-size:10px;border-bottom:2px solid #12181F;">SHEET 06/06 &#160; REV A</td></tr></table></header>
+  <div class="eyebrow" style="margin-top:40px;">SHEET 06 / ACCEPTANCE</div>
+  <p style="font-family:Arial, Helvetica, sans-serif; font-weight:bold; font-size:36px; line-height:40px; margin:14px 0 8px 0; color:#12181F; ">ISSUED FOR<br><span style="color:#1F4E5F;">SIGNATURE.</span></p>
+  <p style="margin-top:14px;">[Agreement.Terms]</p>
+  <table style="margin-top:16px;">
+    <tr><td class="hd">REV</td><td class="hd">DESCRIPTION</td><td class="hd">DATE</td></tr>
+    <tr><td class="no">A</td><td>Issued for signature</td><td>[Proposal.Date]</td></tr>
+  </table>
+  <div style="border-top:3px solid #1F4E5F;margin:30px 0 18px 0;"></div>
+  <div style="display:flex;">
+    <div style="width:300px;">
+      <div class="eyebrow">FOR [Client.Company]</div>
+      <div data-ir-field="signature" data-ir-name="client-signature" data-ir-role="Client" style="margin-top:24px;width:260px;height:56px;border-bottom:1px solid #12181F;">Sign here</div>
+      <p style="margin-top:14px;"><span data-ir-field="text" data-ir-name="client-name" data-ir-role="Client">Full name</span></p>
+      <p><span data-ir-field="text" data-ir-name="client-title" data-ir-role="Client">Title</span></p>
+      <p><span data-ir-field="date" data-ir-name="client-date" data-ir-role="Client">Date signed</span></p>
+    </div>
+    <div style="width:50px;"></div>
+    <div style="width:300px;">
+      <div class="eyebrow">FOR HARROW &amp; FINCH ENGINEERS</div>
+      <div data-ir-field="signature" data-ir-name="sender-signature" data-ir-role="Sender" style="margin-top:24px;width:260px;height:56px;border-bottom:1px solid #12181F;">Sign here</div>
+      <p style="margin-top:14px;"><span data-ir-field="text" data-ir-name="sender-name" data-ir-role="Sender">Full name</span></p>
+      <p><span data-ir-field="text" data-ir-name="sender-title" data-ir-role="Sender">Title</span></p>
+      <p><span data-ir-field="date" data-ir-name="sender-date" data-ir-role="Sender">Date signed</span></p>
+    </div>
+  </div>
+  <footer><table><tr><td style="font-size:9px;color:#7F868B;border-bottom:0;">Issued for review. Not for construction.</td><td style="font-size:9px;color:#7F868B;border-bottom:0;"><span data-ir="page-number">6 / 6</span></td></tr></table></footer>
+</div>
+</body></html>

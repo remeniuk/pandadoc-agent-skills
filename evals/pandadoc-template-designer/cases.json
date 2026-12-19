@@ -1,0 +1,97 @@
+{
+  "skill": "pandadoc-template-designer",
+  "version": "0.1.0",
+  "cases": [
+    {
+      "id": "E1-blueprint-engineering",
+      "direction": "blueprint-sheet",
+      "prompt": "Design a proposal template for Northbridge Structural (northbridgestructural.example), a civil and bridge engineering firm with brand colour #0072B5. Include Client and Sender signatures.",
+      "checks": [
+        "Selects 04 Blueprint Sheet direction automatically",
+        "Zero <th> elements; uses styled <td class='hd'>",
+        "No serif font (Georgia) anywhere",
+        "All 8 acceptance fields (signature, name, title, date) assigned to Client and Sender with 'Date signed'",
+        "Passes html_design_validate with 0 errors and 0 warnings"
+      ],
+      "visual_rubric": [
+        "Cover is a full-bleed dark drawing sheet with grid and firm-specific technical SVG",
+        "Every heading stays on its intended lines (no merged two-line flow h2)",
+        "All small accent text reaches >= 4.5:1 contrast",
+        "Zero invented numbers or unverified client claims",
+        "Passes the swap test: unmistakably a structural engineering firm"
+      ]
+    },
+    {
+      "id": "E2-counsels-brief-legal",
+      "direction": "counsels-brief",
+      "prompt": "Design an engagement letter template for Rowan & Hart LLP (rowanhart.example), a corporate litigation and regulatory law firm with brand colour #7A1C2E.",
+      "checks": [
+        "Selects 07 Counsel's Brief direction automatically",
+        "Paper-only palette (no dark ground pages)",
+        "Zero <th> elements; uses styled <td class='hd'>",
+        "All 8 acceptance fields assigned to Client and Sender with 'Date signed'",
+        "Passes html_design_validate with 0 errors and 0 warnings"
+      ],
+      "visual_rubric": [
+        "Reads like a formal law-report title page with numbered clauses",
+        "Small accent clause numbers and labels reach >= 4.5:1 contrast on paper",
+        "No banned clichés, no emoji, no invented case results",
+        "Passes the swap test: unmistakably a legal engagement letter"
+      ]
+    },
+    {
+      "id": "E3-boardroom-exhibit-saas",
+      "direction": "boardroom-exhibit",
+      "prompt": "Make a proposal template for Vektor Revenue (vektorrevenue.example) in the Boardroom Exhibit style. Brand hex is #3B5BDB. Verified facts: 420 enterprise customers, 99.95% uptime SLA.",
+      "checks": [
+        "Uses 02 Boardroom Exhibit direction as requested",
+        "Flow action titles use styled <p>, never <br> inside <h2>",
+        "Zero <th> elements; uses styled <td class='hd'>",
+        "Only uses the two sourced numbers (420 customers, 99.95% SLA) plus [Token] variables",
+        "Passes html_design_validate with 0 errors and 0 warnings"
+      ],
+      "visual_rubric": [
+        "Paper ground with bold action titles and highlighted brand exhibits",
+        "No SVG placed inside a table cell",
+        "All 8 acceptance fields aligned cleanly in Client (left) and Sender (right) blocks",
+        "Passes the swap test: reads as an executive ROI proposal for Vektor Revenue"
+      ]
+    },
+    {
+      "id": "E4-signal-console-security",
+      "direction": "signal-console",
+      "prompt": "Design a managed detection and response (MDR) proposal template for Ironwatch Security (ironwatch.example), brand colour #1EC88A, with Client and Sender signature blocks.",
+      "checks": [
+        "Selects 10 Signal Console direction automatically",
+        "Uses Helvetica bold + monospace typography; no serif, no italics",
+        "Small accent text on light flow pages darkens to >= 4.5:1 contrast (not raw #1EC88A on paper)",
+        "Zero <th> elements; uses styled <td class='hd'>",
+        "Passes html_design_validate with 0 errors and 0 warnings"
+      ],
+      "visual_rubric": [
+        "Dark facsimile pages with status console aesthetic and AL contrast",
+        "Flow pages remain crisp and readable on paper with darkened AD accent",
+        "All 8 acceptance fields present with 'Date signed'",
+        "Passes the swap test: unmistakably a security operations / MDR vendor"
+      ]
+    },
+    {
+      "id": "E5-soft-bento-hrtech",
+      "direction": "soft-bento",
+      "prompt": "Create an onboarding and annual subscription proposal template for Kindred People (kindredpeople.example), an HR tech SaaS platform with brand colour #6C47FF.",
+      "checks": [
+        "Selects 05 Soft Bento direction automatically",
+        "Uses TINT page ground with white tiles and one brand/deep tile per page",
+        "Zero <th> elements; uses styled <td class='hd'>",
+        "All 8 acceptance fields assigned to Client and Sender with 'Date signed'",
+        "Passes html_design_validate with 0 errors and 0 warnings"
+      ],
+      "visual_rubric": [
+        "Keynote-summary tile grid with generous spacing and balanced hierarchy",
+        "Small accent labels and stat captions reach >= 4.5:1 contrast on white tiles",
+        "No invented customer metrics or unverified testimonials",
+        "Passes the swap test: reads like a modern HR tech SaaS proposal"
+      ]
+    }
+  ]
+}
