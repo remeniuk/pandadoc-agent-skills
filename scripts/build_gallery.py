@@ -42,9 +42,8 @@ def shots(s):
     for key in ("before", "after"):
         if not (ROOT / m[key]).exists():
             sys.exit(f"gallery/skills.yaml: {s['name']}: {m[key]} not found")
-    img = lambda key: f'<a href="{m[key]}"><img src="{m[key]}" width="380" alt="{m["alt"]} ({key})"></a>'
-    # Stacked, so the skill column stays ~400 px and the prompt and status columns still fit beside it.
-    return f"{img('before')}<br>↓<br>{img('after')}"
+    img = lambda key: f'<a href="{m[key]}"><img src="{m[key]}" width="380" alt="{m["alt"]}"></a>'
+    return img("after")   # the result only; "before" stays in skills.yaml for the skill pages
 
 
 def main(check):
