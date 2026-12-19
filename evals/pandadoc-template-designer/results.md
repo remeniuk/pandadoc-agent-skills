@@ -13,9 +13,9 @@
 
 ### Local PandaDoc HTML-to-IR compiler check (`convert_html` + `parse_bundle` + `compile_parsed`, `host=False`)
 
-Ran all 10 updated `references/example-*.html` files (after `<th>` -> `<td class="hd">` conversion) directly through PandaDoc's `mspy_smart_create` HTML compiler (WeasyPrint layout engine, `host=False`, no templates created):
+Ran all 10 updated `references/example-*.html` files (after `<th>` -> `<td class="hd">` conversion) plus `fixtures/valid-minimal.html` directly through PandaDoc's `mspy_smart_create` HTML compiler (WeasyPrint layout engine, `host=False`, no templates created):
 
-| Example | Direction | Errors | Warnings | Warning detail |
+| File | Direction / Role | Errors | Warnings | Warning detail |
 | --- | --- | --- | --- | --- |
 | `example-editorial.html` | 01 Cover Story | 0 | 1 | Flow page 6 natural height (794x631 vs A4) |
 | `example-boardroom-exhibit.html` | 02 Boardroom Exhibit | 0 | 1 | Flow page 6 natural height (794x709 vs A4) |
@@ -27,9 +27,10 @@ Ran all 10 updated `references/example-*.html` files (after `<th>` -> `<td class
 | `example-studio-monograph.html` | 08 Studio Monograph | 0 | 3 | Flow pages 3–4 (650x1123) & page 6 (794x651) vs A4 |
 | `example-clinical-chart.html` | 09 Clinical Chart | 0 | 2 | Flow page 3 (650x1123) & page 6 (794x807) vs A4 |
 | `example-signal-console.html` | 10 Signal Console | 0 | 1 | Flow page 6 natural height (794x699 vs A4) |
+| `fixtures/valid-minimal.html` | Positive eval fixture | 0 | 0 | Clean (0 errors, 0 warnings after adding `.page.flow` wrapper) |
 
-All 10/10 examples compiled with **0 errors** and **0 table, CSS, font, token, or field warnings** after replacing all 86 `<th>` elements with `<td class="hd">`. The only warnings emitted by the local WeasyPrint engine are natural flow-page dimensions on non-facsimile pages.
+All 11/11 files compiled with **0 errors** and **0 table, CSS, font, token, or field warnings**. The only warnings on the 10 examples are WeasyPrint's natural flow-page dimensions on non-facsimile pages.
 
 ### Live MCP / staging note
 
-- Full `templates_design_check` via the `pandadoc-template-design` MCP wrapper also checks workspace privacy over the staging NATS tunnel (`kubectl port-forward svc/nats 14222:4222`), which was blocked by an expired AWS SSO session (`aws sso login` required). Clean-session live runs for E1–E5 will be recorded here once run against a live PandaDoc MCP connector.
+- After refreshing AWS SSO, `kubectl` connected to the staging namespace, where the NATS pod (`nats-0`) and 497/498 pods were `SchedulingGated` (hibernated during off-hours), so `kubectl port-forward svc/nats 14222:4222` could not attach to a running pod. Clean-session live runs for E1–E5 will be recorded here once run against an awake staging environment or live PandaDoc MCP connector.

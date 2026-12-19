@@ -4,9 +4,12 @@
 <meta charset="utf-8">
 <style>
 @page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
 body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #12181F; background: #F2F3EF; }
-.page { width: 794px; height: 1123px; position: relative; overflow: hidden; background: #12181F; color: #F2F3EF; }
-.flow { padding: 48px 56px; background: #F2F3EF; }
+.page { width: 794px; height: 1123px; position: relative; overflow: hidden; page-break-after: always; }
+.page:last-child { page-break-after: auto; }
+.fx { background: #12181F; color: #F2F3EF; }
+.flow { height: auto; min-height: 1123px; overflow: visible; padding: 48px 56px; background: #F2F3EF; }
 .h2like { font-size: 26px; line-height: 32px; font-weight: bold; margin: 0 0 16px 0; }
 table { width: 100%; border-collapse: collapse; }
 td.hd { font-size: 11px; font-weight: bold; color: #12181F; border-bottom: 2px solid #12181F; padding: 8px 6px; }
@@ -14,15 +17,15 @@ td { font-size: 12px; padding: 8px 6px; border-bottom: 1px solid #C9CCC6; }
 </style>
 </head>
 <body>
-<div class="page" data-ir="facsimile">
+<div class="page fx" data-ir="facsimile">
   <div style="position:absolute; top:80px; left:64px; font-size:44px; font-weight:bold;">[Client.Company]</div>
   <div style="position:absolute; top:160px; left:64px; font-size:14px;">Prepared on [Proposal.Date] for [Client.FirstName] [Client.LastName]</div>
 </div>
-<div class="page" data-ir="facsimile">
+<div class="page fx" data-ir="facsimile">
   <div style="position:absolute; top:80px; left:64px; font-size:28px; font-weight:bold;">Executive Summary</div>
   <div style="position:absolute; top:140px; left:64px; font-size:13px;">[Project.Context] — [Project.Outcomes]</div>
 </div>
-<div class="flow">
+<div class="page flow">
   <p class="h2like">Scope and<br>Deliverables</p>
   <p>[Project.Scope]</p>
   <table>
