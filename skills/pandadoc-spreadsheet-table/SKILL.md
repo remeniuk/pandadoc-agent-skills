@@ -5,7 +5,7 @@ compatibility: Needs the PandaDoc MCP server (official connector, https://github
 metadata:
   visibility: public
   status: experimental
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Spreadsheet → native PandaDoc table, formulas kept
@@ -62,7 +62,8 @@ rebuilds the sheet as one native table and keeps the maths:
 ## Recipe: change a number and recompute
 
 1. `content_get(get_blocks)` for the table block; save the result as `table.json`.
-2. `content_get(get_document_metadata)`; save the `sheet.*` keys as `meta.json`.
+2. `documents_details_get`; save the `sheet.*` keys of its `metadata` as `meta.json`. Do not use
+   `content_get(get_document_metadata)`: it returns block counts and variables, not these keys.
 3. `python3 scripts/sheet_table.py recalc --table table.json --meta meta.json --set C10=56 --set F6=15%
    --out update.json`. Cells are named as in the sheet (the metadata's `origin` maps table rows to
    sheet rows). It refuses to overwrite a formula cell, recomputes everything that depends on the
